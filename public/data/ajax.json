@@ -16,9 +16,22 @@
   },
   "results": {
     "status": "ok",
-    "updatedAt": "2026-11-26T23:44:58.348Z",
+    "updatedAt": "2026-11-29T17:41:09.728Z",
     "issues": [],
     "items": [
+      {
+        "id": "espn-401875535",
+        "date": "2026-11-29T13:30:00.000Z",
+        "timeKnown": true,
+        "competition": "Eredivisie",
+        "home": false,
+        "opponent": "Feyenoord Rotterdam",
+        "opponentShort": "FEY",
+        "status": "final",
+        "teamScore": 1,
+        "opponentScore": 1,
+        "outcome": "G"
+      },
       {
         "id": "espn-401915815",
         "date": "2026-11-26T17:45:00.000Z",
@@ -70,40 +83,14 @@
         "teamScore": 6,
         "opponentScore": 1,
         "outcome": "W"
-      },
-      {
-        "id": "espn-401875562",
-        "date": "2026-10-31T20:00:00.000Z",
-        "timeKnown": true,
-        "competition": "Eredivisie",
-        "home": true,
-        "opponent": "AZ Alkmaar",
-        "opponentShort": "AZ",
-        "status": "final",
-        "teamScore": 1,
-        "opponentScore": 0,
-        "outcome": "W"
       }
     ]
   },
   "fixtures": {
     "status": "ok",
-    "updatedAt": "2026-11-26T23:44:58.348Z",
+    "updatedAt": "2026-11-29T17:41:09.728Z",
     "issues": [],
     "items": [
-      {
-        "id": "espn-401875535",
-        "date": "2026-11-29T13:30:00.000Z",
-        "timeKnown": true,
-        "competition": "Eredivisie",
-        "home": false,
-        "opponent": "Feyenoord Rotterdam",
-        "opponentShort": "FEY",
-        "status": "scheduled",
-        "teamScore": null,
-        "opponentScore": null,
-        "outcome": null
-      },
       {
         "id": "espn-401875528",
         "date": "2026-12-06T13:30:00.000Z",
@@ -142,6 +129,19 @@
         "teamScore": null,
         "opponentScore": null,
         "outcome": null
+      },
+      {
+        "id": "espn-401915731",
+        "date": "2026-12-17T20:00:00.000Z",
+        "timeKnown": true,
+        "competition": "Conference League",
+        "home": true,
+        "opponent": "Getafe",
+        "opponentShort": "GET",
+        "status": "scheduled",
+        "teamScore": null,
+        "opponentScore": null,
+        "outcome": null
       }
     ]
   },
@@ -149,7 +149,7 @@
     {
       "label": "Eredivisie",
       "status": "ok",
-      "updatedAt": "2026-11-29T08:38:05.079Z",
+      "updatedAt": "2026-11-29T17:41:09.728Z",
       "table": {
         "name": "Eredivisie",
         "columns": [
@@ -181,12 +181,12 @@
             "short": "AJA",
             "highlight": true,
             "values": [
-              "13",
+              "14",
               "8",
-              "4",
+              "5",
               "1",
               "+20",
-              "28"
+              "29"
             ]
           },
           {
@@ -205,6 +205,20 @@
           },
           {
             "rank": 4,
+            "team": "Heerenveen",
+            "short": "HEE",
+            "highlight": false,
+            "values": [
+              "14",
+              "8",
+              "3",
+              "3",
+              "+11",
+              "27"
+            ]
+          },
+          {
+            "rank": 5,
             "team": "AZ Alkmaar",
             "short": "AZ",
             "highlight": false,
@@ -218,31 +232,17 @@
             ]
           },
           {
-            "rank": 5,
+            "rank": 6,
             "team": "Feyenoord Rotterdam",
             "short": "FEY",
             "highlight": false,
             "values": [
-              "13",
+              "14",
               "7",
-              "4",
+              "5",
               "2",
               "+18",
-              "25"
-            ]
-          },
-          {
-            "rank": 6,
-            "team": "Heerenveen",
-            "short": "HEE",
-            "highlight": false,
-            "values": [
-              "13",
-              "7",
-              "3",
-              "3",
-              "+10",
-              "24"
+              "26"
             ]
           },
           {
@@ -251,11 +251,11 @@
             "short": "FOR",
             "highlight": false,
             "values": [
-              "13",
+              "14",
               "6",
               "5",
-              "2",
-              "+1",
+              "3",
+              "0",
               "23"
             ]
           },
@@ -331,6 +331,20 @@
           },
           {
             "rank": 13,
+            "team": "FC Utrecht",
+            "short": "UTR",
+            "highlight": false,
+            "values": [
+              "14",
+              "4",
+              "3",
+              "7",
+              "-13",
+              "15"
+            ]
+          },
+          {
+            "rank": 14,
             "team": "NEC Nijmegen",
             "short": "NEC",
             "highlight": false,
@@ -344,7 +358,7 @@
             ]
           },
           {
-            "rank": 14,
+            "rank": 15,
             "team": "Sparta Rotterdam",
             "short": "SPA",
             "highlight": false,
@@ -355,20 +369,6 @@
               "7",
               "-12",
               "13"
-            ]
-          },
-          {
-            "rank": 15,
-            "team": "FC Utrecht",
-            "short": "UTR",
-            "highlight": false,
-            "values": [
-              "13",
-              "3",
-              "3",
-              "7",
-              "-14",
-              "12"
             ]
           },
           {
@@ -391,11 +391,11 @@
             "short": "ADO",
             "highlight": false,
             "values": [
-              "13",
+              "14",
               "2",
               "3",
-              "8",
-              "-12",
+              "9",
+              "-13",
               "9"
             ]
           },
@@ -941,9 +941,21 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-11-29T08:38:05.079Z",
+    "updatedAt": "2026-11-29T17:41:09.728Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "Feyenoord verzuimt te winnen van Ajax in Klassieker (1-1), Ferri mist strafschop",
+        "url": "https://nos.nl/l/2641541",
+        "date": "2026-11-29T15:36:46.000Z",
+        "source": "NOS"
+      },
+      {
+        "title": "Ajax weet verlies tegen Feyenoord af te wenden en behoudt tweede plek in Eredivisie (1-1)",
+        "url": "https://www.parool.nl/sport/ajax-weet-verlies-tegen-feyenoord-af-te-wenden-en-behoudt-tweede-plek-in-eredivisie-1-1~b73bb496/",
+        "date": "2026-11-29T10:59:00.000Z",
+        "source": "Het Parool"
+      },
       {
         "title": "Ajax-trainer Míchel open over angstklachten: 'Praat ook met psychiater, schaam ik me niet voor'",
         "url": "https://nos.nl/l/2641347",
@@ -963,124 +975,40 @@
         "source": "NOS"
       },
       {
-        "title": "Verschil in ervaring tussen Feyenoord en Ajax: 'Maar Klassieker is duel op zichzelf'",
-        "url": "https://nos.nl/l/2641261",
-        "date": "2026-11-27T14:28:57.000Z",
-        "source": "NOS"
-      },
-      {
         "title": "Een snelle openingsgoal, Bounida in vorm en weer de nul: Ajax lijkt klaar voor De Klassieker",
         "url": "https://www.parool.nl/sport/een-snelle-openingsgoal-bounida-in-vorm-en-weer-de-nul-ajax-lijkt-klaar-voor-de-klassieker~b194df45/",
         "date": "2026-11-27T01:23:00.000Z",
-        "source": "Het Parool"
-      },
-      {
-        "title": "Ajax met goed gevoel richting Klassieker na ruime zege op FC Thun, prachtige goals Bounida en Berghuis",
-        "url": "https://www.parool.nl/ajax/ajax-met-goed-gevoel-richting-klassieker-na-ruime-zege-op-fc-thun-prachtige-goals-bounida-en-berghuis~b927b742/",
-        "date": "2026-11-26T16:50:00.000Z",
         "source": "Het Parool"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "Ajax is in vorm: van de laatste vijf duels werden er vier gewonnen en één gelijkgespeeld. In de Eredivisie staat Ajax tweede met 28 punten, in de Conference League vierde van 36. In het nieuws: trainer Míchel spreekt open over angstklachten.",
-    "hash": "fa98a3a8fd5c65ca01b964222c127dde1248be03c830f2f90ebc7bfacf5adc52",
-    "generatedAt": "2026-11-29T08:38:05.079Z",
+    "text": "Ajax is ongeslagen in de laatste vijf wedstrijden (drie keer winst, twee keer gelijk), met als laatste een 1-1 bij Feyenoord op 29 november. Het staat tweede in de Eredivisie en vierde in de Conference League. In het nieuws: trainer Míchel vertelt openlijk over zijn angstklachten.",
+    "hash": "ae2ebfc3bc26889abf1b02309fb71dbd347c6b7051ed9133bcfc224cf70a3419",
+    "generatedAt": "2026-11-29T17:41:09.728Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-11-29T08:38:05.079Z",
+  "updatedAt": "2026-11-29T17:41:09.728Z",
   "sections": {
-    "games:espn-soccer/uefa.europa.conf-139": {
-      "status": "ok",
-      "updatedAt": "2026-11-26T23:44:58.348Z",
-      "data": [
-        {
-          "id": "espn-401915815",
-          "date": "2026-11-26T17:45:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": true,
-          "opponent": "FC Thun",
-          "opponentShort": "THUN",
-          "status": "final",
-          "teamScore": 4,
-          "opponentScore": 0,
-          "outcome": "W"
-        },
-        {
-          "id": "espn-401915829",
-          "date": "2026-11-05T17:45:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": false,
-          "opponent": "FC Midtjylland",
-          "opponentShort": "MID",
-          "status": "final",
-          "teamScore": 6,
-          "opponentScore": 1,
-          "outcome": "W"
-        },
-        {
-          "id": "espn-401915837",
-          "date": "2026-10-22T19:00:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": true,
-          "opponent": "Atalanta",
-          "opponentShort": "ATA",
-          "status": "final",
-          "teamScore": 2,
-          "opponentScore": 0,
-          "outcome": "W"
-        },
-        {
-          "id": "espn-401915861",
-          "date": "2026-10-15T16:45:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": false,
-          "opponent": "Hajduk Split",
-          "opponentShort": "HAJ",
-          "status": "final",
-          "teamScore": 1,
-          "opponentScore": 2,
-          "outcome": "V"
-        },
-        {
-          "id": "espn-401915630",
-          "date": "2026-12-10T20:00:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": false,
-          "opponent": "Sint-Truidense",
-          "opponentShort": "STVV",
-          "status": "scheduled",
-          "teamScore": null,
-          "opponentScore": null,
-          "outcome": null
-        },
-        {
-          "id": "espn-401915731",
-          "date": "2026-12-17T20:00:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": true,
-          "opponent": "Getafe",
-          "opponentShort": "GET",
-          "status": "scheduled",
-          "teamScore": null,
-          "opponentScore": null,
-          "outcome": null
-        }
-      ],
-      "error": null
-    },
     "games:espn-soccer/ned.1-139": {
       "status": "ok",
-      "updatedAt": "2026-11-22T18:28:35.331Z",
+      "updatedAt": "2026-11-29T17:41:09.728Z",
       "data": [
+        {
+          "id": "espn-401875535",
+          "date": "2026-11-29T13:30:00.000Z",
+          "timeKnown": true,
+          "competition": "Eredivisie",
+          "home": false,
+          "opponent": "Feyenoord Rotterdam",
+          "opponentShort": "FEY",
+          "status": "final",
+          "teamScore": 1,
+          "opponentScore": 1,
+          "outcome": "G"
+        },
         {
           "id": "espn-401875547",
           "date": "2026-11-22T13:30:00.000Z",
@@ -1249,19 +1177,6 @@
           "teamScore": 2,
           "opponentScore": 0,
           "outcome": "W"
-        },
-        {
-          "id": "espn-401875535",
-          "date": "2026-11-29T13:30:00.000Z",
-          "timeKnown": true,
-          "competition": "Eredivisie",
-          "home": false,
-          "opponent": "Feyenoord Rotterdam",
-          "opponentShort": "FEY",
-          "status": "scheduled",
-          "teamScore": null,
-          "opponentScore": null,
-          "outcome": null
         },
         {
           "id": "espn-401875528",
@@ -1526,9 +1441,94 @@
       ],
       "error": null
     },
+    "games:espn-soccer/uefa.europa.conf-139": {
+      "status": "ok",
+      "updatedAt": "2026-11-26T23:44:58.348Z",
+      "data": [
+        {
+          "id": "espn-401915815",
+          "date": "2026-11-26T17:45:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": true,
+          "opponent": "FC Thun",
+          "opponentShort": "THUN",
+          "status": "final",
+          "teamScore": 4,
+          "opponentScore": 0,
+          "outcome": "W"
+        },
+        {
+          "id": "espn-401915829",
+          "date": "2026-11-05T17:45:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": false,
+          "opponent": "FC Midtjylland",
+          "opponentShort": "MID",
+          "status": "final",
+          "teamScore": 6,
+          "opponentScore": 1,
+          "outcome": "W"
+        },
+        {
+          "id": "espn-401915837",
+          "date": "2026-10-22T19:00:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": true,
+          "opponent": "Atalanta",
+          "opponentShort": "ATA",
+          "status": "final",
+          "teamScore": 2,
+          "opponentScore": 0,
+          "outcome": "W"
+        },
+        {
+          "id": "espn-401915861",
+          "date": "2026-10-15T16:45:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": false,
+          "opponent": "Hajduk Split",
+          "opponentShort": "HAJ",
+          "status": "final",
+          "teamScore": 1,
+          "opponentScore": 2,
+          "outcome": "V"
+        },
+        {
+          "id": "espn-401915630",
+          "date": "2026-12-10T20:00:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": false,
+          "opponent": "Sint-Truidense",
+          "opponentShort": "STVV",
+          "status": "scheduled",
+          "teamScore": null,
+          "opponentScore": null,
+          "outcome": null
+        },
+        {
+          "id": "espn-401915731",
+          "date": "2026-12-17T20:00:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": true,
+          "opponent": "Getafe",
+          "opponentShort": "GET",
+          "status": "scheduled",
+          "teamScore": null,
+          "opponentScore": null,
+          "outcome": null
+        }
+      ],
+      "error": null
+    },
     "standings:espn-soccer/ned.1-139": {
       "status": "ok",
-      "updatedAt": "2026-11-29T08:38:05.079Z",
+      "updatedAt": "2026-11-29T17:41:09.728Z",
       "data": {
         "name": "Eredivisie",
         "columns": [
@@ -1560,12 +1560,12 @@
             "short": "AJA",
             "highlight": true,
             "values": [
-              "13",
+              "14",
               "8",
-              "4",
+              "5",
               "1",
               "+20",
-              "28"
+              "29"
             ]
           },
           {
@@ -1584,6 +1584,20 @@
           },
           {
             "rank": 4,
+            "team": "Heerenveen",
+            "short": "HEE",
+            "highlight": false,
+            "values": [
+              "14",
+              "8",
+              "3",
+              "3",
+              "+11",
+              "27"
+            ]
+          },
+          {
+            "rank": 5,
             "team": "AZ Alkmaar",
             "short": "AZ",
             "highlight": false,
@@ -1597,31 +1611,17 @@
             ]
           },
           {
-            "rank": 5,
+            "rank": 6,
             "team": "Feyenoord Rotterdam",
             "short": "FEY",
             "highlight": false,
             "values": [
-              "13",
+              "14",
               "7",
-              "4",
+              "5",
               "2",
               "+18",
-              "25"
-            ]
-          },
-          {
-            "rank": 6,
-            "team": "Heerenveen",
-            "short": "HEE",
-            "highlight": false,
-            "values": [
-              "13",
-              "7",
-              "3",
-              "3",
-              "+10",
-              "24"
+              "26"
             ]
           },
           {
@@ -1630,11 +1630,11 @@
             "short": "FOR",
             "highlight": false,
             "values": [
-              "13",
+              "14",
               "6",
               "5",
-              "2",
-              "+1",
+              "3",
+              "0",
               "23"
             ]
           },
@@ -1710,6 +1710,20 @@
           },
           {
             "rank": 13,
+            "team": "FC Utrecht",
+            "short": "UTR",
+            "highlight": false,
+            "values": [
+              "14",
+              "4",
+              "3",
+              "7",
+              "-13",
+              "15"
+            ]
+          },
+          {
+            "rank": 14,
             "team": "NEC Nijmegen",
             "short": "NEC",
             "highlight": false,
@@ -1723,7 +1737,7 @@
             ]
           },
           {
-            "rank": 14,
+            "rank": 15,
             "team": "Sparta Rotterdam",
             "short": "SPA",
             "highlight": false,
@@ -1734,20 +1748,6 @@
               "7",
               "-12",
               "13"
-            ]
-          },
-          {
-            "rank": 15,
-            "team": "FC Utrecht",
-            "short": "UTR",
-            "highlight": false,
-            "values": [
-              "13",
-              "3",
-              "3",
-              "7",
-              "-14",
-              "12"
             ]
           },
           {
@@ -1770,11 +1770,11 @@
             "short": "ADO",
             "highlight": false,
             "values": [
-              "13",
+              "14",
               "2",
               "3",
-              "8",
-              "-12",
+              "9",
+              "-13",
               "9"
             ]
           },
@@ -2320,9 +2320,21 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-11-29T08:38:05.079Z",
+      "updatedAt": "2026-11-29T17:41:09.728Z",
       "data": {
         "items": [
+          {
+            "title": "Feyenoord verzuimt te winnen van Ajax in Klassieker (1-1), Ferri mist strafschop",
+            "url": "https://nos.nl/l/2641541",
+            "date": "2026-11-29T15:36:46.000Z",
+            "source": "NOS"
+          },
+          {
+            "title": "Ajax weet verlies tegen Feyenoord af te wenden en behoudt tweede plek in Eredivisie (1-1)",
+            "url": "https://www.parool.nl/sport/ajax-weet-verlies-tegen-feyenoord-af-te-wenden-en-behoudt-tweede-plek-in-eredivisie-1-1~b73bb496/",
+            "date": "2026-11-29T10:59:00.000Z",
+            "source": "Het Parool"
+          },
           {
             "title": "Ajax-trainer Míchel open over angstklachten: 'Praat ook met psychiater, schaam ik me niet voor'",
             "url": "https://nos.nl/l/2641347",
@@ -2342,21 +2354,9 @@
             "source": "NOS"
           },
           {
-            "title": "Verschil in ervaring tussen Feyenoord en Ajax: 'Maar Klassieker is duel op zichzelf'",
-            "url": "https://nos.nl/l/2641261",
-            "date": "2026-11-27T14:28:57.000Z",
-            "source": "NOS"
-          },
-          {
             "title": "Een snelle openingsgoal, Bounida in vorm en weer de nul: Ajax lijkt klaar voor De Klassieker",
             "url": "https://www.parool.nl/sport/een-snelle-openingsgoal-bounida-in-vorm-en-weer-de-nul-ajax-lijkt-klaar-voor-de-klassieker~b194df45/",
             "date": "2026-11-27T01:23:00.000Z",
-            "source": "Het Parool"
-          },
-          {
-            "title": "Ajax met goed gevoel richting Klassieker na ruime zege op FC Thun, prachtige goals Bounida en Berghuis",
-            "url": "https://www.parool.nl/ajax/ajax-met-goed-gevoel-richting-klassieker-na-ruime-zege-op-fc-thun-prachtige-goals-bounida-en-berghuis~b927b742/",
-            "date": "2026-11-26T16:50:00.000Z",
             "source": "Het Parool"
           }
         ],
