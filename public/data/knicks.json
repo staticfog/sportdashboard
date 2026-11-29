@@ -15,9 +15,22 @@
   },
   "results": {
     "status": "ok",
-    "updatedAt": "2026-11-28T01:53:40.278Z",
+    "updatedAt": "2026-11-29T08:38:05.079Z",
     "issues": [],
     "items": [
+      {
+        "id": "espn-401909326",
+        "date": "2026-11-28T00:00:00.000Z",
+        "timeKnown": true,
+        "competition": "NBA",
+        "home": true,
+        "opponent": "Miami Heat",
+        "opponentShort": "MIA",
+        "status": "final",
+        "teamScore": 105,
+        "opponentScore": 108,
+        "outcome": "V"
+      },
       {
         "id": "espn-401909319",
         "date": "2026-11-26T00:30:00.000Z",
@@ -69,40 +82,14 @@
         "teamScore": 102,
         "opponentScore": 99,
         "outcome": "W"
-      },
-      {
-        "id": "espn-401910002",
-        "date": "2026-11-18T00:30:00.000Z",
-        "timeKnown": true,
-        "competition": "NBA",
-        "home": false,
-        "opponent": "Toronto Raptors",
-        "opponentShort": "TOR",
-        "status": "final",
-        "teamScore": 111,
-        "opponentScore": 102,
-        "outcome": "W"
       }
     ]
   },
   "fixtures": {
     "status": "ok",
-    "updatedAt": "2026-11-28T01:53:40.278Z",
+    "updatedAt": "2026-11-29T08:38:05.079Z",
     "issues": [],
     "items": [
-      {
-        "id": "espn-401909326",
-        "date": "2026-11-28T00:00:00.000Z",
-        "timeKnown": true,
-        "competition": "NBA",
-        "home": true,
-        "opponent": "Miami Heat",
-        "opponentShort": "MIA",
-        "status": "live",
-        "teamScore": null,
-        "opponentScore": null,
-        "outcome": null
-      },
       {
         "id": "espn-401910056",
         "date": "2026-11-29T23:00:00.000Z",
@@ -141,6 +128,19 @@
         "teamScore": null,
         "opponentScore": null,
         "outcome": null
+      },
+      {
+        "id": "espn-401937099",
+        "date": "2026-12-06T23:00:00.000Z",
+        "timeKnown": true,
+        "competition": "NBA",
+        "home": true,
+        "opponent": "Washington Wizards",
+        "opponentShort": "WSH",
+        "status": "scheduled",
+        "teamScore": null,
+        "opponentScore": null,
+        "outcome": null
       }
     ]
   },
@@ -148,7 +148,7 @@
     {
       "label": "Stand",
       "status": "ok",
-      "updatedAt": "2026-11-26T04:56:01.766Z",
+      "updatedAt": "2026-11-29T08:38:05.079Z",
       "table": {
         "name": "Atlantic",
         "columns": [
@@ -165,11 +165,11 @@
             "short": "PHI",
             "highlight": false,
             "values": [
-              "15",
-              "4",
-              ".789",
+              "16",
+              "5",
+              ".762",
               "-",
-              "W1"
+              "L1"
             ]
           },
           {
@@ -179,10 +179,10 @@
             "highlight": false,
             "values": [
               "12",
-              "6",
-              ".667",
-              "2.5",
-              "W1"
+              "7",
+              ".632",
+              "3",
+              "L1"
             ]
           },
           {
@@ -192,10 +192,10 @@
             "highlight": true,
             "values": [
               "12",
-              "6",
-              ".667",
-              "2.5",
-              "W6"
+              "7",
+              ".632",
+              "3",
+              "L1"
             ]
           },
           {
@@ -204,11 +204,11 @@
             "short": "TOR",
             "highlight": false,
             "values": [
-              "6",
+              "7",
               "11",
-              ".353",
-              "8",
-              "L1"
+              ".389",
+              "7.5",
+              "W1"
             ]
           },
           {
@@ -217,9 +217,9 @@
             "short": "BKN",
             "highlight": false,
             "values": [
-              "4",
-              "13",
-              ".235",
+              "5",
+              "14",
+              ".263",
               "10",
               "W1"
             ]
@@ -230,60 +230,60 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-11-28T01:53:40.278Z",
+    "updatedAt": "2026-11-29T08:38:05.079Z",
     "failedSources": [],
     "items": [
       {
-        "title": "Wizards rookie Felix Okpara punches Rob Dillingham in G League tilt",
-        "url": "https://www.espn.com/nba/story/_/id/50615568/wizards-rookie-okpara-punches-dillingham-g-league-tilt",
-        "date": "2026-11-28T00:05:39.000Z",
+        "title": "NBA&#8217;s Last 2 Minute Report shows Knicks biffed by the refs late in loss to Miami",
+        "url": "https://www.postingandtoasting.com/knicks-news/91741/nba-last-2-minute-report-knicks-heat-giannis-antetokounmpo-travel",
+        "date": "2026-11-29T01:15:50.000Z",
+        "source": "Posting and Toasting"
+      },
+      {
+        "title": "Knicks udpate Miles McBride’s injury in concerning development",
+        "url": "https://www.postingandtoasting.com/knicks-injury-report/91728/knicks-udpate-miles-mcbrides-injury-in-concerning-development",
+        "date": "2026-11-28T18:58:45.000Z",
+        "source": "Posting and Toasting"
+      },
+      {
+        "title": "Mike Brown wants more consistency on offense after Knicks lose close one to Heat",
+        "url": "https://www.espn.com/nba/story/_/id/50619152/mike-brown-calls-more-consistency-offense-knicks-lose-close-one-heat",
+        "date": "2026-11-28T18:00:22.000Z",
         "source": "ESPN"
       },
       {
-        "title": "Game Discussion Thread: Knicks vs. Heat, November 27, 2026",
-        "url": "https://www.postingandtoasting.com/knicks-game-threads/91686/game-discussion-thread-knicks-vs-heat-november-27-2026",
-        "date": "2026-11-27T23:30:00.000Z",
+        "title": "Knicks Bulletin: ‘Some of the things I did tonight were frustrating’",
+        "url": "https://www.postingandtoasting.com/knicks-news/91711/knicks-bulletin-some-of-the-things-i-did-tonight-were-frustrating",
+        "date": "2026-11-28T15:30:00.000Z",
         "source": "Posting and Toasting"
       },
       {
-        "title": "How the Knicks can advance in the NBA Cup",
-        "url": "https://www.postingandtoasting.com/knicks-analysis/91647/how-the-knicks-can-advance-in-the-nba-cup-sixers-pacers-pistons-raptors-hawks",
-        "date": "2026-11-27T17:00:00.000Z",
+        "title": "Knicks Week Preview: November 29 &#8211; December 5",
+        "url": "https://www.postingandtoasting.com/knicks-game-previews/91704/knicks-week-preview-november-29-december-5",
+        "date": "2026-11-28T12:55:29.000Z",
         "source": "Posting and Toasting"
       },
       {
-        "title": "Knicks Bulletin: ‘Sometimes your mind or your body just takes a second’",
-        "url": "https://www.postingandtoasting.com/knicks-news/91666/knicks-bulletin-we-havent-arrived",
-        "date": "2026-11-27T13:50:00.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "Game Preview: Knicks vs. Heat, November 27, 2026",
-        "url": "https://www.postingandtoasting.com/knicks-game-previews/91657/game-preview-knicks-vs-heat-november-27-2026",
-        "date": "2026-11-27T05:00:00.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "Knicks 121, Cavaliers 102: “The most Mike Brown victory imaginable”",
-        "url": "https://www.postingandtoasting.com/knicks-analysis/91652/knicks-121-cavaliers-102-the-most-mike-brown-victory-imaginable",
-        "date": "2026-11-26T13:06:09.000Z",
-        "source": "Posting and Toasting"
+        "title": "Atlanta plays New York on 5-game win streak",
+        "url": "http://www.espn.com/nba/preview?gameId=401910056",
+        "date": "2026-11-28T07:03:46.000Z",
+        "source": "ESPN"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Knicks zitten in een sterke vorm met zes overwinningen op rij (12-6). In de Atlantic Division staan ze derde van vijf, op 2,5 wedstrijden van de koploper. In het nieuws: hoe de Knicks zich kunnen plaatsen in de volgende ronde van de NBA Cup.",
-    "hash": "cef37a2ba74f94774b2ff04a3894fd7018290000fa648b6968b243f41a6a8670",
-    "generatedAt": "2026-11-28T01:53:40.278Z",
+    "text": "De Knicks wonnen vier op rij, maar die reeks eindigde op 28 november met een thuisnederlaag tegen Miami Heat (105-108). Met 12-7 staan ze derde in de Atlantic Division, 3 wedstrijden achter de koploper. In het nieuws: het Last 2 Minute Report van de NBA zou wijzen op scheidsrechtersfouten laat in die wedstrijd.",
+    "hash": "2a413d0e5e6172f9bb621076cc6dc8e216a322e6a093b5c88638e42ba0eb6cf5",
+    "generatedAt": "2026-11-29T08:38:05.079Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-11-28T01:53:40.278Z",
+  "updatedAt": "2026-11-29T08:38:05.079Z",
   "sections": {
     "games:espn-basketball/nba-18": {
       "status": "ok",
-      "updatedAt": "2026-11-28T01:53:40.278Z",
+      "updatedAt": "2026-11-29T08:38:05.079Z",
       "data": [
         {
           "id": "espn-401909089",
@@ -527,10 +527,10 @@
           "home": true,
           "opponent": "Miami Heat",
           "opponentShort": "MIA",
-          "status": "live",
-          "teamScore": null,
-          "opponentScore": null,
-          "outcome": null
+          "status": "final",
+          "teamScore": 105,
+          "opponentScore": 108,
+          "outcome": "V"
         },
         {
           "id": "espn-401910056",
@@ -566,6 +566,32 @@
           "home": false,
           "opponent": "Milwaukee Bucks",
           "opponentShort": "MIL",
+          "status": "scheduled",
+          "teamScore": null,
+          "opponentScore": null,
+          "outcome": null
+        },
+        {
+          "id": "espn-401937099",
+          "date": "2026-12-06T23:00:00.000Z",
+          "timeKnown": true,
+          "competition": "NBA",
+          "home": true,
+          "opponent": "Washington Wizards",
+          "opponentShort": "WSH",
+          "status": "scheduled",
+          "teamScore": null,
+          "opponentScore": null,
+          "outcome": null
+        },
+        {
+          "id": "espn-401937107",
+          "date": "2026-12-11T00:00:00.000Z",
+          "timeKnown": true,
+          "competition": "NBA",
+          "home": false,
+          "opponent": "Charlotte Hornets",
+          "opponentShort": "CHA",
           "status": "scheduled",
           "teamScore": null,
           "opponentScore": null,
@@ -1330,7 +1356,7 @@
     },
     "standings:espn-basketball/nba-18": {
       "status": "ok",
-      "updatedAt": "2026-11-26T04:56:01.766Z",
+      "updatedAt": "2026-11-29T08:38:05.079Z",
       "data": {
         "name": "Atlantic",
         "columns": [
@@ -1347,11 +1373,11 @@
             "short": "PHI",
             "highlight": false,
             "values": [
-              "15",
-              "4",
-              ".789",
+              "16",
+              "5",
+              ".762",
               "-",
-              "W1"
+              "L1"
             ]
           },
           {
@@ -1361,10 +1387,10 @@
             "highlight": false,
             "values": [
               "12",
-              "6",
-              ".667",
-              "2.5",
-              "W1"
+              "7",
+              ".632",
+              "3",
+              "L1"
             ]
           },
           {
@@ -1374,10 +1400,10 @@
             "highlight": true,
             "values": [
               "12",
-              "6",
-              ".667",
-              "2.5",
-              "W6"
+              "7",
+              ".632",
+              "3",
+              "L1"
             ]
           },
           {
@@ -1386,11 +1412,11 @@
             "short": "TOR",
             "highlight": false,
             "values": [
-              "6",
+              "7",
               "11",
-              ".353",
-              "8",
-              "L1"
+              ".389",
+              "7.5",
+              "W1"
             ]
           },
           {
@@ -1399,9 +1425,9 @@
             "short": "BKN",
             "highlight": false,
             "values": [
-              "4",
-              "13",
-              ".235",
+              "5",
+              "14",
+              ".263",
               "10",
               "W1"
             ]
@@ -1412,44 +1438,44 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-11-28T01:53:40.278Z",
+      "updatedAt": "2026-11-29T08:38:05.079Z",
       "data": {
         "items": [
           {
-            "title": "Wizards rookie Felix Okpara punches Rob Dillingham in G League tilt",
-            "url": "https://www.espn.com/nba/story/_/id/50615568/wizards-rookie-okpara-punches-dillingham-g-league-tilt",
-            "date": "2026-11-28T00:05:39.000Z",
+            "title": "NBA&#8217;s Last 2 Minute Report shows Knicks biffed by the refs late in loss to Miami",
+            "url": "https://www.postingandtoasting.com/knicks-news/91741/nba-last-2-minute-report-knicks-heat-giannis-antetokounmpo-travel",
+            "date": "2026-11-29T01:15:50.000Z",
+            "source": "Posting and Toasting"
+          },
+          {
+            "title": "Knicks udpate Miles McBride’s injury in concerning development",
+            "url": "https://www.postingandtoasting.com/knicks-injury-report/91728/knicks-udpate-miles-mcbrides-injury-in-concerning-development",
+            "date": "2026-11-28T18:58:45.000Z",
+            "source": "Posting and Toasting"
+          },
+          {
+            "title": "Mike Brown wants more consistency on offense after Knicks lose close one to Heat",
+            "url": "https://www.espn.com/nba/story/_/id/50619152/mike-brown-calls-more-consistency-offense-knicks-lose-close-one-heat",
+            "date": "2026-11-28T18:00:22.000Z",
             "source": "ESPN"
           },
           {
-            "title": "Game Discussion Thread: Knicks vs. Heat, November 27, 2026",
-            "url": "https://www.postingandtoasting.com/knicks-game-threads/91686/game-discussion-thread-knicks-vs-heat-november-27-2026",
-            "date": "2026-11-27T23:30:00.000Z",
+            "title": "Knicks Bulletin: ‘Some of the things I did tonight were frustrating’",
+            "url": "https://www.postingandtoasting.com/knicks-news/91711/knicks-bulletin-some-of-the-things-i-did-tonight-were-frustrating",
+            "date": "2026-11-28T15:30:00.000Z",
             "source": "Posting and Toasting"
           },
           {
-            "title": "How the Knicks can advance in the NBA Cup",
-            "url": "https://www.postingandtoasting.com/knicks-analysis/91647/how-the-knicks-can-advance-in-the-nba-cup-sixers-pacers-pistons-raptors-hawks",
-            "date": "2026-11-27T17:00:00.000Z",
+            "title": "Knicks Week Preview: November 29 &#8211; December 5",
+            "url": "https://www.postingandtoasting.com/knicks-game-previews/91704/knicks-week-preview-november-29-december-5",
+            "date": "2026-11-28T12:55:29.000Z",
             "source": "Posting and Toasting"
           },
           {
-            "title": "Knicks Bulletin: ‘Sometimes your mind or your body just takes a second’",
-            "url": "https://www.postingandtoasting.com/knicks-news/91666/knicks-bulletin-we-havent-arrived",
-            "date": "2026-11-27T13:50:00.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Game Preview: Knicks vs. Heat, November 27, 2026",
-            "url": "https://www.postingandtoasting.com/knicks-game-previews/91657/game-preview-knicks-vs-heat-november-27-2026",
-            "date": "2026-11-27T05:00:00.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Knicks 121, Cavaliers 102: “The most Mike Brown victory imaginable”",
-            "url": "https://www.postingandtoasting.com/knicks-analysis/91652/knicks-121-cavaliers-102-the-most-mike-brown-victory-imaginable",
-            "date": "2026-11-26T13:06:09.000Z",
-            "source": "Posting and Toasting"
+            "title": "Atlanta plays New York on 5-game win streak",
+            "url": "http://www.espn.com/nba/preview?gameId=401910056",
+            "date": "2026-11-28T07:03:46.000Z",
+            "source": "ESPN"
           }
         ],
         "failedSources": [],

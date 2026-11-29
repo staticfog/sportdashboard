@@ -149,7 +149,7 @@
     {
       "label": "Eredivisie",
       "status": "ok",
-      "updatedAt": "2026-11-28T01:53:40.278Z",
+      "updatedAt": "2026-11-29T08:38:05.079Z",
       "table": {
         "name": "Eredivisie",
         "columns": [
@@ -167,12 +167,12 @@
             "short": "PSV",
             "highlight": false,
             "values": [
-              "13",
-              "9",
+              "14",
+              "10",
               "2",
               "2",
-              "+28",
-              "29"
+              "+32",
+              "32"
             ]
           },
           {
@@ -265,12 +265,12 @@
             "short": "CAM",
             "highlight": false,
             "values": [
-              "13",
+              "14",
               "5",
-              "3",
+              "4",
               "5",
               "-1",
-              "18"
+              "19"
             ]
           },
           {
@@ -279,16 +279,30 @@
             "short": "GAE",
             "highlight": false,
             "values": [
-              "13",
+              "14",
               "4",
               "5",
-              "4",
-              "-4",
+              "5",
+              "-8",
               "17"
             ]
           },
           {
             "rank": 10,
+            "team": "Excelsior",
+            "short": "EXC",
+            "highlight": false,
+            "values": [
+              "14",
+              "5",
+              "2",
+              "7",
+              "-11",
+              "17"
+            ]
+          },
+          {
+            "rank": 11,
             "team": "FC Groningen",
             "short": "GRO",
             "highlight": false,
@@ -302,7 +316,7 @@
             ]
           },
           {
-            "rank": 11,
+            "rank": 12,
             "team": "PEC Zwolle",
             "short": "PEC",
             "highlight": false,
@@ -316,7 +330,7 @@
             ]
           },
           {
-            "rank": 12,
+            "rank": 13,
             "team": "NEC Nijmegen",
             "short": "NEC",
             "highlight": false,
@@ -330,31 +344,17 @@
             ]
           },
           {
-            "rank": 13,
-            "team": "Excelsior",
-            "short": "EXC",
-            "highlight": false,
-            "values": [
-              "13",
-              "4",
-              "2",
-              "7",
-              "-12",
-              "14"
-            ]
-          },
-          {
             "rank": 14,
             "team": "Sparta Rotterdam",
             "short": "SPA",
             "highlight": false,
             "values": [
-              "13",
+              "14",
               "3",
-              "3",
+              "4",
               "7",
               "-12",
-              "12"
+              "13"
             ]
           },
           {
@@ -377,11 +377,11 @@
             "short": "TEL",
             "highlight": false,
             "values": [
-              "13",
+              "14",
               "2",
               "4",
-              "7",
-              "-9",
+              "8",
+              "-10",
               "10"
             ]
           },
@@ -941,9 +941,21 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-11-28T01:53:40.278Z",
+    "updatedAt": "2026-11-29T08:38:05.079Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "Ajax-trainer Míchel open over angstklachten: 'Praat ook met psychiater, schaam ik me niet voor'",
+        "url": "https://nos.nl/l/2641347",
+        "date": "2026-11-28T06:58:01.000Z",
+        "source": "NOS"
+      },
+      {
+        "title": "Abdellah Ouazane (17) en Givairo Read (20) waren teamgenoten bij Zeeburgia, zondag bij Feyenoord-Ajax zijn ze elkaars tegenstander",
+        "url": "https://www.parool.nl/sport/abdellah-ouazane-17-en-givairo-read-20-waren-teamgenoten-bij-zeeburgia-zondag-bij-feyenoord-ajax-zijn-ze-elkaars-tegenstander~bc9f2c63/",
+        "date": "2026-11-28T02:01:00.000Z",
+        "source": "Het Parool"
+      },
       {
         "title": "Koploper Heracles loopt averij op in eerste divisie bij spectaculair duel met Jong Ajax",
         "url": "https://nos.nl/l/2641321",
@@ -963,34 +975,22 @@
         "source": "Het Parool"
       },
       {
-        "title": "Bounida leidt Ajax langs Thun met twee goals, Berghuis zorgt voor fraai slotakkoord",
-        "url": "https://nos.nl/l/2641156",
-        "date": "2026-11-26T19:42:24.000Z",
-        "source": "NOS"
-      },
-      {
         "title": "Ajax met goed gevoel richting Klassieker na ruime zege op FC Thun, prachtige goals Bounida en Berghuis",
         "url": "https://www.parool.nl/ajax/ajax-met-goed-gevoel-richting-klassieker-na-ruime-zege-op-fc-thun-prachtige-goals-bounida-en-berghuis~b927b742/",
         "date": "2026-11-26T16:50:00.000Z",
-        "source": "Het Parool"
-      },
-      {
-        "title": "‘Noem me ouderwets, maar ik kijk nog graag de samenvatting van Ajax bij Studio Sport – verklap de uitslag alsjeblieft niet!’",
-        "url": "https://www.parool.nl/columns-opinie/opinie-noem-me-ouderwets-maar-ik-kijk-nog-graag-de-samenvatting-van-ajax-bij-studio-sport-verklap-de-uitslag-alsjeblieft-niet~b47ae4b5/",
-        "date": "2026-11-26T02:00:49.000Z",
         "source": "Het Parool"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "Ajax is in vorm: vier zeges en een gelijkspel in de laatste vijf duels, met als laatste een 4-0 tegen FC Thun op 26 nov. In de Eredivisie staat Ajax tweede met 28 punten, in de Conference League vierde van 36. In het nieuws: \"Bounida leidt Ajax langs Thun met twee goals\".",
-    "hash": "1b1096ca7c53a3305e5e81193140ed9337b1558c385a6c865085706f03de91c1",
-    "generatedAt": "2026-11-28T01:53:40.278Z",
+    "text": "Ajax is in vorm: van de laatste vijf duels werden er vier gewonnen en één gelijkgespeeld. In de Eredivisie staat Ajax tweede met 28 punten, in de Conference League vierde van 36. In het nieuws: trainer Míchel spreekt open over angstklachten.",
+    "hash": "fa98a3a8fd5c65ca01b964222c127dde1248be03c830f2f90ebc7bfacf5adc52",
+    "generatedAt": "2026-11-29T08:38:05.079Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-11-28T01:53:40.278Z",
+  "updatedAt": "2026-11-29T08:38:05.079Z",
   "sections": {
     "games:espn-soccer/uefa.europa.conf-139": {
       "status": "ok",
@@ -1528,7 +1528,7 @@
     },
     "standings:espn-soccer/ned.1-139": {
       "status": "ok",
-      "updatedAt": "2026-11-28T01:53:40.278Z",
+      "updatedAt": "2026-11-29T08:38:05.079Z",
       "data": {
         "name": "Eredivisie",
         "columns": [
@@ -1546,12 +1546,12 @@
             "short": "PSV",
             "highlight": false,
             "values": [
-              "13",
-              "9",
+              "14",
+              "10",
               "2",
               "2",
-              "+28",
-              "29"
+              "+32",
+              "32"
             ]
           },
           {
@@ -1644,12 +1644,12 @@
             "short": "CAM",
             "highlight": false,
             "values": [
-              "13",
+              "14",
               "5",
-              "3",
+              "4",
               "5",
               "-1",
-              "18"
+              "19"
             ]
           },
           {
@@ -1658,16 +1658,30 @@
             "short": "GAE",
             "highlight": false,
             "values": [
-              "13",
+              "14",
               "4",
               "5",
-              "4",
-              "-4",
+              "5",
+              "-8",
               "17"
             ]
           },
           {
             "rank": 10,
+            "team": "Excelsior",
+            "short": "EXC",
+            "highlight": false,
+            "values": [
+              "14",
+              "5",
+              "2",
+              "7",
+              "-11",
+              "17"
+            ]
+          },
+          {
+            "rank": 11,
             "team": "FC Groningen",
             "short": "GRO",
             "highlight": false,
@@ -1681,7 +1695,7 @@
             ]
           },
           {
-            "rank": 11,
+            "rank": 12,
             "team": "PEC Zwolle",
             "short": "PEC",
             "highlight": false,
@@ -1695,7 +1709,7 @@
             ]
           },
           {
-            "rank": 12,
+            "rank": 13,
             "team": "NEC Nijmegen",
             "short": "NEC",
             "highlight": false,
@@ -1709,31 +1723,17 @@
             ]
           },
           {
-            "rank": 13,
-            "team": "Excelsior",
-            "short": "EXC",
-            "highlight": false,
-            "values": [
-              "13",
-              "4",
-              "2",
-              "7",
-              "-12",
-              "14"
-            ]
-          },
-          {
             "rank": 14,
             "team": "Sparta Rotterdam",
             "short": "SPA",
             "highlight": false,
             "values": [
-              "13",
+              "14",
               "3",
-              "3",
+              "4",
               "7",
               "-12",
-              "12"
+              "13"
             ]
           },
           {
@@ -1756,11 +1756,11 @@
             "short": "TEL",
             "highlight": false,
             "values": [
-              "13",
+              "14",
               "2",
               "4",
-              "7",
-              "-9",
+              "8",
+              "-10",
               "10"
             ]
           },
@@ -2320,9 +2320,21 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-11-28T01:53:40.278Z",
+      "updatedAt": "2026-11-29T08:38:05.079Z",
       "data": {
         "items": [
+          {
+            "title": "Ajax-trainer Míchel open over angstklachten: 'Praat ook met psychiater, schaam ik me niet voor'",
+            "url": "https://nos.nl/l/2641347",
+            "date": "2026-11-28T06:58:01.000Z",
+            "source": "NOS"
+          },
+          {
+            "title": "Abdellah Ouazane (17) en Givairo Read (20) waren teamgenoten bij Zeeburgia, zondag bij Feyenoord-Ajax zijn ze elkaars tegenstander",
+            "url": "https://www.parool.nl/sport/abdellah-ouazane-17-en-givairo-read-20-waren-teamgenoten-bij-zeeburgia-zondag-bij-feyenoord-ajax-zijn-ze-elkaars-tegenstander~bc9f2c63/",
+            "date": "2026-11-28T02:01:00.000Z",
+            "source": "Het Parool"
+          },
           {
             "title": "Koploper Heracles loopt averij op in eerste divisie bij spectaculair duel met Jong Ajax",
             "url": "https://nos.nl/l/2641321",
@@ -2342,21 +2354,9 @@
             "source": "Het Parool"
           },
           {
-            "title": "Bounida leidt Ajax langs Thun met twee goals, Berghuis zorgt voor fraai slotakkoord",
-            "url": "https://nos.nl/l/2641156",
-            "date": "2026-11-26T19:42:24.000Z",
-            "source": "NOS"
-          },
-          {
             "title": "Ajax met goed gevoel richting Klassieker na ruime zege op FC Thun, prachtige goals Bounida en Berghuis",
             "url": "https://www.parool.nl/ajax/ajax-met-goed-gevoel-richting-klassieker-na-ruime-zege-op-fc-thun-prachtige-goals-bounida-en-berghuis~b927b742/",
             "date": "2026-11-26T16:50:00.000Z",
-            "source": "Het Parool"
-          },
-          {
-            "title": "‘Noem me ouderwets, maar ik kijk nog graag de samenvatting van Ajax bij Studio Sport – verklap de uitslag alsjeblieft niet!’",
-            "url": "https://www.parool.nl/columns-opinie/opinie-noem-me-ouderwets-maar-ik-kijk-nog-graag-de-samenvatting-van-ajax-bij-studio-sport-verklap-de-uitslag-alsjeblieft-niet~b47ae4b5/",
-            "date": "2026-11-26T02:00:49.000Z",
             "source": "Het Parool"
           }
         ],
