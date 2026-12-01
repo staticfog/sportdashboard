@@ -15,9 +15,22 @@
   },
   "results": {
     "status": "ok",
-    "updatedAt": "2026-11-29T23:59:03.847Z",
+    "updatedAt": "2026-12-01T10:43:37.156Z",
     "issues": [],
     "items": [
+      {
+        "id": "espn-401910056",
+        "date": "2026-11-29T23:00:00.000Z",
+        "timeKnown": true,
+        "competition": "NBA",
+        "home": true,
+        "opponent": "Atlanta Hawks",
+        "opponentShort": "ATL",
+        "status": "final",
+        "teamScore": 108,
+        "opponentScore": 132,
+        "outcome": "V"
+      },
       {
         "id": "espn-401909326",
         "date": "2026-11-28T00:00:00.000Z",
@@ -69,40 +82,14 @@
         "teamScore": 97,
         "opponentScore": 96,
         "outcome": "W"
-      },
-      {
-        "id": "espn-401910021",
-        "date": "2026-11-20T01:00:00.000Z",
-        "timeKnown": true,
-        "competition": "NBA",
-        "home": false,
-        "opponent": "Minnesota Timberwolves",
-        "opponentShort": "MIN",
-        "status": "final",
-        "teamScore": 102,
-        "opponentScore": 99,
-        "outcome": "W"
       }
     ]
   },
   "fixtures": {
     "status": "ok",
-    "updatedAt": "2026-11-29T23:59:03.847Z",
+    "updatedAt": "2026-12-01T10:43:37.156Z",
     "issues": [],
     "items": [
-      {
-        "id": "espn-401910056",
-        "date": "2026-11-29T23:00:00.000Z",
-        "timeKnown": true,
-        "competition": "NBA",
-        "home": true,
-        "opponent": "Atlanta Hawks",
-        "opponentShort": "ATL",
-        "status": "live",
-        "teamScore": null,
-        "opponentScore": null,
-        "outcome": null
-      },
       {
         "id": "espn-401910071",
         "date": "2026-12-02T01:00:00.000Z",
@@ -141,6 +128,19 @@
         "teamScore": null,
         "opponentScore": null,
         "outcome": null
+      },
+      {
+        "id": "espn-401937107",
+        "date": "2026-12-11T00:00:00.000Z",
+        "timeKnown": true,
+        "competition": "NBA",
+        "home": false,
+        "opponent": "Charlotte Hornets",
+        "opponentShort": "CHA",
+        "status": "scheduled",
+        "teamScore": null,
+        "opponentScore": null,
+        "outcome": null
       }
     ]
   },
@@ -148,7 +148,7 @@
     {
       "label": "Stand",
       "status": "ok",
-      "updatedAt": "2026-11-29T23:59:03.847Z",
+      "updatedAt": "2026-12-01T10:43:37.156Z",
       "table": {
         "name": "Atlantic",
         "columns": [
@@ -174,22 +174,22 @@
           },
           {
             "rank": 2,
-            "team": "New York Knicks",
-            "short": "NY",
-            "highlight": true,
+            "team": "Boston Celtics",
+            "short": "BOS",
+            "highlight": false,
             "values": [
-              "12",
-              "7",
-              ".632",
+              "13",
+              "8",
+              ".619",
               "3",
-              "L1"
+              "W1"
             ]
           },
           {
             "rank": 3,
-            "team": "Boston Celtics",
-            "short": "BOS",
-            "highlight": false,
+            "team": "New York Knicks",
+            "short": "NY",
+            "highlight": true,
             "values": [
               "12",
               "8",
@@ -204,11 +204,11 @@
             "short": "TOR",
             "highlight": false,
             "values": [
-              "7",
+              "8",
               "11",
-              ".389",
-              "7.5",
-              "W1"
+              ".421",
+              "7",
+              "W2"
             ]
           },
           {
@@ -218,10 +218,10 @@
             "highlight": false,
             "values": [
               "5",
-              "14",
-              ".263",
-              "10",
-              "W1"
+              "15",
+              ".250",
+              "10.5",
+              "L1"
             ]
           }
         ]
@@ -230,60 +230,60 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-11-29T23:59:03.847Z",
+    "updatedAt": "2026-12-01T10:43:37.156Z",
     "failedSources": [],
     "items": [
       {
-        "title": "Game Discussion Thread: Knicks vs. Hawks, November 29, 2026",
-        "url": "https://www.postingandtoasting.com/knicks-game-threads/91747/game-discussion-thread-knicks-vs-hawks-november-29-2026",
-        "date": "2026-11-29T22:30:00.000Z",
+        "title": "Game Preview: Knicks at Bulls, December 1, 2026",
+        "url": "https://www.postingandtoasting.com/knicks-game-previews/91800/game-preview-knicks-at-bulls-december-1-2026",
+        "date": "2026-12-01T07:00:00.000Z",
         "source": "Posting and Toasting"
       },
       {
-        "title": "Game Preview: Knicks vs. Hawks, November 29, 2026",
-        "url": "https://www.postingandtoasting.com/knicks-game-previews/91767/game-preview-knicks-vs-hawks-november-29-2026",
-        "date": "2026-11-29T20:35:06.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "Knicks Bulletin: ‘I’ve never been a steal guy’",
-        "url": "https://www.postingandtoasting.com/knicks-news/91750/knicks-bulletin-ive-never-been-a-steal-guy",
-        "date": "2026-11-29T15:00:00.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "NBA&#8217;s Last 2 Minute Report shows Knicks biffed by the refs late in loss to Miami",
-        "url": "https://www.postingandtoasting.com/knicks-news/91741/nba-last-2-minute-report-knicks-heat-giannis-antetokounmpo-travel",
-        "date": "2026-11-29T01:15:50.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "Knicks udpate Miles McBride’s injury in concerning development",
-        "url": "https://www.postingandtoasting.com/knicks-injury-report/91728/knicks-udpate-miles-mcbrides-injury-in-concerning-development",
-        "date": "2026-11-28T18:58:45.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "Mike Brown wants more consistency on offense after Knicks lose close one to Heat",
-        "url": "https://www.espn.com/nba/story/_/id/50619152/mike-brown-calls-more-consistency-offense-knicks-lose-close-one-heat",
-        "date": "2026-11-28T18:00:22.000Z",
+        "title": "Defending champ Knicks won't visit White House, sources say",
+        "url": "https://www.espn.com/nba/story/_/id/50646922/defending-champ-knicks-visit-white-house-sources-say",
+        "date": "2026-11-30T20:34:12.000Z",
         "source": "ESPN"
+      },
+      {
+        "title": "Knicks Bulletin: ‘I called both in for a meeting and told them it’s going to be hard’",
+        "url": "https://www.postingandtoasting.com/knicks-news/91809/knicks-bulletin-i-called-both-in-for-a-meeting-and-told-them-its-going-to-be-hard",
+        "date": "2026-11-30T15:30:00.000Z",
+        "source": "Posting and Toasting"
+      },
+      {
+        "title": "Hawks 132, Knicks 108: “Relentless play vs. lackadaisical effort”",
+        "url": "https://www.postingandtoasting.com/knicks-analysis/91796/hawks-132-knicks-108-relentless-play-vs-lackadaisical-effort",
+        "date": "2026-11-30T13:46:00.000Z",
+        "source": "Posting and Toasting"
+      },
+      {
+        "title": "New York faces Chicago, aims for 4th straight road win",
+        "url": "http://www.espn.com/nba/preview?gameId=401910071",
+        "date": "2026-11-30T07:03:36.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Hawks 132, Knicks 108: Scenes from porous perimeter play and rotten rebounding",
+        "url": "https://www.postingandtoasting.com/knicks-scores-results/91776/hawks-132-knicks-108-scenes-from-porous-perimeter-play-and-rotten-rebounding",
+        "date": "2026-11-30T01:45:47.000Z",
+        "source": "Posting and Toasting"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "Na vier zeges op rij verloren de Knicks op 28 nov thuis van Miami Heat (105-108). Met 12-7 staan ze tweede van vijf in de Atlantic, op 3 wedstrijden van de koploper. In het nieuws: het Last 2 Minute Report over die nederlaag en een blessure-update over Miles McBride.",
-    "hash": "eb6783d6e23d11cd5aa71a4ece93b26e92b01ddfa7983d973a2703e0e2d78657",
-    "generatedAt": "2026-11-29T23:59:03.847Z",
+    "text": "De Knicks verloren hun laatste twee thuisduels, na drie zeges op rij, met als laatste 108-132 tegen Atlanta Hawks op 30 nov. Met 12-8 staan ze derde van vijf in de Atlantic, 3,5 duels achter de koploper. In het nieuws: volgens bronnen van ESPN gaan de Knicks als titelverdediger niet naar het Witte Huis.",
+    "hash": "1ba1e2c67b2d4a7676216e553269933a0de14d5caeaf9bf36895361315212ff5",
+    "generatedAt": "2026-12-01T10:43:37.156Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-11-29T23:59:03.847Z",
+  "updatedAt": "2026-12-01T10:43:37.156Z",
   "sections": {
     "games:espn-basketball/nba-18": {
       "status": "ok",
-      "updatedAt": "2026-11-29T23:59:03.847Z",
+      "updatedAt": "2026-12-01T10:43:37.156Z",
       "data": [
         {
           "id": "espn-401909089",
@@ -540,10 +540,10 @@
           "home": true,
           "opponent": "Atlanta Hawks",
           "opponentShort": "ATL",
-          "status": "live",
-          "teamScore": null,
-          "opponentScore": null,
-          "outcome": null
+          "status": "final",
+          "teamScore": 108,
+          "opponentScore": 132,
+          "outcome": "V"
         },
         {
           "id": "espn-401910071",
@@ -1356,7 +1356,7 @@
     },
     "standings:espn-basketball/nba-18": {
       "status": "ok",
-      "updatedAt": "2026-11-29T23:59:03.847Z",
+      "updatedAt": "2026-12-01T10:43:37.156Z",
       "data": {
         "name": "Atlantic",
         "columns": [
@@ -1382,22 +1382,22 @@
           },
           {
             "rank": 2,
-            "team": "New York Knicks",
-            "short": "NY",
-            "highlight": true,
+            "team": "Boston Celtics",
+            "short": "BOS",
+            "highlight": false,
             "values": [
-              "12",
-              "7",
-              ".632",
+              "13",
+              "8",
+              ".619",
               "3",
-              "L1"
+              "W1"
             ]
           },
           {
             "rank": 3,
-            "team": "Boston Celtics",
-            "short": "BOS",
-            "highlight": false,
+            "team": "New York Knicks",
+            "short": "NY",
+            "highlight": true,
             "values": [
               "12",
               "8",
@@ -1412,11 +1412,11 @@
             "short": "TOR",
             "highlight": false,
             "values": [
-              "7",
+              "8",
               "11",
-              ".389",
-              "7.5",
-              "W1"
+              ".421",
+              "7",
+              "W2"
             ]
           },
           {
@@ -1426,10 +1426,10 @@
             "highlight": false,
             "values": [
               "5",
-              "14",
-              ".263",
-              "10",
-              "W1"
+              "15",
+              ".250",
+              "10.5",
+              "L1"
             ]
           }
         ]
@@ -1438,44 +1438,44 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-11-29T23:59:03.847Z",
+      "updatedAt": "2026-12-01T10:43:37.156Z",
       "data": {
         "items": [
           {
-            "title": "Game Discussion Thread: Knicks vs. Hawks, November 29, 2026",
-            "url": "https://www.postingandtoasting.com/knicks-game-threads/91747/game-discussion-thread-knicks-vs-hawks-november-29-2026",
-            "date": "2026-11-29T22:30:00.000Z",
+            "title": "Game Preview: Knicks at Bulls, December 1, 2026",
+            "url": "https://www.postingandtoasting.com/knicks-game-previews/91800/game-preview-knicks-at-bulls-december-1-2026",
+            "date": "2026-12-01T07:00:00.000Z",
             "source": "Posting and Toasting"
           },
           {
-            "title": "Game Preview: Knicks vs. Hawks, November 29, 2026",
-            "url": "https://www.postingandtoasting.com/knicks-game-previews/91767/game-preview-knicks-vs-hawks-november-29-2026",
-            "date": "2026-11-29T20:35:06.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Knicks Bulletin: ‘I’ve never been a steal guy’",
-            "url": "https://www.postingandtoasting.com/knicks-news/91750/knicks-bulletin-ive-never-been-a-steal-guy",
-            "date": "2026-11-29T15:00:00.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "NBA&#8217;s Last 2 Minute Report shows Knicks biffed by the refs late in loss to Miami",
-            "url": "https://www.postingandtoasting.com/knicks-news/91741/nba-last-2-minute-report-knicks-heat-giannis-antetokounmpo-travel",
-            "date": "2026-11-29T01:15:50.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Knicks udpate Miles McBride’s injury in concerning development",
-            "url": "https://www.postingandtoasting.com/knicks-injury-report/91728/knicks-udpate-miles-mcbrides-injury-in-concerning-development",
-            "date": "2026-11-28T18:58:45.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Mike Brown wants more consistency on offense after Knicks lose close one to Heat",
-            "url": "https://www.espn.com/nba/story/_/id/50619152/mike-brown-calls-more-consistency-offense-knicks-lose-close-one-heat",
-            "date": "2026-11-28T18:00:22.000Z",
+            "title": "Defending champ Knicks won't visit White House, sources say",
+            "url": "https://www.espn.com/nba/story/_/id/50646922/defending-champ-knicks-visit-white-house-sources-say",
+            "date": "2026-11-30T20:34:12.000Z",
             "source": "ESPN"
+          },
+          {
+            "title": "Knicks Bulletin: ‘I called both in for a meeting and told them it’s going to be hard’",
+            "url": "https://www.postingandtoasting.com/knicks-news/91809/knicks-bulletin-i-called-both-in-for-a-meeting-and-told-them-its-going-to-be-hard",
+            "date": "2026-11-30T15:30:00.000Z",
+            "source": "Posting and Toasting"
+          },
+          {
+            "title": "Hawks 132, Knicks 108: “Relentless play vs. lackadaisical effort”",
+            "url": "https://www.postingandtoasting.com/knicks-analysis/91796/hawks-132-knicks-108-relentless-play-vs-lackadaisical-effort",
+            "date": "2026-11-30T13:46:00.000Z",
+            "source": "Posting and Toasting"
+          },
+          {
+            "title": "New York faces Chicago, aims for 4th straight road win",
+            "url": "http://www.espn.com/nba/preview?gameId=401910071",
+            "date": "2026-11-30T07:03:36.000Z",
+            "source": "ESPN"
+          },
+          {
+            "title": "Hawks 132, Knicks 108: Scenes from porous perimeter play and rotten rebounding",
+            "url": "https://www.postingandtoasting.com/knicks-scores-results/91776/hawks-132-knicks-108-scenes-from-porous-perimeter-play-and-rotten-rebounding",
+            "date": "2026-11-30T01:45:47.000Z",
+            "source": "Posting and Toasting"
           }
         ],
         "failedSources": [],
