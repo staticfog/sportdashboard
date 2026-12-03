@@ -15,9 +15,22 @@
   },
   "results": {
     "status": "ok",
-    "updatedAt": "2026-12-02T08:49:11.270Z",
+    "updatedAt": "2026-12-03T11:21:00.101Z",
     "issues": [],
     "items": [
+      {
+        "id": "espn-401910080",
+        "date": "2026-12-03T01:00:00.000Z",
+        "timeKnown": true,
+        "competition": "NBA",
+        "home": false,
+        "opponent": "Milwaukee Bucks",
+        "opponentShort": "MIL",
+        "status": "final",
+        "teamScore": 103,
+        "opponentScore": 114,
+        "outcome": "V"
+      },
       {
         "id": "espn-401910071",
         "date": "2026-12-02T01:00:00.000Z",
@@ -69,40 +82,14 @@
         "teamScore": 121,
         "opponentScore": 102,
         "outcome": "W"
-      },
-      {
-        "id": "espn-401910034",
-        "date": "2026-11-23T01:00:00.000Z",
-        "timeKnown": true,
-        "competition": "NBA",
-        "home": true,
-        "opponent": "Indiana Pacers",
-        "opponentShort": "IND",
-        "status": "final",
-        "teamScore": 113,
-        "opponentScore": 106,
-        "outcome": "W"
       }
     ]
   },
   "fixtures": {
     "status": "ok",
-    "updatedAt": "2026-12-02T08:49:11.270Z",
+    "updatedAt": "2026-12-03T11:21:00.101Z",
     "issues": [],
     "items": [
-      {
-        "id": "espn-401910080",
-        "date": "2026-12-03T01:00:00.000Z",
-        "timeKnown": true,
-        "competition": "NBA",
-        "home": false,
-        "opponent": "Milwaukee Bucks",
-        "opponentShort": "MIL",
-        "status": "scheduled",
-        "teamScore": null,
-        "opponentScore": null,
-        "outcome": null
-      },
       {
         "id": "espn-401937099",
         "date": "2026-12-06T23:00:00.000Z",
@@ -141,6 +128,19 @@
         "teamScore": null,
         "opponentScore": null,
         "outcome": null
+      },
+      {
+        "id": "espn-401910111",
+        "date": "2026-12-15T01:30:00.000Z",
+        "timeKnown": true,
+        "competition": "NBA",
+        "home": false,
+        "opponent": "Houston Rockets",
+        "opponentShort": "HOU",
+        "status": "scheduled",
+        "teamScore": null,
+        "opponentScore": null,
+        "outcome": null
       }
     ]
   },
@@ -148,7 +148,7 @@
     {
       "label": "Stand",
       "status": "ok",
-      "updatedAt": "2026-12-02T08:49:11.270Z",
+      "updatedAt": "2026-12-03T11:21:00.101Z",
       "table": {
         "name": "Atlantic",
         "columns": [
@@ -165,11 +165,11 @@
             "short": "PHI",
             "highlight": false,
             "values": [
-              "17",
+              "18",
               "5",
-              ".773",
+              ".783",
               "-",
-              "W1"
+              "W2"
             ]
           },
           {
@@ -178,11 +178,11 @@
             "short": "BOS",
             "highlight": false,
             "values": [
-              "13",
+              "14",
               "8",
-              ".619",
+              ".636",
               "3.5",
-              "W1"
+              "W2"
             ]
           },
           {
@@ -192,10 +192,10 @@
             "highlight": true,
             "values": [
               "12",
-              "9",
-              ".571",
-              "4.5",
-              "L3"
+              "10",
+              ".545",
+              "5.5",
+              "L4"
             ]
           },
           {
@@ -205,10 +205,10 @@
             "highlight": false,
             "values": [
               "8",
-              "12",
-              ".400",
-              "8",
-              "L1"
+              "13",
+              ".381",
+              "9",
+              "L2"
             ]
           },
           {
@@ -217,11 +217,11 @@
             "short": "BKN",
             "highlight": false,
             "values": [
-              "5",
+              "6",
               "15",
-              ".250",
+              ".286",
               "11",
-              "L1"
+              "W1"
             ]
           }
         ]
@@ -230,60 +230,60 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-02T08:49:11.270Z",
+    "updatedAt": "2026-12-03T11:21:00.101Z",
     "failedSources": [],
     "items": [
       {
-        "title": "Surging Bulls rally to beat Knicks, are 'more connected' after 1-9 start",
-        "url": "https://www.espn.com/nba/story/_/id/50661102/bulls-continue-turnaround-double-digit-comeback-win-vs-knicks",
-        "date": "2026-12-02T07:26:51.000Z",
-        "source": "ESPN"
-      },
-      {
-        "title": "New York faces Milwaukee, aims to break 3-game skid",
-        "url": "http://www.espn.com/nba/preview?gameId=401910080",
-        "date": "2026-12-02T07:03:38.000Z",
-        "source": "ESPN"
-      },
-      {
-        "title": "Bulls 123, Knicks 117: Scenes from spicy shooting, weird whistles, and poor defense",
-        "url": "https://www.postingandtoasting.com/knicks-scores-results/91845/bulls-123-knicks-117-scenes-from-spicy-shooting-weird-whistles-and-poor-defense",
-        "date": "2026-12-02T03:57:39.000Z",
+        "title": "Bucks 114, Knicks 103: Scenes from getting Koozed and Kel’eled in Milwaukee",
+        "url": "https://www.postingandtoasting.com/knicks-scores-results/91895/bucks-114-knicks-103-scenes-from-getting-koozed-and-keleled-in-milwaukee",
+        "date": "2026-12-03T03:59:47.000Z",
         "source": "Posting and Toasting"
       },
       {
-        "title": "Matas Buzelis, Jalen Smith each score 26 as Bulls beat Knicks 123-117 for 4th straight win",
-        "url": "http://www.espn.com/nba/recap?gameId=401910071",
-        "date": "2026-12-02T03:54:32.000Z",
+        "title": "Kuzma, Ware lead Bucks to 114-103 victory over Towns-less Knicks",
+        "url": "http://www.espn.com/nba/recap?gameId=401910080",
+        "date": "2026-12-03T03:43:32.000Z",
         "source": "ESPN"
       },
       {
-        "title": "Game Discussion Thread: Knicks at Bulls, December 1, 2026",
-        "url": "https://www.postingandtoasting.com/knicks-game-threads/91826/game-discussion-thread-knicks-at-bulls-december-1-2026",
-        "date": "2026-12-02T00:30:00.000Z",
+        "title": "Knicks' Karl-Anthony Towns out vs. Bucks with Achilles soreness",
+        "url": "https://www.espn.com/nba/story/_/id/50669153/karl-anthony-towns-vs-bucks-achilles-soreness",
+        "date": "2026-12-03T00:30:22.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Game Discussion Thread: Knicks at Bucks, December 2, 2026",
+        "url": "https://www.postingandtoasting.com/knicks-game-threads/91863/game-discussion-thread-knicks-at-bucks-december-2-2026",
+        "date": "2026-12-03T00:30:00.000Z",
         "source": "Posting and Toasting"
       },
       {
-        "title": "Knicks Bulletin: ‘No, not yet’",
-        "url": "https://www.postingandtoasting.com/knicks-news/91823/knicks-bulletin-no-not-yet",
-        "date": "2026-12-01T15:30:00.000Z",
+        "title": "Game Preview: Knicks at Bucks, December 2, 2026",
+        "url": "https://www.postingandtoasting.com/knicks-game-previews/91884/game-preview-knicks-at-bucks-december-2-2026",
+        "date": "2026-12-02T19:05:01.000Z",
+        "source": "Posting and Toasting"
+      },
+      {
+        "title": "Knicks refuse White House visit despite James Dolan’s persistence",
+        "url": "https://www.postingandtoasting.com/knicks-news/91846/knicks-refuse-white-house-visit-despite-james-dolans-persistence",
+        "date": "2026-12-02T18:08:32.000Z",
         "source": "Posting and Toasting"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De New York Knicks verloren drie wedstrijden op rij, het laatst op 2 december met 117-123 bij de Chicago Bulls. Daarvoor wonnen ze twee keer. In de Atlantic staan ze derde van vijf met 12 zeges en 9 nederlagen, 4,5 wedstrijd achter de koploper. In het nieuws: de Knicks willen de reeks van drie nederlagen doorbreken.",
-    "hash": "85a51908369828e76d40a86678afcfae176f7fbd195664843cc8d2d510f99750",
-    "generatedAt": "2026-12-02T08:49:11.270Z",
+    "text": "De Knicks verloren vier wedstrijden op rij, laatst op 3 december met 103-114 bij Milwaukee Bucks. Met 12 zeges en 10 nederlagen staan ze derde van vijf in de Atlantic, op 5,5 wedstrijden achterstand. In het nieuws: Karl-Anthony Towns ontbrak tegen de Bucks met achillespeesklachten.",
+    "hash": "625c2f4ee05d95d2ce8cc84a8a7480437fb314384773d0dde59dab65330ba462",
+    "generatedAt": "2026-12-03T11:21:00.101Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-02T08:49:11.270Z",
+  "updatedAt": "2026-12-03T11:21:00.101Z",
   "sections": {
     "games:espn-basketball/nba-18": {
       "status": "ok",
-      "updatedAt": "2026-12-02T08:49:11.270Z",
+      "updatedAt": "2026-12-03T11:21:00.101Z",
       "data": [
         {
           "id": "espn-401909089",
@@ -566,10 +566,10 @@
           "home": false,
           "opponent": "Milwaukee Bucks",
           "opponentShort": "MIL",
-          "status": "scheduled",
-          "teamScore": null,
-          "opponentScore": null,
-          "outcome": null
+          "status": "final",
+          "teamScore": 103,
+          "opponentScore": 114,
+          "outcome": "V"
         },
         {
           "id": "espn-401937099",
@@ -1356,7 +1356,7 @@
     },
     "standings:espn-basketball/nba-18": {
       "status": "ok",
-      "updatedAt": "2026-12-02T08:49:11.270Z",
+      "updatedAt": "2026-12-03T11:21:00.101Z",
       "data": {
         "name": "Atlantic",
         "columns": [
@@ -1373,11 +1373,11 @@
             "short": "PHI",
             "highlight": false,
             "values": [
-              "17",
+              "18",
               "5",
-              ".773",
+              ".783",
               "-",
-              "W1"
+              "W2"
             ]
           },
           {
@@ -1386,11 +1386,11 @@
             "short": "BOS",
             "highlight": false,
             "values": [
-              "13",
+              "14",
               "8",
-              ".619",
+              ".636",
               "3.5",
-              "W1"
+              "W2"
             ]
           },
           {
@@ -1400,10 +1400,10 @@
             "highlight": true,
             "values": [
               "12",
-              "9",
-              ".571",
-              "4.5",
-              "L3"
+              "10",
+              ".545",
+              "5.5",
+              "L4"
             ]
           },
           {
@@ -1413,10 +1413,10 @@
             "highlight": false,
             "values": [
               "8",
-              "12",
-              ".400",
-              "8",
-              "L1"
+              "13",
+              ".381",
+              "9",
+              "L2"
             ]
           },
           {
@@ -1425,11 +1425,11 @@
             "short": "BKN",
             "highlight": false,
             "values": [
-              "5",
+              "6",
               "15",
-              ".250",
+              ".286",
               "11",
-              "L1"
+              "W1"
             ]
           }
         ]
@@ -1438,43 +1438,43 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-02T08:49:11.270Z",
+      "updatedAt": "2026-12-03T11:21:00.101Z",
       "data": {
         "items": [
           {
-            "title": "Surging Bulls rally to beat Knicks, are 'more connected' after 1-9 start",
-            "url": "https://www.espn.com/nba/story/_/id/50661102/bulls-continue-turnaround-double-digit-comeback-win-vs-knicks",
-            "date": "2026-12-02T07:26:51.000Z",
-            "source": "ESPN"
-          },
-          {
-            "title": "New York faces Milwaukee, aims to break 3-game skid",
-            "url": "http://www.espn.com/nba/preview?gameId=401910080",
-            "date": "2026-12-02T07:03:38.000Z",
-            "source": "ESPN"
-          },
-          {
-            "title": "Bulls 123, Knicks 117: Scenes from spicy shooting, weird whistles, and poor defense",
-            "url": "https://www.postingandtoasting.com/knicks-scores-results/91845/bulls-123-knicks-117-scenes-from-spicy-shooting-weird-whistles-and-poor-defense",
-            "date": "2026-12-02T03:57:39.000Z",
+            "title": "Bucks 114, Knicks 103: Scenes from getting Koozed and Kel’eled in Milwaukee",
+            "url": "https://www.postingandtoasting.com/knicks-scores-results/91895/bucks-114-knicks-103-scenes-from-getting-koozed-and-keleled-in-milwaukee",
+            "date": "2026-12-03T03:59:47.000Z",
             "source": "Posting and Toasting"
           },
           {
-            "title": "Matas Buzelis, Jalen Smith each score 26 as Bulls beat Knicks 123-117 for 4th straight win",
-            "url": "http://www.espn.com/nba/recap?gameId=401910071",
-            "date": "2026-12-02T03:54:32.000Z",
+            "title": "Kuzma, Ware lead Bucks to 114-103 victory over Towns-less Knicks",
+            "url": "http://www.espn.com/nba/recap?gameId=401910080",
+            "date": "2026-12-03T03:43:32.000Z",
             "source": "ESPN"
           },
           {
-            "title": "Game Discussion Thread: Knicks at Bulls, December 1, 2026",
-            "url": "https://www.postingandtoasting.com/knicks-game-threads/91826/game-discussion-thread-knicks-at-bulls-december-1-2026",
-            "date": "2026-12-02T00:30:00.000Z",
+            "title": "Knicks' Karl-Anthony Towns out vs. Bucks with Achilles soreness",
+            "url": "https://www.espn.com/nba/story/_/id/50669153/karl-anthony-towns-vs-bucks-achilles-soreness",
+            "date": "2026-12-03T00:30:22.000Z",
+            "source": "ESPN"
+          },
+          {
+            "title": "Game Discussion Thread: Knicks at Bucks, December 2, 2026",
+            "url": "https://www.postingandtoasting.com/knicks-game-threads/91863/game-discussion-thread-knicks-at-bucks-december-2-2026",
+            "date": "2026-12-03T00:30:00.000Z",
             "source": "Posting and Toasting"
           },
           {
-            "title": "Knicks Bulletin: ‘No, not yet’",
-            "url": "https://www.postingandtoasting.com/knicks-news/91823/knicks-bulletin-no-not-yet",
-            "date": "2026-12-01T15:30:00.000Z",
+            "title": "Game Preview: Knicks at Bucks, December 2, 2026",
+            "url": "https://www.postingandtoasting.com/knicks-game-previews/91884/game-preview-knicks-at-bucks-december-2-2026",
+            "date": "2026-12-02T19:05:01.000Z",
+            "source": "Posting and Toasting"
+          },
+          {
+            "title": "Knicks refuse White House visit despite James Dolan’s persistence",
+            "url": "https://www.postingandtoasting.com/knicks-news/91846/knicks-refuse-white-house-visit-despite-james-dolans-persistence",
+            "date": "2026-12-02T18:08:32.000Z",
             "source": "Posting and Toasting"
           }
         ],
