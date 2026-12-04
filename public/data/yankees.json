@@ -177,7 +177,7 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-02T08:49:11.270Z",
+    "updatedAt": "2026-12-04T07:47:49.637Z",
     "failedSources": [],
     "items": [
       {
@@ -187,46 +187,46 @@
         "source": "MLB.com"
       },
       {
-        "title": "More CBA updates and information",
-        "url": "https://www.mlb.com/level-the-playing-field",
-        "date": "2026-12-02T05:05:26.000Z",
-        "source": "MLB.com"
-      },
-      {
         "title": "GM Brian Cashman says Yankees looking at all options to fill needs",
         "url": "https://www.espn.com/mlb/story/_/id/50660329/gm-brian-cashman-says-yankees-looking-all-options-fill-needs",
         "date": "2026-12-02T05:04:40.000Z",
         "source": "ESPN"
       },
       {
-        "title": "Without agreement on new CBA, MLB commences lockout",
-        "url": "https://www.mlb.com/yankees/news/mlb-lockout-begins-december-2-2026",
-        "date": "2026-12-02T05:01:00.000Z",
-        "source": "MLB.com"
-      },
-      {
-        "title": "A note about our website content",
-        "url": "https://www.mlb.com/yankees/news/a-note-about-our-website-content",
-        "date": "2026-12-02T05:01:00.000Z",
-        "source": "MLB.com"
-      },
-      {
         "title": "These are the biggest trades in Yankees history",
         "url": "https://www.mlb.com/yankees/news/biggest-trades-in-yankees-history",
         "date": "2026-12-02T04:17:00.000Z",
+        "source": "MLB.com"
+      },
+      {
+        "title": "Busy Yankees trade José Caballero to Mariners, clear path for Anthony Volpe",
+        "url": "https://www.espn.com/mlb/story/_/id/50650127/yankees-trade-caballero-mariners-clear-path-volpe",
+        "date": "2026-12-01T12:27:50.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Best Yankees of all time, by uniform number",
+        "url": "https://www.mlb.com/yankees/news/best-yankees-players-by-uniform-number",
+        "date": "2026-10-27T22:52:00.000Z",
+        "source": "MLB.com"
+      },
+      {
+        "title": "Yankees' all-time retired numbers",
+        "url": "https://www.mlb.com/yankees/news/yankees-retired-numbers-c300027600",
+        "date": "2026-03-12T22:05:00.000Z",
         "source": "MLB.com"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Yankees zitten buiten het seizoen. Na twee zeges op de Boston Red Sox in de Wild Card Series verloren ze de AL Division Series met drie nederlagen op rij van de Tampa Bay Rays. In de AL East eindigden ze als tweede van vijf (93-68). In het nieuws: GM Brian Cashman zegt dat de Yankees alle opties bekijken.",
-    "hash": "8e62eab702cf43c301a1d0f5eead4b48cc0a72d4f4e16860a06694d714f2b74e",
-    "generatedAt": "2026-12-02T08:49:11.270Z",
+    "text": "De New York Yankees zitten buiten het seizoen. Na een 2-0 in de Wild Card Series tegen de Boston Red Sox verloren ze de AL Division Series met 0-3 van de Tampa Bay Rays; in de AL East staan ze tweede (93-68). In het nieuws: een ruil van José Caballero naar de Mariners.",
+    "hash": "13ba2496ec5ae28779189b72b5ab65c7301ef7b1c66c0a855db6b00a4d67bb5b",
+    "generatedAt": "2026-12-04T07:47:49.637Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-02T08:49:11.270Z",
+  "updatedAt": "2026-12-04T07:47:49.637Z",
   "sections": {
     "games:mlb-147": {
       "status": "ok",
@@ -2542,7 +2542,7 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-02T08:49:11.270Z",
+      "updatedAt": "2026-12-04T07:47:49.637Z",
       "data": {
         "items": [
           {
@@ -2552,33 +2552,33 @@
             "source": "MLB.com"
           },
           {
-            "title": "More CBA updates and information",
-            "url": "https://www.mlb.com/level-the-playing-field",
-            "date": "2026-12-02T05:05:26.000Z",
-            "source": "MLB.com"
-          },
-          {
             "title": "GM Brian Cashman says Yankees looking at all options to fill needs",
             "url": "https://www.espn.com/mlb/story/_/id/50660329/gm-brian-cashman-says-yankees-looking-all-options-fill-needs",
             "date": "2026-12-02T05:04:40.000Z",
             "source": "ESPN"
           },
           {
-            "title": "Without agreement on new CBA, MLB commences lockout",
-            "url": "https://www.mlb.com/yankees/news/mlb-lockout-begins-december-2-2026",
-            "date": "2026-12-02T05:01:00.000Z",
-            "source": "MLB.com"
-          },
-          {
-            "title": "A note about our website content",
-            "url": "https://www.mlb.com/yankees/news/a-note-about-our-website-content",
-            "date": "2026-12-02T05:01:00.000Z",
-            "source": "MLB.com"
-          },
-          {
             "title": "These are the biggest trades in Yankees history",
             "url": "https://www.mlb.com/yankees/news/biggest-trades-in-yankees-history",
             "date": "2026-12-02T04:17:00.000Z",
+            "source": "MLB.com"
+          },
+          {
+            "title": "Busy Yankees trade José Caballero to Mariners, clear path for Anthony Volpe",
+            "url": "https://www.espn.com/mlb/story/_/id/50650127/yankees-trade-caballero-mariners-clear-path-volpe",
+            "date": "2026-12-01T12:27:50.000Z",
+            "source": "ESPN"
+          },
+          {
+            "title": "Best Yankees of all time, by uniform number",
+            "url": "https://www.mlb.com/yankees/news/best-yankees-players-by-uniform-number",
+            "date": "2026-10-27T22:52:00.000Z",
+            "source": "MLB.com"
+          },
+          {
+            "title": "Yankees' all-time retired numbers",
+            "url": "https://www.mlb.com/yankees/news/yankees-retired-numbers-c300027600",
+            "date": "2026-03-12T22:05:00.000Z",
             "source": "MLB.com"
           }
         ],
