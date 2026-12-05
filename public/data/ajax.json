@@ -149,7 +149,7 @@
     {
       "label": "Eredivisie",
       "status": "ok",
-      "updatedAt": "2026-11-29T23:59:03.847Z",
+      "updatedAt": "2026-12-05T07:29:02.786Z",
       "table": {
         "name": "Eredivisie",
         "columns": [
@@ -307,12 +307,12 @@
             "short": "GRO",
             "highlight": false,
             "values": [
-              "14",
+              "15",
               "4",
-              "4",
+              "5",
               "6",
               "-1",
-              "16"
+              "17"
             ]
           },
           {
@@ -377,12 +377,12 @@
             "short": "TEL",
             "highlight": false,
             "values": [
-              "14",
+              "15",
               "2",
-              "4",
+              "5",
               "8",
               "-10",
-              "10"
+              "11"
             ]
           },
           {
@@ -941,9 +941,27 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-04T07:47:49.637Z",
+    "updatedAt": "2026-12-05T07:29:02.786Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "Klassieker in achtste finales? Ajax treft winnaar van duel tussen GVVV en Feyenoord",
+        "url": "https://www.parool.nl/sport/klassieker-in-achtste-finales-ajax-treft-winnaar-van-duel-tussen-gvvv-en-feyenoord~b0ff12aa/",
+        "date": "2026-12-04T18:23:00.000Z",
+        "source": "Het Parool"
+      },
+      {
+        "title": "Mogelijk Ajax-Feyenoord en Eindhovens onderonsje in volgende bekerronde",
+        "url": "https://nos.nl/l/2642278",
+        "date": "2026-12-04T17:02:39.000Z",
+        "source": "NOS"
+      },
+      {
+        "title": "Mohamed Abdalla (17) klopt aan de deur bij Ajax 1, maar kan Cruijff hem langer aan de club verbinden?",
+        "url": "https://www.parool.nl/ajax/mohamed-abdalla-17-klopt-aan-de-deur-bij-ajax-1-maar-kan-cruijff-hem-langer-aan-de-club-verbinden~b6ca9fd2/",
+        "date": "2026-12-04T16:00:00.000Z",
+        "source": "Het Parool"
+      },
       {
         "title": "Net nu Wijndal weer opkrabbelde, raakt hij zwaar geblesseerd. Welke opties heeft Ajax nog op linksback?",
         "url": "https://www.parool.nl/sport/net-nu-wijndal-weer-opkrabbelde-raakt-hij-zwaar-geblesseerd-welke-opties-heeft-ajax-nog-op-linksback~beb164cd/",
@@ -961,36 +979,18 @@
         "url": "https://www.parool.nl/ajax/ajax-naar-achtste-finales-na-doelpuntrijk-duel-met-fc-den-bosch~bbb5198f/",
         "date": "2026-12-03T19:00:00.000Z",
         "source": "Het Parool"
-      },
-      {
-        "title": "Zware klap voor Owen Wijndal: Ajax-linksback rest van het seizoen uitgeschakeld door zware knieblessure",
-        "url": "https://www.parool.nl/ajax/zware-klap-voor-owen-wijndal-ajax-linksback-rest-van-het-seizoen-uitgeschakeld-door-zware-knieblessure~bee384e0/",
-        "date": "2026-12-03T18:49:00.000Z",
-        "source": "Het Parool"
-      },
-      {
-        "title": "Deze doorgebroken talenten bij Ajax hebben een aflopend contract: voor een ‘prikkie’ op te halen",
-        "url": "https://www.parool.nl/ajax/deze-doorgebroken-talenten-bij-ajax-hebben-een-aflopend-contract-voor-een-prikkie-op-te-halen~bffe28ffd/",
-        "date": "2026-12-03T07:31:54.000Z",
-        "source": "Het Parool"
-      },
-      {
-        "title": "Ajax supervisory board member Marry de Gaay Fortman wrote a book about speaking up in the workplace: ‘Ajax is a next-level man’s world’",
-        "url": "https://www.parool.nl/amsterdam-news/ajax-supervisory-board-member-marry-de-gaay-fortman-wrote-a-book-about-speaking-up-in-the-workplace-ajax-is-a-next-level-man-s-world~be030630/",
-        "date": "2026-12-02T19:00:49.000Z",
-        "source": "Het Parool"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "Ajax is ongeslagen in de laatste vijf wedstrijden (drie keer winst, twee keer gelijk), met als laatste een 1-1 bij Feyenoord op 29 november. Ajax staat derde in de Eredivisie en vierde in de Conference League. In het nieuws: Owen Wijndal zou de rest van het seizoen uitgeschakeld zijn door een zware knieblessure.",
-    "hash": "95fc75605546920cec7d6a21de8fa6153f2f2b5a0262975de70e12a8d82ea4ec",
-    "generatedAt": "2026-12-04T07:47:49.637Z",
+    "text": "Ajax is ongeslagen in de laatste vijf duels: drie zeges en twee gelijke spelen, waaronder 1-1 bij Feyenoord op 29 november. Ajax staat derde in de Eredivisie en vierde in de Conference League. In het nieuws: Ajax is door in de beker en treft in de achtste finales mogelijk Feyenoord. Er wordt ook geschreven over een zware blessure van Wijndal.",
+    "hash": "ce158712a362669b76c2718dc97fe4f93afd8d37c39c1fae459a3cff27e4550e",
+    "generatedAt": "2026-12-05T07:29:02.786Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-04T07:47:49.637Z",
+  "updatedAt": "2026-12-05T07:29:02.786Z",
   "sections": {
     "games:espn-soccer/ned.1-139": {
       "status": "ok",
@@ -1526,276 +1526,6 @@
       ],
       "error": null
     },
-    "standings:espn-soccer/ned.1-139": {
-      "status": "ok",
-      "updatedAt": "2026-11-29T23:59:03.847Z",
-      "data": {
-        "name": "Eredivisie",
-        "columns": [
-          "GS",
-          "W",
-          "G",
-          "V",
-          "DS",
-          "P"
-        ],
-        "rows": [
-          {
-            "rank": 1,
-            "team": "PSV Eindhoven",
-            "short": "PSV",
-            "highlight": false,
-            "values": [
-              "14",
-              "10",
-              "2",
-              "2",
-              "+32",
-              "32"
-            ]
-          },
-          {
-            "rank": 2,
-            "team": "FC Twente",
-            "short": "TWE",
-            "highlight": false,
-            "values": [
-              "14",
-              "9",
-              "3",
-              "2",
-              "+20",
-              "30"
-            ]
-          },
-          {
-            "rank": 3,
-            "team": "Ajax Amsterdam",
-            "short": "AJA",
-            "highlight": true,
-            "values": [
-              "14",
-              "8",
-              "5",
-              "1",
-              "+20",
-              "29"
-            ]
-          },
-          {
-            "rank": 4,
-            "team": "AZ Alkmaar",
-            "short": "AZ",
-            "highlight": false,
-            "values": [
-              "14",
-              "8",
-              "3",
-              "3",
-              "+12",
-              "27"
-            ]
-          },
-          {
-            "rank": 5,
-            "team": "Heerenveen",
-            "short": "HEE",
-            "highlight": false,
-            "values": [
-              "14",
-              "8",
-              "3",
-              "3",
-              "+11",
-              "27"
-            ]
-          },
-          {
-            "rank": 6,
-            "team": "Feyenoord Rotterdam",
-            "short": "FEY",
-            "highlight": false,
-            "values": [
-              "14",
-              "7",
-              "5",
-              "2",
-              "+18",
-              "26"
-            ]
-          },
-          {
-            "rank": 7,
-            "team": "Fortuna Sittard",
-            "short": "FOR",
-            "highlight": false,
-            "values": [
-              "14",
-              "6",
-              "5",
-              "3",
-              "0",
-              "23"
-            ]
-          },
-          {
-            "rank": 8,
-            "team": "SC Cambuur",
-            "short": "CAM",
-            "highlight": false,
-            "values": [
-              "14",
-              "5",
-              "4",
-              "5",
-              "-1",
-              "19"
-            ]
-          },
-          {
-            "rank": 9,
-            "team": "Go Ahead Eagles",
-            "short": "GAE",
-            "highlight": false,
-            "values": [
-              "14",
-              "4",
-              "5",
-              "5",
-              "-8",
-              "17"
-            ]
-          },
-          {
-            "rank": 10,
-            "team": "Excelsior",
-            "short": "EXC",
-            "highlight": false,
-            "values": [
-              "14",
-              "5",
-              "2",
-              "7",
-              "-11",
-              "17"
-            ]
-          },
-          {
-            "rank": 11,
-            "team": "FC Groningen",
-            "short": "GRO",
-            "highlight": false,
-            "values": [
-              "14",
-              "4",
-              "4",
-              "6",
-              "-1",
-              "16"
-            ]
-          },
-          {
-            "rank": 12,
-            "team": "PEC Zwolle",
-            "short": "PEC",
-            "highlight": false,
-            "values": [
-              "14",
-              "4",
-              "4",
-              "6",
-              "-9",
-              "16"
-            ]
-          },
-          {
-            "rank": 13,
-            "team": "FC Utrecht",
-            "short": "UTR",
-            "highlight": false,
-            "values": [
-              "14",
-              "4",
-              "3",
-              "7",
-              "-13",
-              "15"
-            ]
-          },
-          {
-            "rank": 14,
-            "team": "NEC Nijmegen",
-            "short": "NEC",
-            "highlight": false,
-            "values": [
-              "14",
-              "3",
-              "5",
-              "6",
-              "-5",
-              "14"
-            ]
-          },
-          {
-            "rank": 15,
-            "team": "Sparta Rotterdam",
-            "short": "SPA",
-            "highlight": false,
-            "values": [
-              "14",
-              "3",
-              "4",
-              "7",
-              "-12",
-              "13"
-            ]
-          },
-          {
-            "rank": 16,
-            "team": "Telstar",
-            "short": "TEL",
-            "highlight": false,
-            "values": [
-              "14",
-              "2",
-              "4",
-              "8",
-              "-10",
-              "10"
-            ]
-          },
-          {
-            "rank": 17,
-            "team": "ADO Den Haag",
-            "short": "ADO",
-            "highlight": false,
-            "values": [
-              "14",
-              "2",
-              "3",
-              "9",
-              "-13",
-              "9"
-            ]
-          },
-          {
-            "rank": 18,
-            "team": "Willem II",
-            "short": "WIL",
-            "highlight": false,
-            "values": [
-              "14",
-              "0",
-              "4",
-              "10",
-              "-30",
-              "4"
-            ]
-          }
-        ]
-      },
-      "error": null
-    },
     "standings:espn-soccer/uefa.europa.conf-139": {
       "status": "ok",
       "updatedAt": "2026-11-26T23:44:58.348Z",
@@ -2318,11 +2048,299 @@
       },
       "error": null
     },
+    "standings:espn-soccer/ned.1-139": {
+      "status": "ok",
+      "updatedAt": "2026-12-05T07:29:02.786Z",
+      "data": {
+        "name": "Eredivisie",
+        "columns": [
+          "GS",
+          "W",
+          "G",
+          "V",
+          "DS",
+          "P"
+        ],
+        "rows": [
+          {
+            "rank": 1,
+            "team": "PSV Eindhoven",
+            "short": "PSV",
+            "highlight": false,
+            "values": [
+              "14",
+              "10",
+              "2",
+              "2",
+              "+32",
+              "32"
+            ]
+          },
+          {
+            "rank": 2,
+            "team": "FC Twente",
+            "short": "TWE",
+            "highlight": false,
+            "values": [
+              "14",
+              "9",
+              "3",
+              "2",
+              "+20",
+              "30"
+            ]
+          },
+          {
+            "rank": 3,
+            "team": "Ajax Amsterdam",
+            "short": "AJA",
+            "highlight": true,
+            "values": [
+              "14",
+              "8",
+              "5",
+              "1",
+              "+20",
+              "29"
+            ]
+          },
+          {
+            "rank": 4,
+            "team": "AZ Alkmaar",
+            "short": "AZ",
+            "highlight": false,
+            "values": [
+              "14",
+              "8",
+              "3",
+              "3",
+              "+12",
+              "27"
+            ]
+          },
+          {
+            "rank": 5,
+            "team": "Heerenveen",
+            "short": "HEE",
+            "highlight": false,
+            "values": [
+              "14",
+              "8",
+              "3",
+              "3",
+              "+11",
+              "27"
+            ]
+          },
+          {
+            "rank": 6,
+            "team": "Feyenoord Rotterdam",
+            "short": "FEY",
+            "highlight": false,
+            "values": [
+              "14",
+              "7",
+              "5",
+              "2",
+              "+18",
+              "26"
+            ]
+          },
+          {
+            "rank": 7,
+            "team": "Fortuna Sittard",
+            "short": "FOR",
+            "highlight": false,
+            "values": [
+              "14",
+              "6",
+              "5",
+              "3",
+              "0",
+              "23"
+            ]
+          },
+          {
+            "rank": 8,
+            "team": "SC Cambuur",
+            "short": "CAM",
+            "highlight": false,
+            "values": [
+              "14",
+              "5",
+              "4",
+              "5",
+              "-1",
+              "19"
+            ]
+          },
+          {
+            "rank": 9,
+            "team": "Go Ahead Eagles",
+            "short": "GAE",
+            "highlight": false,
+            "values": [
+              "14",
+              "4",
+              "5",
+              "5",
+              "-8",
+              "17"
+            ]
+          },
+          {
+            "rank": 10,
+            "team": "Excelsior",
+            "short": "EXC",
+            "highlight": false,
+            "values": [
+              "14",
+              "5",
+              "2",
+              "7",
+              "-11",
+              "17"
+            ]
+          },
+          {
+            "rank": 11,
+            "team": "FC Groningen",
+            "short": "GRO",
+            "highlight": false,
+            "values": [
+              "15",
+              "4",
+              "5",
+              "6",
+              "-1",
+              "17"
+            ]
+          },
+          {
+            "rank": 12,
+            "team": "PEC Zwolle",
+            "short": "PEC",
+            "highlight": false,
+            "values": [
+              "14",
+              "4",
+              "4",
+              "6",
+              "-9",
+              "16"
+            ]
+          },
+          {
+            "rank": 13,
+            "team": "FC Utrecht",
+            "short": "UTR",
+            "highlight": false,
+            "values": [
+              "14",
+              "4",
+              "3",
+              "7",
+              "-13",
+              "15"
+            ]
+          },
+          {
+            "rank": 14,
+            "team": "NEC Nijmegen",
+            "short": "NEC",
+            "highlight": false,
+            "values": [
+              "14",
+              "3",
+              "5",
+              "6",
+              "-5",
+              "14"
+            ]
+          },
+          {
+            "rank": 15,
+            "team": "Sparta Rotterdam",
+            "short": "SPA",
+            "highlight": false,
+            "values": [
+              "14",
+              "3",
+              "4",
+              "7",
+              "-12",
+              "13"
+            ]
+          },
+          {
+            "rank": 16,
+            "team": "Telstar",
+            "short": "TEL",
+            "highlight": false,
+            "values": [
+              "15",
+              "2",
+              "5",
+              "8",
+              "-10",
+              "11"
+            ]
+          },
+          {
+            "rank": 17,
+            "team": "ADO Den Haag",
+            "short": "ADO",
+            "highlight": false,
+            "values": [
+              "14",
+              "2",
+              "3",
+              "9",
+              "-13",
+              "9"
+            ]
+          },
+          {
+            "rank": 18,
+            "team": "Willem II",
+            "short": "WIL",
+            "highlight": false,
+            "values": [
+              "14",
+              "0",
+              "4",
+              "10",
+              "-30",
+              "4"
+            ]
+          }
+        ]
+      },
+      "error": null
+    },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-04T07:47:49.637Z",
+      "updatedAt": "2026-12-05T07:29:02.786Z",
       "data": {
         "items": [
+          {
+            "title": "Klassieker in achtste finales? Ajax treft winnaar van duel tussen GVVV en Feyenoord",
+            "url": "https://www.parool.nl/sport/klassieker-in-achtste-finales-ajax-treft-winnaar-van-duel-tussen-gvvv-en-feyenoord~b0ff12aa/",
+            "date": "2026-12-04T18:23:00.000Z",
+            "source": "Het Parool"
+          },
+          {
+            "title": "Mogelijk Ajax-Feyenoord en Eindhovens onderonsje in volgende bekerronde",
+            "url": "https://nos.nl/l/2642278",
+            "date": "2026-12-04T17:02:39.000Z",
+            "source": "NOS"
+          },
+          {
+            "title": "Mohamed Abdalla (17) klopt aan de deur bij Ajax 1, maar kan Cruijff hem langer aan de club verbinden?",
+            "url": "https://www.parool.nl/ajax/mohamed-abdalla-17-klopt-aan-de-deur-bij-ajax-1-maar-kan-cruijff-hem-langer-aan-de-club-verbinden~b6ca9fd2/",
+            "date": "2026-12-04T16:00:00.000Z",
+            "source": "Het Parool"
+          },
           {
             "title": "Net nu Wijndal weer opkrabbelde, raakt hij zwaar geblesseerd. Welke opties heeft Ajax nog op linksback?",
             "url": "https://www.parool.nl/sport/net-nu-wijndal-weer-opkrabbelde-raakt-hij-zwaar-geblesseerd-welke-opties-heeft-ajax-nog-op-linksback~beb164cd/",
@@ -2339,24 +2357,6 @@
             "title": "Ajax naar achtste finales na doelpuntrijk duel met FC Den Bosch",
             "url": "https://www.parool.nl/ajax/ajax-naar-achtste-finales-na-doelpuntrijk-duel-met-fc-den-bosch~bbb5198f/",
             "date": "2026-12-03T19:00:00.000Z",
-            "source": "Het Parool"
-          },
-          {
-            "title": "Zware klap voor Owen Wijndal: Ajax-linksback rest van het seizoen uitgeschakeld door zware knieblessure",
-            "url": "https://www.parool.nl/ajax/zware-klap-voor-owen-wijndal-ajax-linksback-rest-van-het-seizoen-uitgeschakeld-door-zware-knieblessure~bee384e0/",
-            "date": "2026-12-03T18:49:00.000Z",
-            "source": "Het Parool"
-          },
-          {
-            "title": "Deze doorgebroken talenten bij Ajax hebben een aflopend contract: voor een ‘prikkie’ op te halen",
-            "url": "https://www.parool.nl/ajax/deze-doorgebroken-talenten-bij-ajax-hebben-een-aflopend-contract-voor-een-prikkie-op-te-halen~bffe28ffd/",
-            "date": "2026-12-03T07:31:54.000Z",
-            "source": "Het Parool"
-          },
-          {
-            "title": "Ajax supervisory board member Marry de Gaay Fortman wrote a book about speaking up in the workplace: ‘Ajax is a next-level man’s world’",
-            "url": "https://www.parool.nl/amsterdam-news/ajax-supervisory-board-member-marry-de-gaay-fortman-wrote-a-book-about-speaking-up-in-the-workplace-ajax-is-a-next-level-man-s-world~be030630/",
-            "date": "2026-12-02T19:00:49.000Z",
             "source": "Het Parool"
           }
         ],

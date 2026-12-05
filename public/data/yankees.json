@@ -177,9 +177,15 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-04T07:47:49.637Z",
+    "updatedAt": "2026-12-05T07:29:02.786Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "Howard was a man of firsts for Yanks, MLB",
+        "url": "https://www.mlb.com/yankees/news/elston-howard-was-a-man-of-firsts-for-ny-mlb-c216273326",
+        "date": "2026-12-04T19:44:00.000Z",
+        "source": "MLB.com"
+      },
       {
         "title": "FAQ on CBA negotiations between MLB and MLBPA",
         "url": "https://www.mlb.com/yankees/news/why-is-there-a-lockout-in-mlb-2026-27",
@@ -205,28 +211,22 @@
         "source": "ESPN"
       },
       {
-        "title": "Best Yankees of all time, by uniform number",
-        "url": "https://www.mlb.com/yankees/news/best-yankees-players-by-uniform-number",
-        "date": "2026-10-27T22:52:00.000Z",
-        "source": "MLB.com"
-      },
-      {
-        "title": "Yankees' all-time retired numbers",
-        "url": "https://www.mlb.com/yankees/news/yankees-retired-numbers-c300027600",
-        "date": "2026-03-12T22:05:00.000Z",
+        "title": "Examining Sabean's case for Hall of Fame enshrinement",
+        "url": "https://www.mlb.com/yankees/news/brian-sabean-hall-of-fame-case",
+        "date": "2026-11-21T15:01:18.000Z",
         "source": "MLB.com"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De New York Yankees zitten buiten het seizoen. Na een 2-0 in de Wild Card Series tegen de Boston Red Sox verloren ze de AL Division Series met 0-3 van de Tampa Bay Rays; in de AL East staan ze tweede (93-68). In het nieuws: een ruil van José Caballero naar de Mariners.",
-    "hash": "13ba2496ec5ae28779189b72b5ab65c7301ef7b1c66c0a855db6b00a4d67bb5b",
-    "generatedAt": "2026-12-04T07:47:49.637Z",
+    "text": "De Yankees zitten buiten het seizoen. Na twee zeges op de Boston Red Sox in de Wild Card Series verloren ze in de AL Division Series alle drie de duels met de Tampa Bay Rays. Ze werden tweede in de AL East (93-68); in het nieuws: een trade van José Caballero naar de Mariners.",
+    "hash": "837a0a713d6fddec74ac9b9534b33260060a2afdfd5945e52908e085fef77272",
+    "generatedAt": "2026-12-05T07:29:02.786Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-04T07:47:49.637Z",
+  "updatedAt": "2026-12-05T07:29:02.786Z",
   "sections": {
     "games:mlb-147": {
       "status": "ok",
@@ -2542,9 +2542,15 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-04T07:47:49.637Z",
+      "updatedAt": "2026-12-05T07:29:02.786Z",
       "data": {
         "items": [
+          {
+            "title": "Howard was a man of firsts for Yanks, MLB",
+            "url": "https://www.mlb.com/yankees/news/elston-howard-was-a-man-of-firsts-for-ny-mlb-c216273326",
+            "date": "2026-12-04T19:44:00.000Z",
+            "source": "MLB.com"
+          },
           {
             "title": "FAQ on CBA negotiations between MLB and MLBPA",
             "url": "https://www.mlb.com/yankees/news/why-is-there-a-lockout-in-mlb-2026-27",
@@ -2570,15 +2576,9 @@
             "source": "ESPN"
           },
           {
-            "title": "Best Yankees of all time, by uniform number",
-            "url": "https://www.mlb.com/yankees/news/best-yankees-players-by-uniform-number",
-            "date": "2026-10-27T22:52:00.000Z",
-            "source": "MLB.com"
-          },
-          {
-            "title": "Yankees' all-time retired numbers",
-            "url": "https://www.mlb.com/yankees/news/yankees-retired-numbers-c300027600",
-            "date": "2026-03-12T22:05:00.000Z",
+            "title": "Examining Sabean's case for Hall of Fame enshrinement",
+            "url": "https://www.mlb.com/yankees/news/brian-sabean-hall-of-fame-case",
+            "date": "2026-11-21T15:01:18.000Z",
             "source": "MLB.com"
           }
         ],

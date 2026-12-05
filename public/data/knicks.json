@@ -148,7 +148,7 @@
     {
       "label": "Stand",
       "status": "ok",
-      "updatedAt": "2026-12-03T11:21:00.101Z",
+      "updatedAt": "2026-12-05T07:29:02.786Z",
       "table": {
         "name": "Atlantic",
         "columns": [
@@ -166,10 +166,10 @@
             "highlight": false,
             "values": [
               "18",
-              "5",
-              ".783",
+              "6",
+              ".750",
               "-",
-              "W2"
+              "L1"
             ]
           },
           {
@@ -181,7 +181,7 @@
               "14",
               "8",
               ".636",
-              "3.5",
+              "3",
               "W2"
             ]
           },
@@ -194,7 +194,7 @@
               "12",
               "10",
               ".545",
-              "5.5",
+              "5",
               "L4"
             ]
           },
@@ -207,7 +207,7 @@
               "8",
               "13",
               ".381",
-              "9",
+              "8.5",
               "L2"
             ]
           },
@@ -220,7 +220,7 @@
               "6",
               "15",
               ".286",
-              "11",
+              "10.5",
               "W1"
             ]
           }
@@ -230,9 +230,27 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-04T07:47:49.637Z",
+    "updatedAt": "2026-12-05T07:29:02.786Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "Knicks face the Wizards on 4-game slide",
+        "url": "http://www.espn.com/nba/preview?gameId=401937099",
+        "date": "2026-12-05T07:04:38.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "The Knicks are learning how hard it is to repeat",
+        "url": "https://www.postingandtoasting.com/knicks-analysis/91968/the-knicks-are-learning-how-hard-it-is-to-repeat",
+        "date": "2026-12-05T00:02:03.000Z",
+        "source": "Posting and Toasting"
+      },
+      {
+        "title": "Knicks Bulletin: ‘I’ll tell you what’",
+        "url": "https://www.postingandtoasting.com/knicks-news/91952/knicks-bulletin-ill-tell-you-what",
+        "date": "2026-12-04T15:35:00.000Z",
+        "source": "Posting and Toasting"
+      },
       {
         "title": "Tracy Morgan reveals how he kept Knicks' title celebration ticking",
         "url": "https://www.espn.com/nba/story/_/id/50585929/tracy-morgan-new-york-knicks-rolexes",
@@ -250,36 +268,18 @@
         "url": "https://www.postingandtoasting.com/knicks-analysis/91927/bucks-114-knicks-103-we-got-serious-problems",
         "date": "2026-12-03T12:35:43.000Z",
         "source": "Posting and Toasting"
-      },
-      {
-        "title": "Bucks 114, Knicks 103: Scenes from getting Koozed and Kel’eled in Milwaukee",
-        "url": "https://www.postingandtoasting.com/knicks-scores-results/91895/bucks-114-knicks-103-scenes-from-getting-koozed-and-keleled-in-milwaukee",
-        "date": "2026-12-03T03:59:47.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "Kuzma, Ware lead Bucks to 114-103 victory over Towns-less Knicks",
-        "url": "http://www.espn.com/nba/recap?gameId=401910080",
-        "date": "2026-12-03T03:43:32.000Z",
-        "source": "ESPN"
-      },
-      {
-        "title": "Game Discussion Thread: Knicks at Bucks, December 2, 2026",
-        "url": "https://www.postingandtoasting.com/knicks-game-threads/91863/game-discussion-thread-knicks-at-bucks-december-2-2026",
-        "date": "2026-12-03T00:30:00.000Z",
-        "source": "Posting and Toasting"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Knicks verloren vier wedstrijden op rij, de laatste op 3 december met 103-114 bij de Milwaukee Bucks. Met 12 zeges en 10 nederlagen staan ze derde van vijf in de Atlantic Division, op 5,5 wedstrijden van de koppositie. In het nieuws: de Bucks wonnen van de Knicks zonder Towns.",
-    "hash": "e20eb0f1ec81e2357eb0786d13aa37119d804e1b9ee1597baeb61b1f4bcc3481",
-    "generatedAt": "2026-12-04T07:47:49.637Z",
+    "text": "De Knicks zitten in een reeks van vier nederlagen op rij, na winst op Cleveland op 26 november. In de Atlantic Division staan ze derde van vijf met 12 zeges en 10 nederlagen, 5 duels achter de koploper. In het nieuws: hoe moeilijk het is om een titel te herhalen.",
+    "hash": "1b1adb8a1153cc3752a25bc78919b5ef2b8f7bc3a4f2530bb4cf8e549f2e6f5c",
+    "generatedAt": "2026-12-05T07:29:02.786Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-04T07:47:49.637Z",
+  "updatedAt": "2026-12-05T07:29:02.786Z",
   "sections": {
     "games:espn-basketball/nba-18": {
       "status": "ok",
@@ -1356,7 +1356,7 @@
     },
     "standings:espn-basketball/nba-18": {
       "status": "ok",
-      "updatedAt": "2026-12-03T11:21:00.101Z",
+      "updatedAt": "2026-12-05T07:29:02.786Z",
       "data": {
         "name": "Atlantic",
         "columns": [
@@ -1374,10 +1374,10 @@
             "highlight": false,
             "values": [
               "18",
-              "5",
-              ".783",
+              "6",
+              ".750",
               "-",
-              "W2"
+              "L1"
             ]
           },
           {
@@ -1389,7 +1389,7 @@
               "14",
               "8",
               ".636",
-              "3.5",
+              "3",
               "W2"
             ]
           },
@@ -1402,7 +1402,7 @@
               "12",
               "10",
               ".545",
-              "5.5",
+              "5",
               "L4"
             ]
           },
@@ -1415,7 +1415,7 @@
               "8",
               "13",
               ".381",
-              "9",
+              "8.5",
               "L2"
             ]
           },
@@ -1428,7 +1428,7 @@
               "6",
               "15",
               ".286",
-              "11",
+              "10.5",
               "W1"
             ]
           }
@@ -1438,9 +1438,27 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-04T07:47:49.637Z",
+      "updatedAt": "2026-12-05T07:29:02.786Z",
       "data": {
         "items": [
+          {
+            "title": "Knicks face the Wizards on 4-game slide",
+            "url": "http://www.espn.com/nba/preview?gameId=401937099",
+            "date": "2026-12-05T07:04:38.000Z",
+            "source": "ESPN"
+          },
+          {
+            "title": "The Knicks are learning how hard it is to repeat",
+            "url": "https://www.postingandtoasting.com/knicks-analysis/91968/the-knicks-are-learning-how-hard-it-is-to-repeat",
+            "date": "2026-12-05T00:02:03.000Z",
+            "source": "Posting and Toasting"
+          },
+          {
+            "title": "Knicks Bulletin: ‘I’ll tell you what’",
+            "url": "https://www.postingandtoasting.com/knicks-news/91952/knicks-bulletin-ill-tell-you-what",
+            "date": "2026-12-04T15:35:00.000Z",
+            "source": "Posting and Toasting"
+          },
           {
             "title": "Tracy Morgan reveals how he kept Knicks' title celebration ticking",
             "url": "https://www.espn.com/nba/story/_/id/50585929/tracy-morgan-new-york-knicks-rolexes",
@@ -1457,24 +1475,6 @@
             "title": "Bucks 114, Knicks 103: “We got serious problems”",
             "url": "https://www.postingandtoasting.com/knicks-analysis/91927/bucks-114-knicks-103-we-got-serious-problems",
             "date": "2026-12-03T12:35:43.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Bucks 114, Knicks 103: Scenes from getting Koozed and Kel’eled in Milwaukee",
-            "url": "https://www.postingandtoasting.com/knicks-scores-results/91895/bucks-114-knicks-103-scenes-from-getting-koozed-and-keleled-in-milwaukee",
-            "date": "2026-12-03T03:59:47.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Kuzma, Ware lead Bucks to 114-103 victory over Towns-less Knicks",
-            "url": "http://www.espn.com/nba/recap?gameId=401910080",
-            "date": "2026-12-03T03:43:32.000Z",
-            "source": "ESPN"
-          },
-          {
-            "title": "Game Discussion Thread: Knicks at Bucks, December 2, 2026",
-            "url": "https://www.postingandtoasting.com/knicks-game-threads/91863/game-discussion-thread-knicks-at-bucks-december-2-2026",
-            "date": "2026-12-03T00:30:00.000Z",
             "source": "Posting and Toasting"
           }
         ],
