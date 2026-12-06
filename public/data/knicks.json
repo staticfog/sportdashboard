@@ -230,9 +230,21 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-06T07:16:34.108Z",
+    "updatedAt": "2026-12-06T16:59:10.510Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "Knicks Bulletin: ‘I want to sincerely apologize’",
+        "url": "https://www.postingandtoasting.com/knicks-news/91978/knicks-bulletin-i-want-to-sincerely-apologize",
+        "date": "2026-12-06T15:30:00.000Z",
+        "source": "Posting and Toasting"
+      },
+      {
+        "title": "Game Preview: Knicks vs. Wizards, December 6, 2026",
+        "url": "https://www.postingandtoasting.com/knicks-game-previews/91997/game-preview-knicks-vs-wizards-december-6-2026",
+        "date": "2026-12-06T14:33:45.000Z",
+        "source": "Posting and Toasting"
+      },
       {
         "title": "Knicks Week Preview: December 6-12, 2026",
         "url": "https://www.postingandtoasting.com/knicks-game-previews/91981/knicks-week-preview-december-6-12-2026",
@@ -256,30 +268,18 @@
         "url": "https://www.postingandtoasting.com/knicks-news/91952/knicks-bulletin-ill-tell-you-what",
         "date": "2026-12-04T15:35:00.000Z",
         "source": "Posting and Toasting"
-      },
-      {
-        "title": "Knicks Bulletin: ‘Maybe I need to go berserk and get kicked out’",
-        "url": "https://www.postingandtoasting.com/knicks-news/91932/knicks-bulletin-zxx",
-        "date": "2026-12-03T15:30:00.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "Bucks 114, Knicks 103: “We got serious problems”",
-        "url": "https://www.postingandtoasting.com/knicks-analysis/91927/bucks-114-knicks-103-we-got-serious-problems",
-        "date": "2026-12-03T12:35:43.000Z",
-        "source": "Posting and Toasting"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Knicks verloren vier wedstrijden op rij, na de laatste zege op 26 november tegen Cleveland. In de Atlantic Division staan ze derde van vijf met 12 winst en 10 verlies, vijf wedstrijden achter de koploper. In het nieuws: de Knicks leren hoe moeilijk het is om te herhalen.",
-    "hash": "076abc575a30d85ae22883e3853261353fe27e3fd0f6f3fbad347a7b2ca57f31",
-    "generatedAt": "2026-12-06T07:16:34.108Z",
+    "text": "De Knicks verloren hun laatste vier wedstrijden, het laatst op 3 december uit bij Milwaukee (103-114). Met 12 zeges en 10 nederlagen staan ze derde van vijf in de Atlantic Division, 5 wedstrijden achter de koploper. In het nieuws: \"The Knicks are learning how hard it is to repeat\".",
+    "hash": "c4024cde2bcaa21c51b7a2651f1fd4e3be7a25973a776d125da692f2be96cdbd",
+    "generatedAt": "2026-12-06T16:59:10.510Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-06T07:16:34.108Z",
+  "updatedAt": "2026-12-06T16:59:10.510Z",
   "sections": {
     "games:espn-basketball/nba-18": {
       "status": "ok",
@@ -1438,9 +1438,21 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-06T07:16:34.108Z",
+      "updatedAt": "2026-12-06T16:59:10.510Z",
       "data": {
         "items": [
+          {
+            "title": "Knicks Bulletin: ‘I want to sincerely apologize’",
+            "url": "https://www.postingandtoasting.com/knicks-news/91978/knicks-bulletin-i-want-to-sincerely-apologize",
+            "date": "2026-12-06T15:30:00.000Z",
+            "source": "Posting and Toasting"
+          },
+          {
+            "title": "Game Preview: Knicks vs. Wizards, December 6, 2026",
+            "url": "https://www.postingandtoasting.com/knicks-game-previews/91997/game-preview-knicks-vs-wizards-december-6-2026",
+            "date": "2026-12-06T14:33:45.000Z",
+            "source": "Posting and Toasting"
+          },
           {
             "title": "Knicks Week Preview: December 6-12, 2026",
             "url": "https://www.postingandtoasting.com/knicks-game-previews/91981/knicks-week-preview-december-6-12-2026",
@@ -1463,18 +1475,6 @@
             "title": "Knicks Bulletin: ‘I’ll tell you what’",
             "url": "https://www.postingandtoasting.com/knicks-news/91952/knicks-bulletin-ill-tell-you-what",
             "date": "2026-12-04T15:35:00.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Knicks Bulletin: ‘Maybe I need to go berserk and get kicked out’",
-            "url": "https://www.postingandtoasting.com/knicks-news/91932/knicks-bulletin-zxx",
-            "date": "2026-12-03T15:30:00.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Bucks 114, Knicks 103: “We got serious problems”",
-            "url": "https://www.postingandtoasting.com/knicks-analysis/91927/bucks-114-knicks-103-we-got-serious-problems",
-            "date": "2026-12-03T12:35:43.000Z",
             "source": "Posting and Toasting"
           }
         ],
