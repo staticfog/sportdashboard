@@ -177,13 +177,31 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-06T23:14:15.958Z",
+    "updatedAt": "2026-12-08T07:35:04.072Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "Watch all-access MLBx: Mumbai, MLB's first live event in India",
+        "url": "https://www.mlb.com/yankees/news/watch-mlb-head-to-india-for-first-time-in-mlbx-mumbai",
+        "date": "2026-12-07T22:44:00.000Z",
+        "source": "MLB.com"
+      },
+      {
+        "title": "Yankees' Top 5 catchers: Hoch's take",
+        "url": "https://www.mlb.com/yankees/news/yankees-best-all-time-catchers",
+        "date": "2026-12-07T18:53:00.000Z",
+        "source": "MLB.com"
+      },
       {
         "title": "Core Four? The story of how the Yankees found the 'Fab Five'",
         "url": "https://www.mlb.com/yankees/news/how-yankees-found-core-players-for-1990s-dynasty",
         "date": "2026-12-06T17:37:56.000Z",
+        "source": "MLB.com"
+      },
+      {
+        "title": "Remembering Gehrig's special HOF election",
+        "url": "https://www.mlb.com/yankees/news/lou-gehrig-hall-of-fame-special-election",
+        "date": "2026-12-05T21:55:00.000Z",
         "source": "MLB.com"
       },
       {
@@ -197,36 +215,18 @@
         "url": "https://www.mlb.com/yankees/news/why-is-there-a-lockout-in-mlb-2026-27",
         "date": "2026-12-02T05:05:34.000Z",
         "source": "MLB.com"
-      },
-      {
-        "title": "GM Brian Cashman says Yankees looking at all options to fill needs",
-        "url": "https://www.espn.com/mlb/story/_/id/50660329/gm-brian-cashman-says-yankees-looking-all-options-fill-needs",
-        "date": "2026-12-02T05:04:40.000Z",
-        "source": "ESPN"
-      },
-      {
-        "title": "These are the biggest trades in Yankees history",
-        "url": "https://www.mlb.com/yankees/news/biggest-trades-in-yankees-history",
-        "date": "2026-12-02T04:17:00.000Z",
-        "source": "MLB.com"
-      },
-      {
-        "title": "Busy Yankees trade José Caballero to Mariners, clear path for Anthony Volpe",
-        "url": "https://www.espn.com/mlb/story/_/id/50650127/yankees-trade-caballero-mariners-clear-path-volpe",
-        "date": "2026-12-01T12:27:50.000Z",
-        "source": "ESPN"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Yankees zitten buiten het seizoen. Na twee zeges op Boston in de Wild Card Series volgden drie nederlagen tegen Tampa Bay in de Division Series, de laatste op 8 okt. In de AL East eindigden ze als tweede (93-68). In het nieuws: GM Brian Cashman zou alle opties bekijken om de behoeften in te vullen.",
-    "hash": "989c1e5983a24fc1a0b458c8e0f3a6f9834f47edad1fe5a151bfa38b82756d5b",
-    "generatedAt": "2026-12-06T23:14:15.958Z",
+    "text": "De Yankees zitten buiten het seizoen. Na twee overwinningen op de Boston Red Sox in de Wild Card Series verloren ze in de AL Division Series alle drie de duels met de Tampa Bay Rays, de laatste op 8 okt (3-4). In de AL East staan ze tweede met 93 zeges en 68 nederlagen.",
+    "hash": "30bb95ec5b3b2d1e61e0aa23d4e89f267033b2cbad50568a29b48a82926ee0db",
+    "generatedAt": "2026-12-08T07:35:04.072Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-06T23:14:15.958Z",
+  "updatedAt": "2026-12-08T07:35:04.072Z",
   "sections": {
     "games:mlb-147": {
       "status": "ok",
@@ -2542,13 +2542,31 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-06T23:14:15.958Z",
+      "updatedAt": "2026-12-08T07:35:04.072Z",
       "data": {
         "items": [
+          {
+            "title": "Watch all-access MLBx: Mumbai, MLB's first live event in India",
+            "url": "https://www.mlb.com/yankees/news/watch-mlb-head-to-india-for-first-time-in-mlbx-mumbai",
+            "date": "2026-12-07T22:44:00.000Z",
+            "source": "MLB.com"
+          },
+          {
+            "title": "Yankees' Top 5 catchers: Hoch's take",
+            "url": "https://www.mlb.com/yankees/news/yankees-best-all-time-catchers",
+            "date": "2026-12-07T18:53:00.000Z",
+            "source": "MLB.com"
+          },
           {
             "title": "Core Four? The story of how the Yankees found the 'Fab Five'",
             "url": "https://www.mlb.com/yankees/news/how-yankees-found-core-players-for-1990s-dynasty",
             "date": "2026-12-06T17:37:56.000Z",
+            "source": "MLB.com"
+          },
+          {
+            "title": "Remembering Gehrig's special HOF election",
+            "url": "https://www.mlb.com/yankees/news/lou-gehrig-hall-of-fame-special-election",
+            "date": "2026-12-05T21:55:00.000Z",
             "source": "MLB.com"
           },
           {
@@ -2562,24 +2580,6 @@
             "url": "https://www.mlb.com/yankees/news/why-is-there-a-lockout-in-mlb-2026-27",
             "date": "2026-12-02T05:05:34.000Z",
             "source": "MLB.com"
-          },
-          {
-            "title": "GM Brian Cashman says Yankees looking at all options to fill needs",
-            "url": "https://www.espn.com/mlb/story/_/id/50660329/gm-brian-cashman-says-yankees-looking-all-options-fill-needs",
-            "date": "2026-12-02T05:04:40.000Z",
-            "source": "ESPN"
-          },
-          {
-            "title": "These are the biggest trades in Yankees history",
-            "url": "https://www.mlb.com/yankees/news/biggest-trades-in-yankees-history",
-            "date": "2026-12-02T04:17:00.000Z",
-            "source": "MLB.com"
-          },
-          {
-            "title": "Busy Yankees trade José Caballero to Mariners, clear path for Anthony Volpe",
-            "url": "https://www.espn.com/mlb/story/_/id/50650127/yankees-trade-caballero-mariners-clear-path-volpe",
-            "date": "2026-12-01T12:27:50.000Z",
-            "source": "ESPN"
           }
         ],
         "failedSources": [],

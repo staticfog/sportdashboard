@@ -15,9 +15,22 @@
   },
   "results": {
     "status": "ok",
-    "updatedAt": "2026-12-06T23:14:15.958Z",
+    "updatedAt": "2026-12-08T07:35:04.072Z",
     "issues": [],
     "items": [
+      {
+        "id": "espn-401937099",
+        "date": "2026-12-06T23:00:00.000Z",
+        "timeKnown": true,
+        "competition": "NBA",
+        "home": true,
+        "opponent": "Washington Wizards",
+        "opponentShort": "WSH",
+        "status": "final",
+        "teamScore": 112,
+        "opponentScore": 115,
+        "outcome": "V"
+      },
       {
         "id": "espn-401910080",
         "date": "2026-12-03T01:00:00.000Z",
@@ -69,40 +82,14 @@
         "teamScore": 105,
         "opponentScore": 108,
         "outcome": "V"
-      },
-      {
-        "id": "espn-401909319",
-        "date": "2026-11-26T00:30:00.000Z",
-        "timeKnown": true,
-        "competition": "NBA",
-        "home": true,
-        "opponent": "Cleveland Cavaliers",
-        "opponentShort": "CLE",
-        "status": "final",
-        "teamScore": 121,
-        "opponentScore": 102,
-        "outcome": "W"
       }
     ]
   },
   "fixtures": {
     "status": "ok",
-    "updatedAt": "2026-12-06T23:14:15.958Z",
+    "updatedAt": "2026-12-08T07:35:04.072Z",
     "issues": [],
     "items": [
-      {
-        "id": "espn-401937099",
-        "date": "2026-12-06T23:00:00.000Z",
-        "timeKnown": true,
-        "competition": "NBA",
-        "home": true,
-        "opponent": "Washington Wizards",
-        "opponentShort": "WSH",
-        "status": "live",
-        "teamScore": null,
-        "opponentScore": null,
-        "outcome": null
-      },
       {
         "id": "espn-401937107",
         "date": "2026-12-11T00:00:00.000Z",
@@ -141,6 +128,19 @@
         "teamScore": null,
         "opponentScore": null,
         "outcome": null
+      },
+      {
+        "id": "espn-401910126",
+        "date": "2026-12-17T01:00:00.000Z",
+        "timeKnown": true,
+        "competition": "NBA",
+        "home": false,
+        "opponent": "New Orleans Pelicans",
+        "opponentShort": "NO",
+        "status": "scheduled",
+        "teamScore": null,
+        "opponentScore": null,
+        "outcome": null
       }
     ]
   },
@@ -148,7 +148,7 @@
     {
       "label": "Stand",
       "status": "ok",
-      "updatedAt": "2026-12-06T07:16:34.108Z",
+      "updatedAt": "2026-12-08T07:35:04.072Z",
       "table": {
         "name": "Atlantic",
         "columns": [
@@ -192,10 +192,10 @@
             "highlight": true,
             "values": [
               "12",
-              "10",
-              ".545",
-              "5",
-              "L4"
+              "11",
+              ".522",
+              "5.5",
+              "L5"
             ]
           },
           {
@@ -204,11 +204,11 @@
             "short": "TOR",
             "highlight": false,
             "values": [
-              "8",
+              "9",
               "13",
-              ".381",
-              "8.5",
-              "L2"
+              ".409",
+              "8",
+              "W1"
             ]
           },
           {
@@ -217,11 +217,11 @@
             "short": "BKN",
             "highlight": false,
             "values": [
-              "6",
+              "7",
               "15",
-              ".286",
-              "10.5",
-              "W1"
+              ".318",
+              "10",
+              "W2"
             ]
           }
         ]
@@ -230,60 +230,60 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-06T23:14:15.958Z",
+    "updatedAt": "2026-12-08T07:35:04.072Z",
     "failedSources": [],
     "items": [
       {
-        "title": "Game Discussion Thread: Knicks vs. Wizards, December 6, 2026",
-        "url": "https://www.postingandtoasting.com/knicks-game-threads/91991/game-discussion-thread-knicks-vs-wizards-december-6-2026",
-        "date": "2026-12-06T22:30:00.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "Knicks Bulletin: ‘I want to sincerely apologize’",
-        "url": "https://www.postingandtoasting.com/knicks-news/91978/knicks-bulletin-i-want-to-sincerely-apologize",
-        "date": "2026-12-06T15:30:00.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "Game Preview: Knicks vs. Wizards, December 6, 2026",
-        "url": "https://www.postingandtoasting.com/knicks-game-previews/91997/game-preview-knicks-vs-wizards-december-6-2026",
-        "date": "2026-12-06T14:33:45.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "Knicks Week Preview: December 6-12, 2026",
-        "url": "https://www.postingandtoasting.com/knicks-game-previews/91981/knicks-week-preview-december-6-12-2026",
-        "date": "2026-12-05T14:42:13.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "Knicks face the Wizards on 4-game slide",
-        "url": "http://www.espn.com/nba/preview?gameId=401937099",
-        "date": "2026-12-05T07:04:38.000Z",
+        "title": "Knicks owner Dolan gives Trump championship ring; staffers still waiting",
+        "url": "https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump",
+        "date": "2026-12-08T00:31:32.000Z",
         "source": "ESPN"
       },
       {
-        "title": "The Knicks are learning how hard it is to repeat",
-        "url": "https://www.postingandtoasting.com/knicks-analysis/91968/the-knicks-are-learning-how-hard-it-is-to-repeat",
-        "date": "2026-12-05T00:02:03.000Z",
+        "title": "Knicks Bulletin: ‘I’ve been told that’",
+        "url": "https://www.postingandtoasting.com/knicks-news/92026/knicks-bulletin-i-want-to-sincerely-apologize",
+        "date": "2026-12-07T15:30:00.000Z",
         "source": "Posting and Toasting"
+      },
+      {
+        "title": "Wizards win for first time under Caporn, hand Knicks 5th straight loss",
+        "url": "https://www.espn.com/nba/story/_/id/50710141/wiz-get-caporn-first-win-hand-knicks-5th-straight-loss",
+        "date": "2026-12-07T14:00:21.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Wizards 115, Knicks 112: “This team is too small”",
+        "url": "https://www.postingandtoasting.com/knicks-analysis/92020/wizards-115-knicks-112-this-team-is-too-small",
+        "date": "2026-12-07T13:50:00.000Z",
+        "source": "Posting and Toasting"
+      },
+      {
+        "title": "Wizards 115, Knicks 112: Scenes from a brow-beating",
+        "url": "https://www.postingandtoasting.com/knicks-scores-results/92011/wizards-115-knicks-112-scenes-from-a-brow-beating",
+        "date": "2026-12-07T01:54:18.000Z",
+        "source": "Posting and Toasting"
+      },
+      {
+        "title": "Davis has 37 points as Wizards win for 1st time under Caporn and extend Knicks' skid to 5",
+        "url": "http://www.espn.com/nba/recap?gameId=401937099",
+        "date": "2026-12-07T01:48:32.000Z",
+        "source": "ESPN"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Knicks verloren vier wedstrijden op rij, de laatste op 3 december met 103-114 bij de Milwaukee Bucks. In de Atlantic Division staan ze derde van vijf met 12 zeges en 10 nederlagen, 5 duels achter de koploper. In het nieuws: \"'I want to sincerely apologize'\".",
-    "hash": "24a32adcc364f91b50dfe132264631e6fc8681da88c38a690cf165e3998a9da9",
-    "generatedAt": "2026-12-06T23:14:15.958Z",
+    "text": "De Knicks hebben vijf keer op rij verloren, het laatst op 7 december thuis met 112-115 van de Washington Wizards. In de Atlantic Division staan ze derde van vijf met 12 zeges en 11 nederlagen. In het nieuws: eigenaar Dolan zou Trump een kampioensring hebben gegeven, terwijl medewerkers nog wachten.",
+    "hash": "9e8ec0b4dd741e97d46953207845caac629f72ad3b94245e631e95fed053f369",
+    "generatedAt": "2026-12-08T07:35:04.072Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-06T23:14:15.958Z",
+  "updatedAt": "2026-12-08T07:35:04.072Z",
   "sections": {
     "games:espn-basketball/nba-18": {
       "status": "ok",
-      "updatedAt": "2026-12-06T23:14:15.958Z",
+      "updatedAt": "2026-12-08T07:35:04.072Z",
       "data": [
         {
           "id": "espn-401909089",
@@ -579,10 +579,10 @@
           "home": true,
           "opponent": "Washington Wizards",
           "opponentShort": "WSH",
-          "status": "live",
-          "teamScore": null,
-          "opponentScore": null,
-          "outcome": null
+          "status": "final",
+          "teamScore": 112,
+          "opponentScore": 115,
+          "outcome": "V"
         },
         {
           "id": "espn-401937107",
@@ -1356,7 +1356,7 @@
     },
     "standings:espn-basketball/nba-18": {
       "status": "ok",
-      "updatedAt": "2026-12-06T07:16:34.108Z",
+      "updatedAt": "2026-12-08T07:35:04.072Z",
       "data": {
         "name": "Atlantic",
         "columns": [
@@ -1400,10 +1400,10 @@
             "highlight": true,
             "values": [
               "12",
-              "10",
-              ".545",
-              "5",
-              "L4"
+              "11",
+              ".522",
+              "5.5",
+              "L5"
             ]
           },
           {
@@ -1412,11 +1412,11 @@
             "short": "TOR",
             "highlight": false,
             "values": [
-              "8",
+              "9",
               "13",
-              ".381",
-              "8.5",
-              "L2"
+              ".409",
+              "8",
+              "W1"
             ]
           },
           {
@@ -1425,11 +1425,11 @@
             "short": "BKN",
             "highlight": false,
             "values": [
-              "6",
+              "7",
               "15",
-              ".286",
-              "10.5",
-              "W1"
+              ".318",
+              "10",
+              "W2"
             ]
           }
         ]
@@ -1438,44 +1438,44 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-06T23:14:15.958Z",
+      "updatedAt": "2026-12-08T07:35:04.072Z",
       "data": {
         "items": [
           {
-            "title": "Game Discussion Thread: Knicks vs. Wizards, December 6, 2026",
-            "url": "https://www.postingandtoasting.com/knicks-game-threads/91991/game-discussion-thread-knicks-vs-wizards-december-6-2026",
-            "date": "2026-12-06T22:30:00.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Knicks Bulletin: ‘I want to sincerely apologize’",
-            "url": "https://www.postingandtoasting.com/knicks-news/91978/knicks-bulletin-i-want-to-sincerely-apologize",
-            "date": "2026-12-06T15:30:00.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Game Preview: Knicks vs. Wizards, December 6, 2026",
-            "url": "https://www.postingandtoasting.com/knicks-game-previews/91997/game-preview-knicks-vs-wizards-december-6-2026",
-            "date": "2026-12-06T14:33:45.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Knicks Week Preview: December 6-12, 2026",
-            "url": "https://www.postingandtoasting.com/knicks-game-previews/91981/knicks-week-preview-december-6-12-2026",
-            "date": "2026-12-05T14:42:13.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Knicks face the Wizards on 4-game slide",
-            "url": "http://www.espn.com/nba/preview?gameId=401937099",
-            "date": "2026-12-05T07:04:38.000Z",
+            "title": "Knicks owner Dolan gives Trump championship ring; staffers still waiting",
+            "url": "https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump",
+            "date": "2026-12-08T00:31:32.000Z",
             "source": "ESPN"
           },
           {
-            "title": "The Knicks are learning how hard it is to repeat",
-            "url": "https://www.postingandtoasting.com/knicks-analysis/91968/the-knicks-are-learning-how-hard-it-is-to-repeat",
-            "date": "2026-12-05T00:02:03.000Z",
+            "title": "Knicks Bulletin: ‘I’ve been told that’",
+            "url": "https://www.postingandtoasting.com/knicks-news/92026/knicks-bulletin-i-want-to-sincerely-apologize",
+            "date": "2026-12-07T15:30:00.000Z",
             "source": "Posting and Toasting"
+          },
+          {
+            "title": "Wizards win for first time under Caporn, hand Knicks 5th straight loss",
+            "url": "https://www.espn.com/nba/story/_/id/50710141/wiz-get-caporn-first-win-hand-knicks-5th-straight-loss",
+            "date": "2026-12-07T14:00:21.000Z",
+            "source": "ESPN"
+          },
+          {
+            "title": "Wizards 115, Knicks 112: “This team is too small”",
+            "url": "https://www.postingandtoasting.com/knicks-analysis/92020/wizards-115-knicks-112-this-team-is-too-small",
+            "date": "2026-12-07T13:50:00.000Z",
+            "source": "Posting and Toasting"
+          },
+          {
+            "title": "Wizards 115, Knicks 112: Scenes from a brow-beating",
+            "url": "https://www.postingandtoasting.com/knicks-scores-results/92011/wizards-115-knicks-112-scenes-from-a-brow-beating",
+            "date": "2026-12-07T01:54:18.000Z",
+            "source": "Posting and Toasting"
+          },
+          {
+            "title": "Davis has 37 points as Wizards win for 1st time under Caporn and extend Knicks' skid to 5",
+            "url": "http://www.espn.com/nba/recap?gameId=401937099",
+            "date": "2026-12-07T01:48:32.000Z",
+            "source": "ESPN"
           }
         ],
         "failedSources": [],

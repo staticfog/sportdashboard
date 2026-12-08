@@ -941,9 +941,27 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-06T23:14:15.958Z",
+    "updatedAt": "2026-12-08T07:35:04.072Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "‘De jonge talenten van Ajax staan op, maar was dat ook het plan?’",
+        "url": "https://www.parool.nl/sport/de-jonge-talenten-van-ajax-staan-op-maar-was-dat-ook-het-plan~b849fd86/",
+        "date": "2026-12-07T13:51:00.000Z",
+        "source": "Het Parool"
+      },
+      {
+        "title": "SC Cambuur neemt na ongeregeldheden geen fans mee naar uitduel met Ajax",
+        "url": "https://nos.nl/l/2642738",
+        "date": "2026-12-07T13:44:40.000Z",
+        "source": "NOS"
+      },
+      {
+        "title": "Cambuur zonder uitsupporters naar Ajax na ongeregeldheden tegen sc Heerenveen",
+        "url": "https://www.parool.nl/sport/cambuur-zonder-uitsupporters-naar-ajax-na-ongeregeldheden-tegen-sc-heerenveen~b377e98e/",
+        "date": "2026-12-07T13:23:57.000Z",
+        "source": "Het Parool"
+      },
       {
         "title": "Broers Amrabat denken 'dat ouders genoten hebben' tijdens Ajax-Utrecht",
         "url": "https://nos.nl/l/2642641",
@@ -961,37 +979,104 @@
         "url": "https://www.parool.nl/ajax/ajax-laat-fc-utrecht-kansloos-in-arena-met-een-4-0-zege-en-blijft-in-spoor-van-koploper-psv~b7639ad4/",
         "date": "2026-12-06T12:31:00.000Z",
         "source": "Het Parool"
-      },
-      {
-        "title": "Hoe Ajax in topduels telkens dezelfde fout maakt: hoog druk zetten zonder echte grip",
-        "url": "https://www.parool.nl/ajax/hoe-ajax-in-topduels-telkens-dezelfde-fout-maakt-hoog-druk-zetten-zonder-echte-grip~bcc72a25/",
-        "date": "2026-12-06T07:43:15.000Z",
-        "source": "Het Parool"
-      },
-      {
-        "title": "Klassieker in achtste finales? Ajax treft winnaar van duel tussen GVVV en Feyenoord",
-        "url": "https://www.parool.nl/sport/klassieker-in-achtste-finales-ajax-treft-winnaar-van-duel-tussen-gvvv-en-feyenoord~b0ff12aa/",
-        "date": "2026-12-04T18:23:00.000Z",
-        "source": "Het Parool"
-      },
-      {
-        "title": "Mohamed Abdalla (17) klopt aan de deur bij Ajax 1, maar kan Cruijff hem langer aan de club verbinden?",
-        "url": "https://www.parool.nl/ajax/mohamed-abdalla-17-klopt-aan-de-deur-bij-ajax-1-maar-kan-cruijff-hem-langer-aan-de-club-verbinden~b6ca9fd2/",
-        "date": "2026-12-04T16:00:00.000Z",
-        "source": "Het Parool"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "Ajax is ongeslagen in de laatste vijf wedstrijden (drie keer winst, twee keer gelijk), met als laatste een 4-0 zege op FC Utrecht op 6 december. Ajax staat tweede in de Eredivisie met 32 punten uit 15 duels en vierde in de Conference League. In het nieuws: in de beker treft Ajax mogelijk Feyenoord in de achtste finales.",
-    "hash": "fd61f87d2bfc5c443f0f49aed223310d50b64d6e9d8a27664a4ce41b51db0f8a",
-    "generatedAt": "2026-12-06T23:14:15.958Z",
+    "text": "Ajax is de laatste vijf wedstrijden ongeslagen (drie zeges, twee gelijke spelen), met als laatste een 4-0 tegen FC Utrecht op 6 december. In de Eredivisie staat Ajax tweede met 32 punten, in de Conference League vierde. In het nieuws: SC Cambuur neemt na ongeregeldheden geen fans mee naar het uitduel met Ajax.",
+    "hash": "e6135b4b887d3fe73bff5558c2fafb9d2271aed1a06b6d5a1e8241ae7462a3f7",
+    "generatedAt": "2026-12-08T07:35:04.072Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-06T23:14:15.958Z",
+  "updatedAt": "2026-12-08T07:35:04.072Z",
   "sections": {
+    "games:espn-soccer/uefa.europa.conf-139": {
+      "status": "ok",
+      "updatedAt": "2026-11-26T23:44:58.348Z",
+      "data": [
+        {
+          "id": "espn-401915815",
+          "date": "2026-11-26T17:45:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": true,
+          "opponent": "FC Thun",
+          "opponentShort": "THUN",
+          "status": "final",
+          "teamScore": 4,
+          "opponentScore": 0,
+          "outcome": "W"
+        },
+        {
+          "id": "espn-401915829",
+          "date": "2026-11-05T17:45:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": false,
+          "opponent": "FC Midtjylland",
+          "opponentShort": "MID",
+          "status": "final",
+          "teamScore": 6,
+          "opponentScore": 1,
+          "outcome": "W"
+        },
+        {
+          "id": "espn-401915837",
+          "date": "2026-10-22T19:00:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": true,
+          "opponent": "Atalanta",
+          "opponentShort": "ATA",
+          "status": "final",
+          "teamScore": 2,
+          "opponentScore": 0,
+          "outcome": "W"
+        },
+        {
+          "id": "espn-401915861",
+          "date": "2026-10-15T16:45:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": false,
+          "opponent": "Hajduk Split",
+          "opponentShort": "HAJ",
+          "status": "final",
+          "teamScore": 1,
+          "opponentScore": 2,
+          "outcome": "V"
+        },
+        {
+          "id": "espn-401915630",
+          "date": "2026-12-10T20:00:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": false,
+          "opponent": "Sint-Truidense",
+          "opponentShort": "STVV",
+          "status": "scheduled",
+          "teamScore": null,
+          "opponentScore": null,
+          "outcome": null
+        },
+        {
+          "id": "espn-401915731",
+          "date": "2026-12-17T20:00:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": true,
+          "opponent": "Getafe",
+          "opponentShort": "GET",
+          "status": "scheduled",
+          "teamScore": null,
+          "opponentScore": null,
+          "outcome": null
+        }
+      ],
+      "error": null
+    },
     "games:espn-soccer/ned.1-139": {
       "status": "ok",
       "updatedAt": "2026-12-06T16:59:10.510Z",
@@ -1433,91 +1518,6 @@
           "home": false,
           "opponent": "SC Cambuur",
           "opponentShort": "CAM",
-          "status": "scheduled",
-          "teamScore": null,
-          "opponentScore": null,
-          "outcome": null
-        }
-      ],
-      "error": null
-    },
-    "games:espn-soccer/uefa.europa.conf-139": {
-      "status": "ok",
-      "updatedAt": "2026-11-26T23:44:58.348Z",
-      "data": [
-        {
-          "id": "espn-401915815",
-          "date": "2026-11-26T17:45:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": true,
-          "opponent": "FC Thun",
-          "opponentShort": "THUN",
-          "status": "final",
-          "teamScore": 4,
-          "opponentScore": 0,
-          "outcome": "W"
-        },
-        {
-          "id": "espn-401915829",
-          "date": "2026-11-05T17:45:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": false,
-          "opponent": "FC Midtjylland",
-          "opponentShort": "MID",
-          "status": "final",
-          "teamScore": 6,
-          "opponentScore": 1,
-          "outcome": "W"
-        },
-        {
-          "id": "espn-401915837",
-          "date": "2026-10-22T19:00:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": true,
-          "opponent": "Atalanta",
-          "opponentShort": "ATA",
-          "status": "final",
-          "teamScore": 2,
-          "opponentScore": 0,
-          "outcome": "W"
-        },
-        {
-          "id": "espn-401915861",
-          "date": "2026-10-15T16:45:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": false,
-          "opponent": "Hajduk Split",
-          "opponentShort": "HAJ",
-          "status": "final",
-          "teamScore": 1,
-          "opponentScore": 2,
-          "outcome": "V"
-        },
-        {
-          "id": "espn-401915630",
-          "date": "2026-12-10T20:00:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": false,
-          "opponent": "Sint-Truidense",
-          "opponentShort": "STVV",
-          "status": "scheduled",
-          "teamScore": null,
-          "opponentScore": null,
-          "outcome": null
-        },
-        {
-          "id": "espn-401915731",
-          "date": "2026-12-17T20:00:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": true,
-          "opponent": "Getafe",
-          "opponentShort": "GET",
           "status": "scheduled",
           "teamScore": null,
           "opponentScore": null,
@@ -2320,9 +2320,27 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-06T23:14:15.958Z",
+      "updatedAt": "2026-12-08T07:35:04.072Z",
       "data": {
         "items": [
+          {
+            "title": "‘De jonge talenten van Ajax staan op, maar was dat ook het plan?’",
+            "url": "https://www.parool.nl/sport/de-jonge-talenten-van-ajax-staan-op-maar-was-dat-ook-het-plan~b849fd86/",
+            "date": "2026-12-07T13:51:00.000Z",
+            "source": "Het Parool"
+          },
+          {
+            "title": "SC Cambuur neemt na ongeregeldheden geen fans mee naar uitduel met Ajax",
+            "url": "https://nos.nl/l/2642738",
+            "date": "2026-12-07T13:44:40.000Z",
+            "source": "NOS"
+          },
+          {
+            "title": "Cambuur zonder uitsupporters naar Ajax na ongeregeldheden tegen sc Heerenveen",
+            "url": "https://www.parool.nl/sport/cambuur-zonder-uitsupporters-naar-ajax-na-ongeregeldheden-tegen-sc-heerenveen~b377e98e/",
+            "date": "2026-12-07T13:23:57.000Z",
+            "source": "Het Parool"
+          },
           {
             "title": "Broers Amrabat denken 'dat ouders genoten hebben' tijdens Ajax-Utrecht",
             "url": "https://nos.nl/l/2642641",
@@ -2339,24 +2357,6 @@
             "title": "Ajax laat FC Utrecht kansloos in Arena met een 4-0 zege en blijft in spoor van koploper PSV",
             "url": "https://www.parool.nl/ajax/ajax-laat-fc-utrecht-kansloos-in-arena-met-een-4-0-zege-en-blijft-in-spoor-van-koploper-psv~b7639ad4/",
             "date": "2026-12-06T12:31:00.000Z",
-            "source": "Het Parool"
-          },
-          {
-            "title": "Hoe Ajax in topduels telkens dezelfde fout maakt: hoog druk zetten zonder echte grip",
-            "url": "https://www.parool.nl/ajax/hoe-ajax-in-topduels-telkens-dezelfde-fout-maakt-hoog-druk-zetten-zonder-echte-grip~bcc72a25/",
-            "date": "2026-12-06T07:43:15.000Z",
-            "source": "Het Parool"
-          },
-          {
-            "title": "Klassieker in achtste finales? Ajax treft winnaar van duel tussen GVVV en Feyenoord",
-            "url": "https://www.parool.nl/sport/klassieker-in-achtste-finales-ajax-treft-winnaar-van-duel-tussen-gvvv-en-feyenoord~b0ff12aa/",
-            "date": "2026-12-04T18:23:00.000Z",
-            "source": "Het Parool"
-          },
-          {
-            "title": "Mohamed Abdalla (17) klopt aan de deur bij Ajax 1, maar kan Cruijff hem langer aan de club verbinden?",
-            "url": "https://www.parool.nl/ajax/mohamed-abdalla-17-klopt-aan-de-deur-bij-ajax-1-maar-kan-cruijff-hem-langer-aan-de-club-verbinden~b6ca9fd2/",
-            "date": "2026-12-04T16:00:00.000Z",
             "source": "Het Parool"
           }
         ],
