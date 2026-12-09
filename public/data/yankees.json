@@ -177,9 +177,33 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-08T07:35:04.072Z",
+    "updatedAt": "2026-12-09T20:38:26.008Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "Minor League phase of Rule 5 Draft results, pick by pick",
+        "url": "https://www.mlb.com/yankees/news/2026-rule-5-draft-minor-league-phase",
+        "date": "2026-12-09T19:50:00.000Z",
+        "source": "MLB.com"
+      },
+      {
+        "title": "Joe Espada returns to Yanks as senior director of baseball development",
+        "url": "https://www.mlb.com/yankees/news/joe-espada-joins-yankees-senior-director-of-baseball-development",
+        "date": "2026-12-09T16:28:00.000Z",
+        "source": "MLB.com"
+      },
+      {
+        "title": "Japanese fireballer gets first look at hoped-for future home in Bronx",
+        "url": "https://www.mlb.com/yankees/news/kosei-hiroike-tours-yankee-stadium",
+        "date": "2026-12-08T18:03:00.000Z",
+        "source": "MLB.com"
+      },
+      {
+        "title": "11 moments that got Moose to Cooperstown",
+        "url": "https://www.mlb.com/yankees/news/mike-mussina-s-top-moments-c303002702",
+        "date": "2026-12-08T13:46:00.000Z",
+        "source": "MLB.com"
+      },
       {
         "title": "Watch all-access MLBx: Mumbai, MLB's first live event in India",
         "url": "https://www.mlb.com/yankees/news/watch-mlb-head-to-india-for-first-time-in-mlbx-mumbai",
@@ -191,42 +215,18 @@
         "url": "https://www.mlb.com/yankees/news/yankees-best-all-time-catchers",
         "date": "2026-12-07T18:53:00.000Z",
         "source": "MLB.com"
-      },
-      {
-        "title": "Core Four? The story of how the Yankees found the 'Fab Five'",
-        "url": "https://www.mlb.com/yankees/news/how-yankees-found-core-players-for-1990s-dynasty",
-        "date": "2026-12-06T17:37:56.000Z",
-        "source": "MLB.com"
-      },
-      {
-        "title": "Remembering Gehrig's special HOF election",
-        "url": "https://www.mlb.com/yankees/news/lou-gehrig-hall-of-fame-special-election",
-        "date": "2026-12-05T21:55:00.000Z",
-        "source": "MLB.com"
-      },
-      {
-        "title": "Howard was a man of firsts for Yanks, MLB",
-        "url": "https://www.mlb.com/yankees/news/elston-howard-was-a-man-of-firsts-for-ny-mlb-c216273326",
-        "date": "2026-12-04T19:44:00.000Z",
-        "source": "MLB.com"
-      },
-      {
-        "title": "FAQ on CBA negotiations between MLB and MLBPA",
-        "url": "https://www.mlb.com/yankees/news/why-is-there-a-lockout-in-mlb-2026-27",
-        "date": "2026-12-02T05:05:34.000Z",
-        "source": "MLB.com"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Yankees zitten buiten het seizoen. Na twee overwinningen op de Boston Red Sox in de Wild Card Series verloren ze in de AL Division Series alle drie de duels met de Tampa Bay Rays, de laatste op 8 okt (3-4). In de AL East staan ze tweede met 93 zeges en 68 nederlagen.",
-    "hash": "30bb95ec5b3b2d1e61e0aa23d4e89f267033b2cbad50568a29b48a82926ee0db",
-    "generatedAt": "2026-12-08T07:35:04.072Z",
+    "text": "De New York Yankees zitten buiten het seizoen; ze werden tweede van vijf in de AL East (93-68). Na twee zeges op de Boston Red Sox in de Wild Card Series strandden ze in de AL Division Series met drie nederlagen tegen de Tampa Bay Rays. In het nieuws: Joe Espada keert terug als senior director of baseball development.",
+    "hash": "10da388ab86b239d8ae79de085c6ec6fbb4f8ae050347e9d9d708700a97e297a",
+    "generatedAt": "2026-12-09T20:38:26.008Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-08T07:35:04.072Z",
+  "updatedAt": "2026-12-09T20:38:26.008Z",
   "sections": {
     "games:mlb-147": {
       "status": "ok",
@@ -2542,9 +2542,33 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-08T07:35:04.072Z",
+      "updatedAt": "2026-12-09T20:38:26.008Z",
       "data": {
         "items": [
+          {
+            "title": "Minor League phase of Rule 5 Draft results, pick by pick",
+            "url": "https://www.mlb.com/yankees/news/2026-rule-5-draft-minor-league-phase",
+            "date": "2026-12-09T19:50:00.000Z",
+            "source": "MLB.com"
+          },
+          {
+            "title": "Joe Espada returns to Yanks as senior director of baseball development",
+            "url": "https://www.mlb.com/yankees/news/joe-espada-joins-yankees-senior-director-of-baseball-development",
+            "date": "2026-12-09T16:28:00.000Z",
+            "source": "MLB.com"
+          },
+          {
+            "title": "Japanese fireballer gets first look at hoped-for future home in Bronx",
+            "url": "https://www.mlb.com/yankees/news/kosei-hiroike-tours-yankee-stadium",
+            "date": "2026-12-08T18:03:00.000Z",
+            "source": "MLB.com"
+          },
+          {
+            "title": "11 moments that got Moose to Cooperstown",
+            "url": "https://www.mlb.com/yankees/news/mike-mussina-s-top-moments-c303002702",
+            "date": "2026-12-08T13:46:00.000Z",
+            "source": "MLB.com"
+          },
           {
             "title": "Watch all-access MLBx: Mumbai, MLB's first live event in India",
             "url": "https://www.mlb.com/yankees/news/watch-mlb-head-to-india-for-first-time-in-mlbx-mumbai",
@@ -2555,30 +2579,6 @@
             "title": "Yankees' Top 5 catchers: Hoch's take",
             "url": "https://www.mlb.com/yankees/news/yankees-best-all-time-catchers",
             "date": "2026-12-07T18:53:00.000Z",
-            "source": "MLB.com"
-          },
-          {
-            "title": "Core Four? The story of how the Yankees found the 'Fab Five'",
-            "url": "https://www.mlb.com/yankees/news/how-yankees-found-core-players-for-1990s-dynasty",
-            "date": "2026-12-06T17:37:56.000Z",
-            "source": "MLB.com"
-          },
-          {
-            "title": "Remembering Gehrig's special HOF election",
-            "url": "https://www.mlb.com/yankees/news/lou-gehrig-hall-of-fame-special-election",
-            "date": "2026-12-05T21:55:00.000Z",
-            "source": "MLB.com"
-          },
-          {
-            "title": "Howard was a man of firsts for Yanks, MLB",
-            "url": "https://www.mlb.com/yankees/news/elston-howard-was-a-man-of-firsts-for-ny-mlb-c216273326",
-            "date": "2026-12-04T19:44:00.000Z",
-            "source": "MLB.com"
-          },
-          {
-            "title": "FAQ on CBA negotiations between MLB and MLBPA",
-            "url": "https://www.mlb.com/yankees/news/why-is-there-a-lockout-in-mlb-2026-27",
-            "date": "2026-12-02T05:05:34.000Z",
             "source": "MLB.com"
           }
         ],
