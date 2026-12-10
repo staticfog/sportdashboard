@@ -230,9 +230,27 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-09T20:38:26.008Z",
+    "updatedAt": "2026-12-10T09:24:57.088Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "Game Preview: Knicks at Hornets, December 10, 2026",
+        "url": "https://www.postingandtoasting.com/knicks-game-previews/92090/game-preview-knicks-at-hornets-december-10-2026",
+        "date": "2026-12-10T07:00:00.000Z",
+        "source": "Posting and Toasting"
+      },
+      {
+        "title": "The curious case of the poor-shooting wings",
+        "url": "https://www.postingandtoasting.com/knicks-analysis/92111/the-curious-case-of-the-poor-shooting-wings",
+        "date": "2026-12-09T21:32:39.000Z",
+        "source": "Posting and Toasting"
+      },
+      {
+        "title": "King of New York: Knicks star Brunson named Time's 2026 Athlete of the Year",
+        "url": "https://www.espn.com/nba/story/_/id/50734546/knicks-star-jalen-brunson-named-2026-athlete-year",
+        "date": "2026-12-09T21:15:20.000Z",
+        "source": "ESPN"
+      },
       {
         "title": "Knicks Bulletin: ‘I see them more than I see my kids, unfortunately’",
         "url": "https://www.postingandtoasting.com/knicks-news/92094/knicks-bulletin-i-see-them-more-than-i-see-my-kids-unfortunately",
@@ -250,36 +268,18 @@
         "url": "https://www.postingandtoasting.com/knicks-analysis/92064/james-dolan-knicks-nba-donald-trump-harvey-weinstein-grinch-facial-recognition-msg",
         "date": "2026-12-08T23:01:20.000Z",
         "source": "Posting and Toasting"
-      },
-      {
-        "title": "Knicks Bulletin: ‘That’s just something that we have to do. Everyone is human’",
-        "url": "https://www.postingandtoasting.com/knicks-news/92045/knicks-bulletin-i-wish-i-could-sit-here-and-say-the-refs-are-terrible",
-        "date": "2026-12-08T20:45:00.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "An early peek at the Knicks&#8217; December trade market",
-        "url": "https://www.postingandtoasting.com/knicks-features-profiles/92044/an-early-peek-at-the-knicks-december-trade-market",
-        "date": "2026-12-08T16:00:00.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "Knicks insiders predict New York shakeup ahead of NBA trade deadline",
-        "url": "https://www.postingandtoasting.com/knicks-rumors/92047/knicks-insiders-predict-shakeup-ahead-of-nba-trade-deadline",
-        "date": "2026-12-08T14:05:07.000Z",
-        "source": "Posting and Toasting"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Knicks zitten in een vorm-dip met vijf nederlagen op rij, de laatste op 7 december thuis tegen Washington (112-115). In de Atlantic Division staan ze derde van vijf met een balans van 12-11. In het nieuws: een eerste blik op de transfermarkt van december.",
-    "hash": "b660ff24b27c5a397234fb3861faef8d077df5781b83785daf99f5f7f19dde45",
-    "generatedAt": "2026-12-09T20:38:26.008Z",
+    "text": "De Knicks zitten in een slechte reeks: de laatste vijf wedstrijden gingen allemaal verloren, als laatste thuis tegen Washington (112-115). Met 12 winst en 11 verlies staan ze derde van vijf in de Atlantic, 5,5 duels achter de koploper. In het nieuws: Brunson zou door Time zijn uitgeroepen tot Athlete of the Year 2026.",
+    "hash": "6fcaaf927068bcf1adac0d71a8d9511801bfd9edd063d72b6624d8f3d30ae68b",
+    "generatedAt": "2026-12-10T09:24:57.088Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-09T20:38:26.008Z",
+  "updatedAt": "2026-12-10T09:24:57.088Z",
   "sections": {
     "games:espn-basketball/nba-18": {
       "status": "ok",
@@ -1438,9 +1438,27 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-09T20:38:26.008Z",
+      "updatedAt": "2026-12-10T09:24:57.088Z",
       "data": {
         "items": [
+          {
+            "title": "Game Preview: Knicks at Hornets, December 10, 2026",
+            "url": "https://www.postingandtoasting.com/knicks-game-previews/92090/game-preview-knicks-at-hornets-december-10-2026",
+            "date": "2026-12-10T07:00:00.000Z",
+            "source": "Posting and Toasting"
+          },
+          {
+            "title": "The curious case of the poor-shooting wings",
+            "url": "https://www.postingandtoasting.com/knicks-analysis/92111/the-curious-case-of-the-poor-shooting-wings",
+            "date": "2026-12-09T21:32:39.000Z",
+            "source": "Posting and Toasting"
+          },
+          {
+            "title": "King of New York: Knicks star Brunson named Time's 2026 Athlete of the Year",
+            "url": "https://www.espn.com/nba/story/_/id/50734546/knicks-star-jalen-brunson-named-2026-athlete-year",
+            "date": "2026-12-09T21:15:20.000Z",
+            "source": "ESPN"
+          },
           {
             "title": "Knicks Bulletin: ‘I see them more than I see my kids, unfortunately’",
             "url": "https://www.postingandtoasting.com/knicks-news/92094/knicks-bulletin-i-see-them-more-than-i-see-my-kids-unfortunately",
@@ -1457,24 +1475,6 @@
             "title": "You’re a mean one, Mr. Dolan",
             "url": "https://www.postingandtoasting.com/knicks-analysis/92064/james-dolan-knicks-nba-donald-trump-harvey-weinstein-grinch-facial-recognition-msg",
             "date": "2026-12-08T23:01:20.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Knicks Bulletin: ‘That’s just something that we have to do. Everyone is human’",
-            "url": "https://www.postingandtoasting.com/knicks-news/92045/knicks-bulletin-i-wish-i-could-sit-here-and-say-the-refs-are-terrible",
-            "date": "2026-12-08T20:45:00.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "An early peek at the Knicks&#8217; December trade market",
-            "url": "https://www.postingandtoasting.com/knicks-features-profiles/92044/an-early-peek-at-the-knicks-december-trade-market",
-            "date": "2026-12-08T16:00:00.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Knicks insiders predict New York shakeup ahead of NBA trade deadline",
-            "url": "https://www.postingandtoasting.com/knicks-rumors/92047/knicks-insiders-predict-shakeup-ahead-of-nba-trade-deadline",
-            "date": "2026-12-08T14:05:07.000Z",
             "source": "Posting and Toasting"
           }
         ],
