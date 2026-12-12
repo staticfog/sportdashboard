@@ -941,9 +941,21 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-11T03:17:32.278Z",
+    "updatedAt": "2026-12-12T10:58:34.616Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "De aanvoerdersband van Ajax bestaat 25 jaar: hoe de band begon als verzet tegen de kleuren van Rotterdam",
+        "url": "https://www.parool.nl/ajax/de-aanvoerdersband-van-ajax-bestaat-25-jaar-hoe-de-band-begon-als-verzet-tegen-de-kleuren-van-rotterdam~b4251212/",
+        "date": "2026-12-12T02:00:48.000Z",
+        "source": "Het Parool"
+      },
+      {
+        "title": "De vastomlijnde voetbalvisie van Míchel bracht hem naar Ajax, maar blijkt nu ook zijn grootste beperking",
+        "url": "https://www.parool.nl/sport/de-vastomlijnde-voetbalvisie-van-michel-bracht-hem-naar-ajax-maar-blijkt-nu-ook-zijn-grootste-beperking~b04d08f5/",
+        "date": "2026-12-11T06:22:00.000Z",
+        "source": "Het Parool"
+      },
       {
         "title": "Twaalf aanhoudingen in België bij wedstrijd Ajax tegen STVV",
         "url": "https://www.parool.nl/sport/twaalf-aanhoudingen-in-belgie-bij-wedstrijd-ajax-tegen-stvv~b071730d/",
@@ -967,30 +979,18 @@
         "url": "https://www.parool.nl/sport/acht-japanners-een-oud-feyenoorder-in-vorm-ajax-treft-het-verrassende-stvv-uit-sint-truiden~bea523ed/",
         "date": "2026-12-10T14:01:00.000Z",
         "source": "Het Parool"
-      },
-      {
-        "title": "Al bijna 500 minuten wist niemand hem te passeren – hoe Dies Janse doorbreekt bij Ajax",
-        "url": "https://www.parool.nl/sport/al-bijna-500-minuten-wist-niemand-hem-te-passeren-hoe-dies-janse-doorbreekt-bij-ajax~bb07bdb6/",
-        "date": "2026-12-10T02:00:15.000Z",
-        "source": "Het Parool"
-      },
-      {
-        "title": "Ajax-coach Míchel improviseert op Sint-Truidens kunstgras: 'Moeten ons aanpassen'",
-        "url": "https://nos.nl/l/2643059",
-        "date": "2026-12-09T16:20:20.000Z",
-        "source": "NOS"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "Ajax won drie van de laatste vijf duels, maar verloor op 10 december in de Conference League met 0-2 bij Sint-Truidense. In de Eredivisie staat Ajax tweede met 32 punten uit 15 duels, in de Conference League tiende. In het nieuws: \"Ajax ondanks zeperd in Sint-Truiden zeker van tussenronde Conference League\" (NOS).",
-    "hash": "1c45ce471698837dcd9fa04f0aef56316054f44a14cd29b08b011eb0a6fc0f63",
-    "generatedAt": "2026-12-11T03:17:32.278Z",
+    "text": "Ajax verloor op 10 december met 0-2 bij Sint-Truidense, na vier duels zonder nederlaag. In de Eredivisie staat Ajax tweede met 32 punten uit 15 duels, in de Conference League tiende van 36. In het nieuws: Ajax ondanks de nederlaag zeker van de tussenronde van de Conference League.",
+    "hash": "c34d0406c9c194fe2b1e84f23f846d30e7ecc32b1dc3e943e68f37bb237233aa",
+    "generatedAt": "2026-12-12T10:58:34.616Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-11T03:17:32.278Z",
+  "updatedAt": "2026-12-12T10:58:34.616Z",
   "sections": {
     "games:espn-soccer/ned.1-139": {
       "status": "ok",
@@ -2320,9 +2320,21 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-11T03:17:32.278Z",
+      "updatedAt": "2026-12-12T10:58:34.616Z",
       "data": {
         "items": [
+          {
+            "title": "De aanvoerdersband van Ajax bestaat 25 jaar: hoe de band begon als verzet tegen de kleuren van Rotterdam",
+            "url": "https://www.parool.nl/ajax/de-aanvoerdersband-van-ajax-bestaat-25-jaar-hoe-de-band-begon-als-verzet-tegen-de-kleuren-van-rotterdam~b4251212/",
+            "date": "2026-12-12T02:00:48.000Z",
+            "source": "Het Parool"
+          },
+          {
+            "title": "De vastomlijnde voetbalvisie van Míchel bracht hem naar Ajax, maar blijkt nu ook zijn grootste beperking",
+            "url": "https://www.parool.nl/sport/de-vastomlijnde-voetbalvisie-van-michel-bracht-hem-naar-ajax-maar-blijkt-nu-ook-zijn-grootste-beperking~b04d08f5/",
+            "date": "2026-12-11T06:22:00.000Z",
+            "source": "Het Parool"
+          },
           {
             "title": "Twaalf aanhoudingen in België bij wedstrijd Ajax tegen STVV",
             "url": "https://www.parool.nl/sport/twaalf-aanhoudingen-in-belgie-bij-wedstrijd-ajax-tegen-stvv~b071730d/",
@@ -2346,18 +2358,6 @@
             "url": "https://www.parool.nl/sport/acht-japanners-een-oud-feyenoorder-in-vorm-ajax-treft-het-verrassende-stvv-uit-sint-truiden~bea523ed/",
             "date": "2026-12-10T14:01:00.000Z",
             "source": "Het Parool"
-          },
-          {
-            "title": "Al bijna 500 minuten wist niemand hem te passeren – hoe Dies Janse doorbreekt bij Ajax",
-            "url": "https://www.parool.nl/sport/al-bijna-500-minuten-wist-niemand-hem-te-passeren-hoe-dies-janse-doorbreekt-bij-ajax~bb07bdb6/",
-            "date": "2026-12-10T02:00:15.000Z",
-            "source": "Het Parool"
-          },
-          {
-            "title": "Ajax-coach Míchel improviseert op Sint-Truidens kunstgras: 'Moeten ons aanpassen'",
-            "url": "https://nos.nl/l/2643059",
-            "date": "2026-12-09T16:20:20.000Z",
-            "source": "NOS"
           }
         ],
         "failedSources": [],
