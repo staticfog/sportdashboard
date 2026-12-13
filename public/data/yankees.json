@@ -177,9 +177,15 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-12T10:58:34.616Z",
+    "updatedAt": "2026-12-13T02:45:08.895Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "Yankee Stadium becomes Bronx North Pole during annual Winter Wonderland event",
+        "url": "https://www.mlb.com/yankees/news/yankees-host-17th-annual-winter-wonderland-event",
+        "date": "2026-12-12T16:46:42.000Z",
+        "source": "MLB.com"
+      },
       {
         "title": "Recalling Mickey Mantle's last day in 1969",
         "url": "https://www.mlb.com/yankees/news/mickey-mantle-announces-retirement-1969",
@@ -209,24 +215,18 @@
         "url": "https://www.mlb.com/yankees/news/joe-espada-joins-yankees-senior-director-of-baseball-development",
         "date": "2026-12-09T16:28:00.000Z",
         "source": "MLB.com"
-      },
-      {
-        "title": "Japanese fireballer gets first look at hoped-for future home in Bronx",
-        "url": "https://www.mlb.com/yankees/news/kosei-hiroike-tours-yankee-stadium",
-        "date": "2026-12-08T18:03:00.000Z",
-        "source": "MLB.com"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Yankees zitten buiten het seizoen; na twee zeges op Boston Red Sox in de Wild Card Series volgden drie nederlagen tegen Tampa Bay Rays in de AL Division Series. In de AL East staan ze tweede met 93-68. In het nieuws: Joe Espada keert terug bij de Yankees als senior director of baseball development.",
-    "hash": "342bd7963a115691029f9dfc14185cb081ced66a1c51829fd87f7fea3e6751b1",
-    "generatedAt": "2026-12-12T10:58:34.616Z",
+    "text": "De Yankees zitten buiten het seizoen: na twee overwinningen op Boston in de Wild Card Series volgden drie nederlagen tegen Tampa Bay in de Division Series. In de AL East werden ze tweede met 93-68, 4,5 duels achter de koploper. In het nieuws: Yankee Stadium wordt de \"Bronx North Pole\" tijdens het Winter Wonderland-evenement.",
+    "hash": "5ee70503bc6882d73a431c4ac6f36d4034207c71b4dabc80b51635f1072727cc",
+    "generatedAt": "2026-12-13T02:45:08.895Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-12T10:58:34.616Z",
+  "updatedAt": "2026-12-13T02:45:08.895Z",
   "sections": {
     "games:mlb-147": {
       "status": "ok",
@@ -2542,9 +2542,15 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-12T10:58:34.616Z",
+      "updatedAt": "2026-12-13T02:45:08.895Z",
       "data": {
         "items": [
+          {
+            "title": "Yankee Stadium becomes Bronx North Pole during annual Winter Wonderland event",
+            "url": "https://www.mlb.com/yankees/news/yankees-host-17th-annual-winter-wonderland-event",
+            "date": "2026-12-12T16:46:42.000Z",
+            "source": "MLB.com"
+          },
           {
             "title": "Recalling Mickey Mantle's last day in 1969",
             "url": "https://www.mlb.com/yankees/news/mickey-mantle-announces-retirement-1969",
@@ -2573,12 +2579,6 @@
             "title": "Joe Espada returns to Yanks as senior director of baseball development",
             "url": "https://www.mlb.com/yankees/news/joe-espada-joins-yankees-senior-director-of-baseball-development",
             "date": "2026-12-09T16:28:00.000Z",
-            "source": "MLB.com"
-          },
-          {
-            "title": "Japanese fireballer gets first look at hoped-for future home in Bronx",
-            "url": "https://www.mlb.com/yankees/news/kosei-hiroike-tours-yankee-stadium",
-            "date": "2026-12-08T18:03:00.000Z",
             "source": "MLB.com"
           }
         ],
