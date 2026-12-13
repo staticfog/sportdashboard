@@ -177,9 +177,15 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-13T02:45:08.895Z",
+    "updatedAt": "2026-12-13T17:25:56.256Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "Dec. 13: A splashy day in offseason history",
+        "url": "https://www.mlb.com/yankees/news/clemens-manny-a-rod-all-signed-december-13-c211095854",
+        "date": "2026-12-13T15:10:00.000Z",
+        "source": "MLB.com"
+      },
       {
         "title": "Yankee Stadium becomes Bronx North Pole during annual Winter Wonderland event",
         "url": "https://www.mlb.com/yankees/news/yankees-host-17th-annual-winter-wonderland-event",
@@ -209,24 +215,18 @@
         "url": "https://www.mlb.com/yankees/news/2026-rule-5-draft-minor-league-phase",
         "date": "2026-12-09T20:58:00.000Z",
         "source": "MLB.com"
-      },
-      {
-        "title": "Joe Espada returns to Yanks as senior director of baseball development",
-        "url": "https://www.mlb.com/yankees/news/joe-espada-joins-yankees-senior-director-of-baseball-development",
-        "date": "2026-12-09T16:28:00.000Z",
-        "source": "MLB.com"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Yankees zitten buiten het seizoen: na twee overwinningen op Boston in de Wild Card Series volgden drie nederlagen tegen Tampa Bay in de Division Series. In de AL East werden ze tweede met 93-68, 4,5 duels achter de koploper. In het nieuws: Yankee Stadium wordt de \"Bronx North Pole\" tijdens het Winter Wonderland-evenement.",
-    "hash": "5ee70503bc6882d73a431c4ac6f36d4034207c71b4dabc80b51635f1072727cc",
-    "generatedAt": "2026-12-13T02:45:08.895Z",
+    "text": "De New York Yankees zitten buiten het seizoen. Ze werden tweede in de AL East (93-68), wonnen beide Wild Card-duels van de Boston Red Sox en verloren daarna drie keer van de Tampa Bay Rays in de AL Division Series. In het nieuws: het jaarlijkse Winter Wonderland in Yankee Stadium.",
+    "hash": "9e806f43d2fd155a59fd3b4f3abd8042c523e70e912149b465604f2843ef8f03",
+    "generatedAt": "2026-12-13T17:25:56.256Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-13T02:45:08.895Z",
+  "updatedAt": "2026-12-13T17:25:56.256Z",
   "sections": {
     "games:mlb-147": {
       "status": "ok",
@@ -2542,9 +2542,15 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-13T02:45:08.895Z",
+      "updatedAt": "2026-12-13T17:25:56.256Z",
       "data": {
         "items": [
+          {
+            "title": "Dec. 13: A splashy day in offseason history",
+            "url": "https://www.mlb.com/yankees/news/clemens-manny-a-rod-all-signed-december-13-c211095854",
+            "date": "2026-12-13T15:10:00.000Z",
+            "source": "MLB.com"
+          },
           {
             "title": "Yankee Stadium becomes Bronx North Pole during annual Winter Wonderland event",
             "url": "https://www.mlb.com/yankees/news/yankees-host-17th-annual-winter-wonderland-event",
@@ -2573,12 +2579,6 @@
             "title": "Complete results of the 2026 Rule 5 Draft",
             "url": "https://www.mlb.com/yankees/news/2026-rule-5-draft-minor-league-phase",
             "date": "2026-12-09T20:58:00.000Z",
-            "source": "MLB.com"
-          },
-          {
-            "title": "Joe Espada returns to Yanks as senior director of baseball development",
-            "url": "https://www.mlb.com/yankees/news/joe-espada-joins-yankees-senior-director-of-baseball-development",
-            "date": "2026-12-09T16:28:00.000Z",
             "source": "MLB.com"
           }
         ],

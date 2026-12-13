@@ -15,9 +15,22 @@
   },
   "results": {
     "status": "ok",
-    "updatedAt": "2026-12-13T02:45:08.895Z",
+    "updatedAt": "2026-12-13T17:25:56.256Z",
     "issues": [],
     "items": [
+      {
+        "id": "espn-401910094",
+        "date": "2026-12-13T01:30:00.000Z",
+        "timeKnown": true,
+        "competition": "NBA",
+        "home": false,
+        "opponent": "Miami Heat",
+        "opponentShort": "MIA",
+        "status": "final",
+        "teamScore": 98,
+        "opponentScore": 104,
+        "outcome": "V"
+      },
       {
         "id": "espn-401937107",
         "date": "2026-12-11T00:00:00.000Z",
@@ -69,40 +82,14 @@
         "teamScore": 117,
         "opponentScore": 123,
         "outcome": "V"
-      },
-      {
-        "id": "espn-401910056",
-        "date": "2026-11-29T23:00:00.000Z",
-        "timeKnown": true,
-        "competition": "NBA",
-        "home": true,
-        "opponent": "Atlanta Hawks",
-        "opponentShort": "ATL",
-        "status": "final",
-        "teamScore": 108,
-        "opponentScore": 132,
-        "outcome": "V"
       }
     ]
   },
   "fixtures": {
     "status": "ok",
-    "updatedAt": "2026-12-13T02:45:08.895Z",
+    "updatedAt": "2026-12-13T17:25:56.256Z",
     "issues": [],
     "items": [
-      {
-        "id": "espn-401910094",
-        "date": "2026-12-13T01:30:00.000Z",
-        "timeKnown": true,
-        "competition": "NBA",
-        "home": false,
-        "opponent": "Miami Heat",
-        "opponentShort": "MIA",
-        "status": "live",
-        "teamScore": 44,
-        "opponentScore": 54,
-        "outcome": null
-      },
       {
         "id": "espn-401910111",
         "date": "2026-12-15T01:30:00.000Z",
@@ -141,6 +128,19 @@
         "teamScore": null,
         "opponentScore": null,
         "outcome": null
+      },
+      {
+        "id": "espn-401910160",
+        "date": "2026-12-22T00:00:00.000Z",
+        "timeKnown": true,
+        "competition": "NBA",
+        "home": false,
+        "opponent": "Cleveland Cavaliers",
+        "opponentShort": "CLE",
+        "status": "scheduled",
+        "teamScore": null,
+        "opponentScore": null,
+        "outcome": null
       }
     ]
   },
@@ -148,7 +148,7 @@
     {
       "label": "Stand",
       "status": "ok",
-      "updatedAt": "2026-12-12T10:58:34.616Z",
+      "updatedAt": "2026-12-13T17:25:56.256Z",
       "table": {
         "name": "Atlantic",
         "columns": [
@@ -166,10 +166,10 @@
             "highlight": false,
             "values": [
               "18",
-              "7",
-              ".720",
+              "8",
+              ".692",
               "-",
-              "L2"
+              "L3"
             ]
           },
           {
@@ -181,7 +181,7 @@
               "16",
               "8",
               ".667",
-              "1.5",
+              "1",
               "W4"
             ]
           },
@@ -192,10 +192,10 @@
             "highlight": true,
             "values": [
               "13",
-              "11",
-              ".542",
+              "12",
+              ".520",
               "4.5",
-              "W1"
+              "L1"
             ]
           },
           {
@@ -207,7 +207,7 @@
               "10",
               "13",
               ".435",
-              "7",
+              "6.5",
               "W2"
             ]
           },
@@ -220,7 +220,7 @@
               "8",
               "15",
               ".348",
-              "9",
+              "8.5",
               "W3"
             ]
           }
@@ -230,60 +230,60 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-13T02:45:08.895Z",
+    "updatedAt": "2026-12-13T17:25:56.256Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "Mike Brown remains optimistic as Knicks' struggles against East's elite mount",
+        "url": "https://www.espn.com/nba/story/_/id/50767822/brown-optimistic-knicks-struggles-east-elite-mount",
+        "date": "2026-12-13T16:54:04.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Knicks Bulletin: ‘I have the utmost faith in him’",
+        "url": "https://www.postingandtoasting.com/knicks-news/92261/knicks-bulletin-i-have-the-utmost-faith-in-him",
+        "date": "2026-12-13T15:30:00.000Z",
+        "source": "Posting and Toasting"
+      },
+      {
+        "title": "Knicks Week Preview: December 13–19, 2026",
+        "url": "https://www.postingandtoasting.com/knicks-game-previews/92260/knicks-week-preview-december-13-19-2026",
+        "date": "2026-12-13T14:24:31.000Z",
+        "source": "Posting and Toasting"
+      },
+      {
+        "title": "Heat 104, Knicks 98: “A 9-24 from JB is hard to overcome”",
+        "url": "https://www.postingandtoasting.com/knicks-scores-results/92247/heat-104-knicks-98-a-9-24-from-jb-is-hard-to-overcome",
+        "date": "2026-12-13T04:35:38.000Z",
+        "source": "Posting and Toasting"
+      },
+      {
+        "title": "Antetokounmpo scores 23, Heat hold off Knicks 104-98 and send NBA champs to 6th loss in 7 games",
+        "url": "http://www.espn.com/nba/recap?gameId=401910094",
+        "date": "2026-12-13T04:14:33.000Z",
+        "source": "ESPN"
+      },
       {
         "title": "Game Discussion Thread: Knicks at Heat, December 12, 2026",
         "url": "https://www.postingandtoasting.com/knicks-game-threads/92221/game-discussion-thread-knicks-at-heat-december-12-2026",
         "date": "2026-12-13T01:00:00.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "Knicks Bulletin: ‘You can’t do that in the NBA’",
-        "url": "https://www.postingandtoasting.com/knicks-news/92233/knicks-bulletin-you-cant-do-that-in-the-nba",
-        "date": "2026-12-12T17:15:00.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "Knicks Injury Report: Knicks vs. Heat, December 12, 2026",
-        "url": "https://www.postingandtoasting.com/knicks-injury-report/92225/knicks-injury-report-knicks-vs-heat-december-12-2026",
-        "date": "2026-12-12T13:32:24.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "Game Preview: Knicks at Heat, December 12, 2026",
-        "url": "https://www.postingandtoasting.com/knicks-game-previews/92167/game-preview-knicks-at-heat-december-12-2026",
-        "date": "2026-12-12T05:00:00.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "Knicks face Miles McBride trade challenge amid tough center search",
-        "url": "https://www.postingandtoasting.com/knicks-injury-report/92208/knicks-face-difficult-miles-mcbride-trade-decision-amid-tough-backup-center-search",
-        "date": "2026-12-12T01:58:31.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "Knicks Bulletin: ‘He was a little bit of an idiot’",
-        "url": "https://www.postingandtoasting.com/knicks-news/92169/knicks-bulletin-he-was-a-little-bit-of-an-idiot",
-        "date": "2026-12-11T19:00:00.000Z",
         "source": "Posting and Toasting"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Knicks beëindigden op 11 december een reeks van vier nederlagen op rij met winst bij Charlotte Hornets (114-103). Ze staan derde van vijf in de Atlantic met 13 winstpartijen en 11 nederlagen, 4,5 wedstrijd achter de koploper. In het nieuws: een mogelijke transferkwestie rond Miles McBride.",
-    "hash": "f795a2aa7ff4404b9f01f01e553336f323d9f7327a3b73b8e21a7c0e49845570",
-    "generatedAt": "2026-12-13T02:45:08.895Z",
+    "text": "De Knicks verloren vier van hun laatste vijf duels, als laatste met 98-104 bij Miami Heat op 13 december. Ze staan derde van vijf in de Atlantic (13-12), op 4,5 wedstrijden achterstand. In het nieuws: Mike Brown blijft optimistisch terwijl de problemen tegen de top van het Oosten toenemen (ESPN).",
+    "hash": "85b5caf4401c0b948014920bed646c5aa9d8c5d0f6130fc08b219e491837c7eb",
+    "generatedAt": "2026-12-13T17:25:56.256Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-13T02:45:08.895Z",
+  "updatedAt": "2026-12-13T17:25:56.256Z",
   "sections": {
     "games:espn-basketball/nba-18": {
       "status": "ok",
-      "updatedAt": "2026-12-13T02:45:08.895Z",
+      "updatedAt": "2026-12-13T17:25:56.256Z",
       "data": [
         {
           "id": "espn-401909089",
@@ -605,10 +605,10 @@
           "home": false,
           "opponent": "Miami Heat",
           "opponentShort": "MIA",
-          "status": "live",
-          "teamScore": 44,
-          "opponentScore": 54,
-          "outcome": null
+          "status": "final",
+          "teamScore": 98,
+          "opponentScore": 104,
+          "outcome": "V"
         },
         {
           "id": "espn-401910111",
@@ -1356,7 +1356,7 @@
     },
     "standings:espn-basketball/nba-18": {
       "status": "ok",
-      "updatedAt": "2026-12-12T10:58:34.616Z",
+      "updatedAt": "2026-12-13T17:25:56.256Z",
       "data": {
         "name": "Atlantic",
         "columns": [
@@ -1374,10 +1374,10 @@
             "highlight": false,
             "values": [
               "18",
-              "7",
-              ".720",
+              "8",
+              ".692",
               "-",
-              "L2"
+              "L3"
             ]
           },
           {
@@ -1389,7 +1389,7 @@
               "16",
               "8",
               ".667",
-              "1.5",
+              "1",
               "W4"
             ]
           },
@@ -1400,10 +1400,10 @@
             "highlight": true,
             "values": [
               "13",
-              "11",
-              ".542",
+              "12",
+              ".520",
               "4.5",
-              "W1"
+              "L1"
             ]
           },
           {
@@ -1415,7 +1415,7 @@
               "10",
               "13",
               ".435",
-              "7",
+              "6.5",
               "W2"
             ]
           },
@@ -1428,7 +1428,7 @@
               "8",
               "15",
               ".348",
-              "9",
+              "8.5",
               "W3"
             ]
           }
@@ -1438,43 +1438,43 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-13T02:45:08.895Z",
+      "updatedAt": "2026-12-13T17:25:56.256Z",
       "data": {
         "items": [
+          {
+            "title": "Mike Brown remains optimistic as Knicks' struggles against East's elite mount",
+            "url": "https://www.espn.com/nba/story/_/id/50767822/brown-optimistic-knicks-struggles-east-elite-mount",
+            "date": "2026-12-13T16:54:04.000Z",
+            "source": "ESPN"
+          },
+          {
+            "title": "Knicks Bulletin: ‘I have the utmost faith in him’",
+            "url": "https://www.postingandtoasting.com/knicks-news/92261/knicks-bulletin-i-have-the-utmost-faith-in-him",
+            "date": "2026-12-13T15:30:00.000Z",
+            "source": "Posting and Toasting"
+          },
+          {
+            "title": "Knicks Week Preview: December 13–19, 2026",
+            "url": "https://www.postingandtoasting.com/knicks-game-previews/92260/knicks-week-preview-december-13-19-2026",
+            "date": "2026-12-13T14:24:31.000Z",
+            "source": "Posting and Toasting"
+          },
+          {
+            "title": "Heat 104, Knicks 98: “A 9-24 from JB is hard to overcome”",
+            "url": "https://www.postingandtoasting.com/knicks-scores-results/92247/heat-104-knicks-98-a-9-24-from-jb-is-hard-to-overcome",
+            "date": "2026-12-13T04:35:38.000Z",
+            "source": "Posting and Toasting"
+          },
+          {
+            "title": "Antetokounmpo scores 23, Heat hold off Knicks 104-98 and send NBA champs to 6th loss in 7 games",
+            "url": "http://www.espn.com/nba/recap?gameId=401910094",
+            "date": "2026-12-13T04:14:33.000Z",
+            "source": "ESPN"
+          },
           {
             "title": "Game Discussion Thread: Knicks at Heat, December 12, 2026",
             "url": "https://www.postingandtoasting.com/knicks-game-threads/92221/game-discussion-thread-knicks-at-heat-december-12-2026",
             "date": "2026-12-13T01:00:00.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Knicks Bulletin: ‘You can’t do that in the NBA’",
-            "url": "https://www.postingandtoasting.com/knicks-news/92233/knicks-bulletin-you-cant-do-that-in-the-nba",
-            "date": "2026-12-12T17:15:00.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Knicks Injury Report: Knicks vs. Heat, December 12, 2026",
-            "url": "https://www.postingandtoasting.com/knicks-injury-report/92225/knicks-injury-report-knicks-vs-heat-december-12-2026",
-            "date": "2026-12-12T13:32:24.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Game Preview: Knicks at Heat, December 12, 2026",
-            "url": "https://www.postingandtoasting.com/knicks-game-previews/92167/game-preview-knicks-at-heat-december-12-2026",
-            "date": "2026-12-12T05:00:00.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Knicks face Miles McBride trade challenge amid tough center search",
-            "url": "https://www.postingandtoasting.com/knicks-injury-report/92208/knicks-face-difficult-miles-mcbride-trade-decision-amid-tough-backup-center-search",
-            "date": "2026-12-12T01:58:31.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Knicks Bulletin: ‘He was a little bit of an idiot’",
-            "url": "https://www.postingandtoasting.com/knicks-news/92169/knicks-bulletin-he-was-a-little-bit-of-an-idiot",
-            "date": "2026-12-11T19:00:00.000Z",
             "source": "Posting and Toasting"
           }
         ],
