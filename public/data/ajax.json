@@ -16,9 +16,22 @@
   },
   "results": {
     "status": "ok",
-    "updatedAt": "2026-12-11T03:17:32.278Z",
+    "updatedAt": "2026-12-14T07:42:07.682Z",
     "issues": [],
     "items": [
+      {
+        "id": "espn-401875520",
+        "date": "2026-12-13T19:00:00.000Z",
+        "timeKnown": true,
+        "competition": "Eredivisie",
+        "home": true,
+        "opponent": "SC Cambuur",
+        "opponentShort": "CAM",
+        "status": "final",
+        "teamScore": 2,
+        "opponentScore": 1,
+        "outcome": "W"
+      },
       {
         "id": "espn-401915630",
         "date": "2026-12-10T20:00:00.000Z",
@@ -70,40 +83,14 @@
         "teamScore": 4,
         "opponentScore": 0,
         "outcome": "W"
-      },
-      {
-        "id": "espn-401875547",
-        "date": "2026-11-22T13:30:00.000Z",
-        "timeKnown": true,
-        "competition": "Eredivisie",
-        "home": true,
-        "opponent": "ADO Den Haag",
-        "opponentShort": "ADO",
-        "status": "final",
-        "teamScore": 3,
-        "opponentScore": 0,
-        "outcome": "W"
       }
     ]
   },
   "fixtures": {
     "status": "ok",
-    "updatedAt": "2026-12-11T03:17:32.278Z",
+    "updatedAt": "2026-12-14T07:42:07.682Z",
     "issues": [],
     "items": [
-      {
-        "id": "espn-401875520",
-        "date": "2026-12-13T19:00:00.000Z",
-        "timeKnown": true,
-        "competition": "Eredivisie",
-        "home": true,
-        "opponent": "SC Cambuur",
-        "opponentShort": "CAM",
-        "status": "scheduled",
-        "teamScore": null,
-        "opponentScore": null,
-        "outcome": null
-      },
       {
         "id": "espn-401915731",
         "date": "2026-12-17T20:00:00.000Z",
@@ -142,6 +129,19 @@
         "teamScore": null,
         "opponentScore": null,
         "outcome": null
+      },
+      {
+        "id": "espn-401875492",
+        "date": "2027-01-17T13:30:00.000Z",
+        "timeKnown": true,
+        "competition": "Eredivisie",
+        "home": true,
+        "opponent": "FC Groningen",
+        "opponentShort": "GRO",
+        "status": "scheduled",
+        "teamScore": null,
+        "opponentScore": null,
+        "outcome": null
       }
     ]
   },
@@ -149,7 +149,7 @@
     {
       "label": "Eredivisie",
       "status": "ok",
-      "updatedAt": "2026-12-13T17:25:56.256Z",
+      "updatedAt": "2026-12-14T07:42:07.682Z",
       "table": {
         "name": "Eredivisie",
         "columns": [
@@ -177,6 +177,20 @@
           },
           {
             "rank": 2,
+            "team": "Ajax Amsterdam",
+            "short": "AJA",
+            "highlight": true,
+            "values": [
+              "16",
+              "10",
+              "5",
+              "1",
+              "+25",
+              "35"
+            ]
+          },
+          {
+            "rank": 3,
             "team": "Heerenveen",
             "short": "HEE",
             "highlight": false,
@@ -187,20 +201,6 @@
               "3",
               "+15",
               "33"
-            ]
-          },
-          {
-            "rank": 3,
-            "team": "Ajax Amsterdam",
-            "short": "AJA",
-            "highlight": true,
-            "values": [
-              "15",
-              "9",
-              "5",
-              "1",
-              "+24",
-              "32"
             ]
           },
           {
@@ -223,11 +223,11 @@
             "short": "AZ",
             "highlight": false,
             "values": [
-              "15",
+              "16",
               "8",
               "3",
-              "4",
-              "+11",
+              "5",
+              "+10",
               "27"
             ]
           },
@@ -289,6 +289,20 @@
           },
           {
             "rank": 10,
+            "team": "NEC Nijmegen",
+            "short": "NEC",
+            "highlight": false,
+            "values": [
+              "16",
+              "5",
+              "5",
+              "6",
+              "-1",
+              "20"
+            ]
+          },
+          {
+            "rank": 11,
             "team": "Go Ahead Eagles",
             "short": "GAE",
             "highlight": false,
@@ -302,21 +316,21 @@
             ]
           },
           {
-            "rank": 11,
+            "rank": 12,
             "team": "SC Cambuur",
             "short": "CAM",
             "highlight": false,
             "values": [
-              "15",
+              "16",
               "5",
               "4",
-              "6",
-              "-2",
+              "7",
+              "-3",
               "19"
             ]
           },
           {
-            "rank": 12,
+            "rank": 13,
             "team": "FC Utrecht",
             "short": "UTR",
             "highlight": false,
@@ -327,20 +341,6 @@
               "8",
               "-16",
               "18"
-            ]
-          },
-          {
-            "rank": 13,
-            "team": "NEC Nijmegen",
-            "short": "NEC",
-            "highlight": false,
-            "values": [
-              "15",
-              "4",
-              "5",
-              "6",
-              "-2",
-              "17"
             ]
           },
           {
@@ -941,9 +941,27 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-13T17:25:56.256Z",
+    "updatedAt": "2026-12-14T07:42:07.682Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "Ajax snakt naar winterstop na moeizame zege op Cambuur: ‘We zijn niet de beste versie van onszelf’",
+        "url": "https://www.parool.nl/sport/ajax-snakt-naar-winterstop-na-moeizame-zege-op-cambuur-we-zijn-niet-de-beste-versie-van-onszelf~b49d95f3/",
+        "date": "2026-12-14T04:02:00.000Z",
+        "source": "Het Parool"
+      },
+      {
+        "title": "Ajax boekt moeizame zege op moedig Cambuur en blijft in spoor PSV",
+        "url": "https://nos.nl/l/2643728",
+        "date": "2026-12-13T20:59:31.000Z",
+        "source": "NOS"
+      },
+      {
+        "title": "Ajax boekt dankzij invallers benauwde zege op Cambuur en blijft in spoor van koploper PSV",
+        "url": "https://www.parool.nl/ajax/ajax-boekt-dankzij-invallers-benauwde-zege-op-cambuur-en-blijft-in-spoor-van-koploper-psv~b0b788f7/",
+        "date": "2026-12-13T18:32:00.000Z",
+        "source": "Het Parool"
+      },
       {
         "title": "Ajax Vrouwen eenvoudig langs Jong Ajax in de beker, PEC en AZ uitgeschakeld",
         "url": "https://nos.nl/l/2643640",
@@ -961,41 +979,121 @@
         "url": "https://www.parool.nl/sport/de-vastomlijnde-voetbalvisie-van-michel-bracht-hem-naar-ajax-maar-blijkt-nu-ook-zijn-grootste-beperking~b04d08f5/",
         "date": "2026-12-11T06:22:00.000Z",
         "source": "Het Parool"
-      },
-      {
-        "title": "Twaalf aanhoudingen in België bij wedstrijd Ajax tegen STVV",
-        "url": "https://www.parool.nl/sport/twaalf-aanhoudingen-in-belgie-bij-wedstrijd-ajax-tegen-stvv~b071730d/",
-        "date": "2026-12-11T02:06:05.000Z",
-        "source": "Het Parool"
-      },
-      {
-        "title": "Futloos Ajax zet zichzelf voor schut in Sint-Truiden: onderuit bij nummer 13 van België",
-        "url": "https://www.parool.nl/ajax/futloos-ajax-zet-zichzelf-voor-schut-in-sint-truiden-onderuit-bij-nummer-13-van-belgie~b650e1f3/",
-        "date": "2026-12-10T18:50:00.000Z",
-        "source": "Het Parool"
-      },
-      {
-        "title": "Acht Japanners, een oud-Feyenoorder in vorm: Ajax treft het verrassende STVV uit Sint-Truiden",
-        "url": "https://www.parool.nl/sport/acht-japanners-een-oud-feyenoorder-in-vorm-ajax-treft-het-verrassende-stvv-uit-sint-truiden~bea523ed/",
-        "date": "2026-12-10T14:01:00.000Z",
-        "source": "Het Parool"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "Ajax won drie van de laatste vijf duels, maar verloor op 10 december met 0-2 uit bij Sint-Truidense in de Conference League. In de Eredivisie staat Ajax derde met 32 punten uit 15 duels, in de Conference League tiende. In het nieuws: \"Futloos Ajax zet zichzelf voor schut in Sint-Truiden\".",
-    "hash": "5a0437e6bf085942c03ab6311fc0065d501ab32870887d7ab908025562ce4323",
-    "generatedAt": "2026-12-13T17:25:56.256Z",
+    "text": "Ajax is in vorm met drie zeges en een gelijkspel in de laatste vijf duels, maar verloor op 10 december met 0-2 bij Sint-Truidense in de Conference League. In de Eredivisie staat Ajax tweede met 35 punten, in de Conference League tiende. In het nieuws: een moeizame zege op Cambuur, waarmee Ajax in het spoor van koploper PSV blijft.",
+    "hash": "024e83ba0b643b03a2a4f0f0c3190022c0365d484409d85fc6804d5ce111cc83",
+    "generatedAt": "2026-12-14T07:42:07.682Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-13T17:25:56.256Z",
+  "updatedAt": "2026-12-14T07:42:07.682Z",
   "sections": {
+    "games:espn-soccer/uefa.europa.conf-139": {
+      "status": "ok",
+      "updatedAt": "2026-12-11T03:17:32.278Z",
+      "data": [
+        {
+          "id": "espn-401915630",
+          "date": "2026-12-10T20:00:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": false,
+          "opponent": "Sint-Truidense",
+          "opponentShort": "STVV",
+          "status": "final",
+          "teamScore": 0,
+          "opponentScore": 2,
+          "outcome": "V"
+        },
+        {
+          "id": "espn-401915815",
+          "date": "2026-11-26T17:45:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": true,
+          "opponent": "FC Thun",
+          "opponentShort": "THUN",
+          "status": "final",
+          "teamScore": 4,
+          "opponentScore": 0,
+          "outcome": "W"
+        },
+        {
+          "id": "espn-401915829",
+          "date": "2026-11-05T17:45:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": false,
+          "opponent": "FC Midtjylland",
+          "opponentShort": "MID",
+          "status": "final",
+          "teamScore": 6,
+          "opponentScore": 1,
+          "outcome": "W"
+        },
+        {
+          "id": "espn-401915837",
+          "date": "2026-10-22T19:00:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": true,
+          "opponent": "Atalanta",
+          "opponentShort": "ATA",
+          "status": "final",
+          "teamScore": 2,
+          "opponentScore": 0,
+          "outcome": "W"
+        },
+        {
+          "id": "espn-401915861",
+          "date": "2026-10-15T16:45:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": false,
+          "opponent": "Hajduk Split",
+          "opponentShort": "HAJ",
+          "status": "final",
+          "teamScore": 1,
+          "opponentScore": 2,
+          "outcome": "V"
+        },
+        {
+          "id": "espn-401915731",
+          "date": "2026-12-17T20:00:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": true,
+          "opponent": "Getafe",
+          "opponentShort": "GET",
+          "status": "scheduled",
+          "teamScore": null,
+          "opponentScore": null,
+          "outcome": null
+        }
+      ],
+      "error": null
+    },
     "games:espn-soccer/ned.1-139": {
       "status": "ok",
-      "updatedAt": "2026-12-06T16:59:10.510Z",
+      "updatedAt": "2026-12-14T07:42:07.682Z",
       "data": [
+        {
+          "id": "espn-401875520",
+          "date": "2026-12-13T19:00:00.000Z",
+          "timeKnown": true,
+          "competition": "Eredivisie",
+          "home": true,
+          "opponent": "SC Cambuur",
+          "opponentShort": "CAM",
+          "status": "final",
+          "teamScore": 2,
+          "opponentScore": 1,
+          "outcome": "W"
+        },
         {
           "id": "espn-401875528",
           "date": "2026-12-06T13:30:00.000Z",
@@ -1190,19 +1288,6 @@
           "teamScore": 2,
           "opponentScore": 0,
           "outcome": "W"
-        },
-        {
-          "id": "espn-401875520",
-          "date": "2026-12-13T19:00:00.000Z",
-          "timeKnown": true,
-          "competition": "Eredivisie",
-          "home": true,
-          "opponent": "SC Cambuur",
-          "opponentShort": "CAM",
-          "status": "scheduled",
-          "teamScore": null,
-          "opponentScore": null,
-          "outcome": null
         },
         {
           "id": "espn-401875507",
@@ -1433,91 +1518,6 @@
           "home": false,
           "opponent": "SC Cambuur",
           "opponentShort": "CAM",
-          "status": "scheduled",
-          "teamScore": null,
-          "opponentScore": null,
-          "outcome": null
-        }
-      ],
-      "error": null
-    },
-    "games:espn-soccer/uefa.europa.conf-139": {
-      "status": "ok",
-      "updatedAt": "2026-12-11T03:17:32.278Z",
-      "data": [
-        {
-          "id": "espn-401915630",
-          "date": "2026-12-10T20:00:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": false,
-          "opponent": "Sint-Truidense",
-          "opponentShort": "STVV",
-          "status": "final",
-          "teamScore": 0,
-          "opponentScore": 2,
-          "outcome": "V"
-        },
-        {
-          "id": "espn-401915815",
-          "date": "2026-11-26T17:45:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": true,
-          "opponent": "FC Thun",
-          "opponentShort": "THUN",
-          "status": "final",
-          "teamScore": 4,
-          "opponentScore": 0,
-          "outcome": "W"
-        },
-        {
-          "id": "espn-401915829",
-          "date": "2026-11-05T17:45:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": false,
-          "opponent": "FC Midtjylland",
-          "opponentShort": "MID",
-          "status": "final",
-          "teamScore": 6,
-          "opponentScore": 1,
-          "outcome": "W"
-        },
-        {
-          "id": "espn-401915837",
-          "date": "2026-10-22T19:00:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": true,
-          "opponent": "Atalanta",
-          "opponentShort": "ATA",
-          "status": "final",
-          "teamScore": 2,
-          "opponentScore": 0,
-          "outcome": "W"
-        },
-        {
-          "id": "espn-401915861",
-          "date": "2026-10-15T16:45:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": false,
-          "opponent": "Hajduk Split",
-          "opponentShort": "HAJ",
-          "status": "final",
-          "teamScore": 1,
-          "opponentScore": 2,
-          "outcome": "V"
-        },
-        {
-          "id": "espn-401915731",
-          "date": "2026-12-17T20:00:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": true,
-          "opponent": "Getafe",
-          "opponentShort": "GET",
           "status": "scheduled",
           "teamScore": null,
           "opponentScore": null,
@@ -2050,7 +2050,7 @@
     },
     "standings:espn-soccer/ned.1-139": {
       "status": "ok",
-      "updatedAt": "2026-12-13T17:25:56.256Z",
+      "updatedAt": "2026-12-14T07:42:07.682Z",
       "data": {
         "name": "Eredivisie",
         "columns": [
@@ -2078,6 +2078,20 @@
           },
           {
             "rank": 2,
+            "team": "Ajax Amsterdam",
+            "short": "AJA",
+            "highlight": true,
+            "values": [
+              "16",
+              "10",
+              "5",
+              "1",
+              "+25",
+              "35"
+            ]
+          },
+          {
+            "rank": 3,
             "team": "Heerenveen",
             "short": "HEE",
             "highlight": false,
@@ -2088,20 +2102,6 @@
               "3",
               "+15",
               "33"
-            ]
-          },
-          {
-            "rank": 3,
-            "team": "Ajax Amsterdam",
-            "short": "AJA",
-            "highlight": true,
-            "values": [
-              "15",
-              "9",
-              "5",
-              "1",
-              "+24",
-              "32"
             ]
           },
           {
@@ -2124,11 +2124,11 @@
             "short": "AZ",
             "highlight": false,
             "values": [
-              "15",
+              "16",
               "8",
               "3",
-              "4",
-              "+11",
+              "5",
+              "+10",
               "27"
             ]
           },
@@ -2190,6 +2190,20 @@
           },
           {
             "rank": 10,
+            "team": "NEC Nijmegen",
+            "short": "NEC",
+            "highlight": false,
+            "values": [
+              "16",
+              "5",
+              "5",
+              "6",
+              "-1",
+              "20"
+            ]
+          },
+          {
+            "rank": 11,
             "team": "Go Ahead Eagles",
             "short": "GAE",
             "highlight": false,
@@ -2203,21 +2217,21 @@
             ]
           },
           {
-            "rank": 11,
+            "rank": 12,
             "team": "SC Cambuur",
             "short": "CAM",
             "highlight": false,
             "values": [
-              "15",
+              "16",
               "5",
               "4",
-              "6",
-              "-2",
+              "7",
+              "-3",
               "19"
             ]
           },
           {
-            "rank": 12,
+            "rank": 13,
             "team": "FC Utrecht",
             "short": "UTR",
             "highlight": false,
@@ -2228,20 +2242,6 @@
               "8",
               "-16",
               "18"
-            ]
-          },
-          {
-            "rank": 13,
-            "team": "NEC Nijmegen",
-            "short": "NEC",
-            "highlight": false,
-            "values": [
-              "15",
-              "4",
-              "5",
-              "6",
-              "-2",
-              "17"
             ]
           },
           {
@@ -2320,9 +2320,27 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-13T17:25:56.256Z",
+      "updatedAt": "2026-12-14T07:42:07.682Z",
       "data": {
         "items": [
+          {
+            "title": "Ajax snakt naar winterstop na moeizame zege op Cambuur: ‘We zijn niet de beste versie van onszelf’",
+            "url": "https://www.parool.nl/sport/ajax-snakt-naar-winterstop-na-moeizame-zege-op-cambuur-we-zijn-niet-de-beste-versie-van-onszelf~b49d95f3/",
+            "date": "2026-12-14T04:02:00.000Z",
+            "source": "Het Parool"
+          },
+          {
+            "title": "Ajax boekt moeizame zege op moedig Cambuur en blijft in spoor PSV",
+            "url": "https://nos.nl/l/2643728",
+            "date": "2026-12-13T20:59:31.000Z",
+            "source": "NOS"
+          },
+          {
+            "title": "Ajax boekt dankzij invallers benauwde zege op Cambuur en blijft in spoor van koploper PSV",
+            "url": "https://www.parool.nl/ajax/ajax-boekt-dankzij-invallers-benauwde-zege-op-cambuur-en-blijft-in-spoor-van-koploper-psv~b0b788f7/",
+            "date": "2026-12-13T18:32:00.000Z",
+            "source": "Het Parool"
+          },
           {
             "title": "Ajax Vrouwen eenvoudig langs Jong Ajax in de beker, PEC en AZ uitgeschakeld",
             "url": "https://nos.nl/l/2643640",
@@ -2339,24 +2357,6 @@
             "title": "De vastomlijnde voetbalvisie van Míchel bracht hem naar Ajax, maar blijkt nu ook zijn grootste beperking",
             "url": "https://www.parool.nl/sport/de-vastomlijnde-voetbalvisie-van-michel-bracht-hem-naar-ajax-maar-blijkt-nu-ook-zijn-grootste-beperking~b04d08f5/",
             "date": "2026-12-11T06:22:00.000Z",
-            "source": "Het Parool"
-          },
-          {
-            "title": "Twaalf aanhoudingen in België bij wedstrijd Ajax tegen STVV",
-            "url": "https://www.parool.nl/sport/twaalf-aanhoudingen-in-belgie-bij-wedstrijd-ajax-tegen-stvv~b071730d/",
-            "date": "2026-12-11T02:06:05.000Z",
-            "source": "Het Parool"
-          },
-          {
-            "title": "Futloos Ajax zet zichzelf voor schut in Sint-Truiden: onderuit bij nummer 13 van België",
-            "url": "https://www.parool.nl/ajax/futloos-ajax-zet-zichzelf-voor-schut-in-sint-truiden-onderuit-bij-nummer-13-van-belgie~b650e1f3/",
-            "date": "2026-12-10T18:50:00.000Z",
-            "source": "Het Parool"
-          },
-          {
-            "title": "Acht Japanners, een oud-Feyenoorder in vorm: Ajax treft het verrassende STVV uit Sint-Truiden",
-            "url": "https://www.parool.nl/sport/acht-japanners-een-oud-feyenoorder-in-vorm-ajax-treft-het-verrassende-stvv-uit-sint-truiden~bea523ed/",
-            "date": "2026-12-10T14:01:00.000Z",
             "source": "Het Parool"
           }
         ],
