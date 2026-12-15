@@ -15,9 +15,22 @@
   },
   "results": {
     "status": "ok",
-    "updatedAt": "2026-12-13T17:25:56.256Z",
+    "updatedAt": "2026-12-15T04:56:45.339Z",
     "issues": [],
     "items": [
+      {
+        "id": "espn-401910111",
+        "date": "2026-12-15T01:30:00.000Z",
+        "timeKnown": true,
+        "competition": "NBA",
+        "home": false,
+        "opponent": "Houston Rockets",
+        "opponentShort": "HOU",
+        "status": "final",
+        "teamScore": 113,
+        "opponentScore": 107,
+        "outcome": "W"
+      },
       {
         "id": "espn-401910094",
         "date": "2026-12-13T01:30:00.000Z",
@@ -69,40 +82,14 @@
         "teamScore": 103,
         "opponentScore": 114,
         "outcome": "V"
-      },
-      {
-        "id": "espn-401910071",
-        "date": "2026-12-02T01:00:00.000Z",
-        "timeKnown": true,
-        "competition": "NBA",
-        "home": false,
-        "opponent": "Chicago Bulls",
-        "opponentShort": "CHI",
-        "status": "final",
-        "teamScore": 117,
-        "opponentScore": 123,
-        "outcome": "V"
       }
     ]
   },
   "fixtures": {
     "status": "ok",
-    "updatedAt": "2026-12-13T17:25:56.256Z",
+    "updatedAt": "2026-12-15T04:56:45.339Z",
     "issues": [],
     "items": [
-      {
-        "id": "espn-401910111",
-        "date": "2026-12-15T01:30:00.000Z",
-        "timeKnown": true,
-        "competition": "NBA",
-        "home": false,
-        "opponent": "Houston Rockets",
-        "opponentShort": "HOU",
-        "status": "scheduled",
-        "teamScore": null,
-        "opponentScore": null,
-        "outcome": null
-      },
       {
         "id": "espn-401910126",
         "date": "2026-12-17T01:00:00.000Z",
@@ -141,6 +128,19 @@
         "teamScore": null,
         "opponentScore": null,
         "outcome": null
+      },
+      {
+        "id": "espn-401910178",
+        "date": "2026-12-24T00:30:00.000Z",
+        "timeKnown": true,
+        "competition": "NBA",
+        "home": true,
+        "opponent": "Utah Jazz",
+        "opponentShort": "UTAH",
+        "status": "scheduled",
+        "teamScore": null,
+        "opponentScore": null,
+        "outcome": null
       }
     ]
   },
@@ -148,7 +148,7 @@
     {
       "label": "Stand",
       "status": "ok",
-      "updatedAt": "2026-12-14T07:42:07.682Z",
+      "updatedAt": "2026-12-15T04:56:45.339Z",
       "table": {
         "name": "Atlantic",
         "columns": [
@@ -161,28 +161,28 @@
         "rows": [
           {
             "rank": 1,
-            "team": "Philadelphia 76ers",
-            "short": "PHI",
+            "team": "Boston Celtics",
+            "short": "BOS",
             "highlight": false,
             "values": [
               "18",
               "8",
               ".692",
               "-",
-              "L3"
+              "W6"
             ]
           },
           {
             "rank": 2,
-            "team": "Boston Celtics",
-            "short": "BOS",
+            "team": "Philadelphia 76ers",
+            "short": "PHI",
             "highlight": false,
             "values": [
-              "17",
-              "8",
-              ".680",
+              "18",
+              "9",
+              ".667",
               "0.5",
-              "W5"
+              "L4"
             ]
           },
           {
@@ -191,11 +191,11 @@
             "short": "NY",
             "highlight": true,
             "values": [
-              "13",
+              "14",
               "12",
-              ".520",
-              "4.5",
-              "L1"
+              ".538",
+              "4",
+              "W1"
             ]
           },
           {
@@ -205,10 +205,10 @@
             "highlight": false,
             "values": [
               "10",
-              "14",
-              ".417",
-              "7",
-              "L1"
+              "15",
+              ".400",
+              "7.5",
+              "L2"
             ]
           },
           {
@@ -217,11 +217,11 @@
             "short": "BKN",
             "highlight": false,
             "values": [
-              "8",
-              "16",
-              ".333",
               "9",
-              "L1"
+              "16",
+              ".360",
+              "8.5",
+              "W1"
             ]
           }
         ]
@@ -230,60 +230,60 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-14T07:42:07.682Z",
+    "updatedAt": "2026-12-15T04:56:45.339Z",
     "failedSources": [],
     "items": [
       {
-        "title": "Houston takes home win streak into matchup with New York",
-        "url": "http://www.espn.com/nba/preview?gameId=401910111",
-        "date": "2026-12-14T07:03:36.000Z",
+        "title": "Mikal Bridges scores season-best 30 points as the Knicks beat the Rockets 113-107",
+        "url": "http://www.espn.com/nba/recap?gameId=401910111",
+        "date": "2026-12-15T04:56:32.000Z",
         "source": "ESPN"
       },
       {
-        "title": "Mike Brown remains optimistic as Knicks' struggles against East's elite mount",
-        "url": "https://www.espn.com/nba/story/_/id/50767822/brown-optimistic-knicks-struggles-east-elite-mount",
-        "date": "2026-12-13T16:54:04.000Z",
+        "title": "Rockets coach Ime Udoka ejected after yelling at officials",
+        "url": "https://www.espn.com/nba/story/_/id/50785573/rockets-coach-ime-udoka-ejected-yelling-officials",
+        "date": "2026-12-15T04:22:05.000Z",
         "source": "ESPN"
       },
       {
-        "title": "Knicks Bulletin: ‘I have the utmost faith in him’",
-        "url": "https://www.postingandtoasting.com/knicks-news/92261/knicks-bulletin-i-have-the-utmost-faith-in-him",
-        "date": "2026-12-13T15:30:00.000Z",
+        "title": "Game Discussion Thread: Knicks at Rockets, December 14, 2026",
+        "url": "https://www.postingandtoasting.com/knicks-game-threads/92289/game-discussion-thread-knicks-at-rockets-december-14-2026",
+        "date": "2026-12-15T01:00:00.000Z",
         "source": "Posting and Toasting"
       },
       {
-        "title": "Knicks Week Preview: December 13–19, 2026",
-        "url": "https://www.postingandtoasting.com/knicks-game-previews/92260/knicks-week-preview-december-13-19-2026",
-        "date": "2026-12-13T14:24:31.000Z",
+        "title": "Game Preview: Knicks at Rockets, December 14, 2026",
+        "url": "https://www.postingandtoasting.com/knicks-game-previews/92331/game-preview-knicks-at-rockets-december-14-2026",
+        "date": "2026-12-14T22:48:47.000Z",
         "source": "Posting and Toasting"
       },
       {
-        "title": "Heat 104, Knicks 98: “A 9-24 from JB is hard to overcome”",
-        "url": "https://www.postingandtoasting.com/knicks-scores-results/92247/heat-104-knicks-98-a-9-24-from-jb-is-hard-to-overcome",
-        "date": "2026-12-13T04:35:38.000Z",
+        "title": "CRACKING: Mitchell Robinson is still the same troll we knew and will always love",
+        "url": "https://www.postingandtoasting.com/knicks-news/92318/knicks-josh-hart-mitchell-robinson-facetime-call-trolling-celtics",
+        "date": "2026-12-14T19:35:00.000Z",
         "source": "Posting and Toasting"
       },
       {
-        "title": "Antetokounmpo scores 23, Heat hold off Knicks 104-98 and send NBA champs to 6th loss in 7 games",
-        "url": "http://www.espn.com/nba/recap?gameId=401910094",
-        "date": "2026-12-13T04:14:33.000Z",
-        "source": "ESPN"
+        "title": "New Miles McBride trade intel emerges amid injuries and contract uncertainty",
+        "url": "https://www.postingandtoasting.com/knicks-rumors/92296/new-york-knicks-miles-mcbride-trade-availability-contract-extension-sam-amick",
+        "date": "2026-12-14T17:09:35.000Z",
+        "source": "Posting and Toasting"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Knicks verloren vier van hun laatste vijf wedstrijden; de enige zege was op 11 december bij Charlotte (114-103). Met 13-12 staan ze derde van vijf in de Atlantic Division, 4,5 duels achter de koploper. In het nieuws: Mike Brown blijft optimistisch nu de Knicks het lastig hebben tegen de top van het Oosten.",
-    "hash": "0443d89ffac372435a08d8f11909c88334a2f07ae3561b64330ba3d884d35554",
-    "generatedAt": "2026-12-14T07:42:07.682Z",
+    "text": "De Knicks zijn wisselvallig met twee zeges in de laatste vijf duels, waaronder een 113-107 uitwinst bij Houston Rockets op 15 december. Met 14-12 staan ze derde van vijf in de Atlantic, op 4 wedstrijden van de koppositie. In het nieuws: Mikal Bridges zou met 30 punten een seizoensrecord hebben gescoord tegen de Rockets.",
+    "hash": "af677c874666cd3cd1cd6c3811df3441097b68deefaf6614c2a4c2e97565d200",
+    "generatedAt": "2026-12-15T04:56:45.339Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-14T07:42:07.682Z",
+  "updatedAt": "2026-12-15T04:56:45.339Z",
   "sections": {
     "games:espn-basketball/nba-18": {
       "status": "ok",
-      "updatedAt": "2026-12-13T17:25:56.256Z",
+      "updatedAt": "2026-12-15T04:56:45.339Z",
       "data": [
         {
           "id": "espn-401909089",
@@ -618,10 +618,10 @@
           "home": false,
           "opponent": "Houston Rockets",
           "opponentShort": "HOU",
-          "status": "scheduled",
-          "teamScore": null,
-          "opponentScore": null,
-          "outcome": null
+          "status": "final",
+          "teamScore": 113,
+          "opponentScore": 107,
+          "outcome": "W"
         },
         {
           "id": "espn-401910126",
@@ -1356,7 +1356,7 @@
     },
     "standings:espn-basketball/nba-18": {
       "status": "ok",
-      "updatedAt": "2026-12-14T07:42:07.682Z",
+      "updatedAt": "2026-12-15T04:56:45.339Z",
       "data": {
         "name": "Atlantic",
         "columns": [
@@ -1369,28 +1369,28 @@
         "rows": [
           {
             "rank": 1,
-            "team": "Philadelphia 76ers",
-            "short": "PHI",
+            "team": "Boston Celtics",
+            "short": "BOS",
             "highlight": false,
             "values": [
               "18",
               "8",
               ".692",
               "-",
-              "L3"
+              "W6"
             ]
           },
           {
             "rank": 2,
-            "team": "Boston Celtics",
-            "short": "BOS",
+            "team": "Philadelphia 76ers",
+            "short": "PHI",
             "highlight": false,
             "values": [
-              "17",
-              "8",
-              ".680",
+              "18",
+              "9",
+              ".667",
               "0.5",
-              "W5"
+              "L4"
             ]
           },
           {
@@ -1399,11 +1399,11 @@
             "short": "NY",
             "highlight": true,
             "values": [
-              "13",
+              "14",
               "12",
-              ".520",
-              "4.5",
-              "L1"
+              ".538",
+              "4",
+              "W1"
             ]
           },
           {
@@ -1413,10 +1413,10 @@
             "highlight": false,
             "values": [
               "10",
-              "14",
-              ".417",
-              "7",
-              "L1"
+              "15",
+              ".400",
+              "7.5",
+              "L2"
             ]
           },
           {
@@ -1425,11 +1425,11 @@
             "short": "BKN",
             "highlight": false,
             "values": [
-              "8",
-              "16",
-              ".333",
               "9",
-              "L1"
+              "16",
+              ".360",
+              "8.5",
+              "W1"
             ]
           }
         ]
@@ -1438,44 +1438,44 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-14T07:42:07.682Z",
+      "updatedAt": "2026-12-15T04:56:45.339Z",
       "data": {
         "items": [
           {
-            "title": "Houston takes home win streak into matchup with New York",
-            "url": "http://www.espn.com/nba/preview?gameId=401910111",
-            "date": "2026-12-14T07:03:36.000Z",
+            "title": "Mikal Bridges scores season-best 30 points as the Knicks beat the Rockets 113-107",
+            "url": "http://www.espn.com/nba/recap?gameId=401910111",
+            "date": "2026-12-15T04:56:32.000Z",
             "source": "ESPN"
           },
           {
-            "title": "Mike Brown remains optimistic as Knicks' struggles against East's elite mount",
-            "url": "https://www.espn.com/nba/story/_/id/50767822/brown-optimistic-knicks-struggles-east-elite-mount",
-            "date": "2026-12-13T16:54:04.000Z",
+            "title": "Rockets coach Ime Udoka ejected after yelling at officials",
+            "url": "https://www.espn.com/nba/story/_/id/50785573/rockets-coach-ime-udoka-ejected-yelling-officials",
+            "date": "2026-12-15T04:22:05.000Z",
             "source": "ESPN"
           },
           {
-            "title": "Knicks Bulletin: ‘I have the utmost faith in him’",
-            "url": "https://www.postingandtoasting.com/knicks-news/92261/knicks-bulletin-i-have-the-utmost-faith-in-him",
-            "date": "2026-12-13T15:30:00.000Z",
+            "title": "Game Discussion Thread: Knicks at Rockets, December 14, 2026",
+            "url": "https://www.postingandtoasting.com/knicks-game-threads/92289/game-discussion-thread-knicks-at-rockets-december-14-2026",
+            "date": "2026-12-15T01:00:00.000Z",
             "source": "Posting and Toasting"
           },
           {
-            "title": "Knicks Week Preview: December 13–19, 2026",
-            "url": "https://www.postingandtoasting.com/knicks-game-previews/92260/knicks-week-preview-december-13-19-2026",
-            "date": "2026-12-13T14:24:31.000Z",
+            "title": "Game Preview: Knicks at Rockets, December 14, 2026",
+            "url": "https://www.postingandtoasting.com/knicks-game-previews/92331/game-preview-knicks-at-rockets-december-14-2026",
+            "date": "2026-12-14T22:48:47.000Z",
             "source": "Posting and Toasting"
           },
           {
-            "title": "Heat 104, Knicks 98: “A 9-24 from JB is hard to overcome”",
-            "url": "https://www.postingandtoasting.com/knicks-scores-results/92247/heat-104-knicks-98-a-9-24-from-jb-is-hard-to-overcome",
-            "date": "2026-12-13T04:35:38.000Z",
+            "title": "CRACKING: Mitchell Robinson is still the same troll we knew and will always love",
+            "url": "https://www.postingandtoasting.com/knicks-news/92318/knicks-josh-hart-mitchell-robinson-facetime-call-trolling-celtics",
+            "date": "2026-12-14T19:35:00.000Z",
             "source": "Posting and Toasting"
           },
           {
-            "title": "Antetokounmpo scores 23, Heat hold off Knicks 104-98 and send NBA champs to 6th loss in 7 games",
-            "url": "http://www.espn.com/nba/recap?gameId=401910094",
-            "date": "2026-12-13T04:14:33.000Z",
-            "source": "ESPN"
+            "title": "New Miles McBride trade intel emerges amid injuries and contract uncertainty",
+            "url": "https://www.postingandtoasting.com/knicks-rumors/92296/new-york-knicks-miles-mcbride-trade-availability-contract-extension-sam-amick",
+            "date": "2026-12-14T17:09:35.000Z",
+            "source": "Posting and Toasting"
           }
         ],
         "failedSources": [],
