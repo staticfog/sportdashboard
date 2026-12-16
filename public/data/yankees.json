@@ -177,9 +177,15 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-15T04:56:45.339Z",
+    "updatedAt": "2026-12-16T12:15:50.230Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "Who will be the No. 1 prospect in each system one year from now?",
+        "url": "https://www.mlb.com/yankees/news/predicting-each-team-s-top-prospect-at-end-of-2027",
+        "date": "2026-12-16T00:00:00.000Z",
+        "source": "MLB.com"
+      },
       {
         "title": "Yankees' Top 5 first basemen: Hoch's take",
         "url": "https://www.mlb.com/yankees/news/best-first-basemen-in-yankees-history",
@@ -209,24 +215,18 @@
         "url": "https://www.mlb.com/yankees/news/clemens-manny-a-rod-all-signed-december-13-c211095854",
         "date": "2026-12-13T15:10:00.000Z",
         "source": "MLB.com"
-      },
-      {
-        "title": "Yankee Stadium becomes Bronx North Pole during annual Winter Wonderland event",
-        "url": "https://www.mlb.com/yankees/news/yankees-host-17th-annual-winter-wonderland-event",
-        "date": "2026-12-12T16:46:42.000Z",
-        "source": "MLB.com"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Yankees zitten buiten het seizoen: na twee zeges op de Red Sox in de Wild Card Series verloren ze in de Division Series alle drie de duels met de Rays. In de AL East werden ze tweede (93-68). In het nieuws: de Yankees halen minor leaguers Estévez en Trevizo.",
-    "hash": "f6d1101e0efc36b6bef0277608bedf45940e03f2966cf0571777490bd63e1e30",
-    "generatedAt": "2026-12-15T04:56:45.339Z",
+    "text": "De Yankees zitten buiten het seizoen. Ze eindigden als tweede in de AL East (93-68) en wonnen de Wild Card Series met 2-0 van Boston, maar gingen in de Division Series met 0-3 onderuit tegen Tampa Bay. In het nieuws: \"Yankees acquire Minor Leaguers Estévez and Trevizo\".",
+    "hash": "fcda8e1bc3b6e2ceb0b77da5993eaadf93faae9212c0206cc588552940a8e24e",
+    "generatedAt": "2026-12-16T12:15:50.230Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-15T04:56:45.339Z",
+  "updatedAt": "2026-12-16T12:15:50.230Z",
   "sections": {
     "games:mlb-147": {
       "status": "ok",
@@ -2542,9 +2542,15 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-15T04:56:45.339Z",
+      "updatedAt": "2026-12-16T12:15:50.230Z",
       "data": {
         "items": [
+          {
+            "title": "Who will be the No. 1 prospect in each system one year from now?",
+            "url": "https://www.mlb.com/yankees/news/predicting-each-team-s-top-prospect-at-end-of-2027",
+            "date": "2026-12-16T00:00:00.000Z",
+            "source": "MLB.com"
+          },
           {
             "title": "Yankees' Top 5 first basemen: Hoch's take",
             "url": "https://www.mlb.com/yankees/news/best-first-basemen-in-yankees-history",
@@ -2573,12 +2579,6 @@
             "title": "Dec. 13: A splashy day in offseason history",
             "url": "https://www.mlb.com/yankees/news/clemens-manny-a-rod-all-signed-december-13-c211095854",
             "date": "2026-12-13T15:10:00.000Z",
-            "source": "MLB.com"
-          },
-          {
-            "title": "Yankee Stadium becomes Bronx North Pole during annual Winter Wonderland event",
-            "url": "https://www.mlb.com/yankees/news/yankees-host-17th-annual-winter-wonderland-event",
-            "date": "2026-12-12T16:46:42.000Z",
             "source": "MLB.com"
           }
         ],

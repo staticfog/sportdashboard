@@ -230,56 +230,56 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-15T04:56:45.339Z",
+    "updatedAt": "2026-12-16T12:15:50.230Z",
     "failedSources": [],
     "items": [
       {
-        "title": "Mikal Bridges scores season-best 30 points as the Knicks beat the Rockets 113-107",
-        "url": "http://www.espn.com/nba/recap?gameId=401910111",
-        "date": "2026-12-15T04:56:32.000Z",
+        "title": "P&#038;T Comments Of The Week (Dec 8-14)",
+        "url": "https://www.postingandtoasting.com/knicks-game-threads/92287/pt-comments-of-the-week-dec-8-14",
+        "date": "2026-12-15T20:41:23.000Z",
+        "source": "Posting and Toasting"
+      },
+      {
+        "title": "2027 NBA All-Star voting is officially open",
+        "url": "https://www.postingandtoasting.com/knicks-news/92373/2027-nba-all-star-voting-is-officially-open",
+        "date": "2026-12-15T18:04:45.000Z",
+        "source": "Posting and Toasting"
+      },
+      {
+        "title": "Knicks Bulletin: ‘Mitch can go to hell’",
+        "url": "https://www.postingandtoasting.com/knicks-news/92355/knicks-bulletin-mitch-can-go-to-hell",
+        "date": "2026-12-15T16:30:00.000Z",
+        "source": "Posting and Toasting"
+      },
+      {
+        "title": "Brunson wins AP Male Athlete of Year after leading Knicks to 1st title since '73",
+        "url": "https://www.espn.com/nba/story/_/id/50789260/knicks-star-jalen-brunson-wins-ap-male-athlete-year",
+        "date": "2026-12-15T15:18:02.000Z",
         "source": "ESPN"
       },
       {
-        "title": "Rockets coach Ime Udoka ejected after yelling at officials",
-        "url": "https://www.espn.com/nba/story/_/id/50785573/rockets-coach-ime-udoka-ejected-yelling-officials",
-        "date": "2026-12-15T04:22:05.000Z",
+        "title": "Knicks 113, Rockets 107: “Good road win”",
+        "url": "https://www.postingandtoasting.com/knicks-analysis/92351/knicks-113-rockets-107-good-road-win",
+        "date": "2026-12-15T12:58:27.000Z",
+        "source": "Posting and Toasting"
+      },
+      {
+        "title": "New Orleans plays New York on 4-game home skid",
+        "url": "http://www.espn.com/nba/preview?gameId=401910126",
+        "date": "2026-12-15T07:03:38.000Z",
         "source": "ESPN"
-      },
-      {
-        "title": "Game Discussion Thread: Knicks at Rockets, December 14, 2026",
-        "url": "https://www.postingandtoasting.com/knicks-game-threads/92289/game-discussion-thread-knicks-at-rockets-december-14-2026",
-        "date": "2026-12-15T01:00:00.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "Game Preview: Knicks at Rockets, December 14, 2026",
-        "url": "https://www.postingandtoasting.com/knicks-game-previews/92331/game-preview-knicks-at-rockets-december-14-2026",
-        "date": "2026-12-14T22:48:47.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "CRACKING: Mitchell Robinson is still the same troll we knew and will always love",
-        "url": "https://www.postingandtoasting.com/knicks-news/92318/knicks-josh-hart-mitchell-robinson-facetime-call-trolling-celtics",
-        "date": "2026-12-14T19:35:00.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "New Miles McBride trade intel emerges amid injuries and contract uncertainty",
-        "url": "https://www.postingandtoasting.com/knicks-rumors/92296/new-york-knicks-miles-mcbride-trade-availability-contract-extension-sam-amick",
-        "date": "2026-12-14T17:09:35.000Z",
-        "source": "Posting and Toasting"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Knicks zijn wisselvallig met twee zeges in de laatste vijf duels, waaronder een 113-107 uitwinst bij Houston Rockets op 15 december. Met 14-12 staan ze derde van vijf in de Atlantic, op 4 wedstrijden van de koppositie. In het nieuws: Mikal Bridges zou met 30 punten een seizoensrecord hebben gescoord tegen de Rockets.",
-    "hash": "af677c874666cd3cd1cd6c3811df3441097b68deefaf6614c2a4c2e97565d200",
-    "generatedAt": "2026-12-15T04:56:45.339Z",
+    "text": "De New York Knicks hebben een wisselvallige vorm: twee zeges en drie nederlagen in de laatste vijf duels, met als laatste een uitzege op 15 december bij Houston (113-107). In de Atlantic Division staan ze derde van vijf met 14-12, 4 duels achter. In het nieuws: Brunson verkozen tot AP Male Athlete of the Year.",
+    "hash": "4da03b8079ca653c7225d889071b0cb1618d5b5c6168aac5df7743df39a394f7",
+    "generatedAt": "2026-12-16T12:15:50.230Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-15T04:56:45.339Z",
+  "updatedAt": "2026-12-16T12:15:50.230Z",
   "sections": {
     "games:espn-basketball/nba-18": {
       "status": "ok",
@@ -1438,44 +1438,44 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-15T04:56:45.339Z",
+      "updatedAt": "2026-12-16T12:15:50.230Z",
       "data": {
         "items": [
           {
-            "title": "Mikal Bridges scores season-best 30 points as the Knicks beat the Rockets 113-107",
-            "url": "http://www.espn.com/nba/recap?gameId=401910111",
-            "date": "2026-12-15T04:56:32.000Z",
+            "title": "P&#038;T Comments Of The Week (Dec 8-14)",
+            "url": "https://www.postingandtoasting.com/knicks-game-threads/92287/pt-comments-of-the-week-dec-8-14",
+            "date": "2026-12-15T20:41:23.000Z",
+            "source": "Posting and Toasting"
+          },
+          {
+            "title": "2027 NBA All-Star voting is officially open",
+            "url": "https://www.postingandtoasting.com/knicks-news/92373/2027-nba-all-star-voting-is-officially-open",
+            "date": "2026-12-15T18:04:45.000Z",
+            "source": "Posting and Toasting"
+          },
+          {
+            "title": "Knicks Bulletin: ‘Mitch can go to hell’",
+            "url": "https://www.postingandtoasting.com/knicks-news/92355/knicks-bulletin-mitch-can-go-to-hell",
+            "date": "2026-12-15T16:30:00.000Z",
+            "source": "Posting and Toasting"
+          },
+          {
+            "title": "Brunson wins AP Male Athlete of Year after leading Knicks to 1st title since '73",
+            "url": "https://www.espn.com/nba/story/_/id/50789260/knicks-star-jalen-brunson-wins-ap-male-athlete-year",
+            "date": "2026-12-15T15:18:02.000Z",
             "source": "ESPN"
           },
           {
-            "title": "Rockets coach Ime Udoka ejected after yelling at officials",
-            "url": "https://www.espn.com/nba/story/_/id/50785573/rockets-coach-ime-udoka-ejected-yelling-officials",
-            "date": "2026-12-15T04:22:05.000Z",
+            "title": "Knicks 113, Rockets 107: “Good road win”",
+            "url": "https://www.postingandtoasting.com/knicks-analysis/92351/knicks-113-rockets-107-good-road-win",
+            "date": "2026-12-15T12:58:27.000Z",
+            "source": "Posting and Toasting"
+          },
+          {
+            "title": "New Orleans plays New York on 4-game home skid",
+            "url": "http://www.espn.com/nba/preview?gameId=401910126",
+            "date": "2026-12-15T07:03:38.000Z",
             "source": "ESPN"
-          },
-          {
-            "title": "Game Discussion Thread: Knicks at Rockets, December 14, 2026",
-            "url": "https://www.postingandtoasting.com/knicks-game-threads/92289/game-discussion-thread-knicks-at-rockets-december-14-2026",
-            "date": "2026-12-15T01:00:00.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Game Preview: Knicks at Rockets, December 14, 2026",
-            "url": "https://www.postingandtoasting.com/knicks-game-previews/92331/game-preview-knicks-at-rockets-december-14-2026",
-            "date": "2026-12-14T22:48:47.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "CRACKING: Mitchell Robinson is still the same troll we knew and will always love",
-            "url": "https://www.postingandtoasting.com/knicks-news/92318/knicks-josh-hart-mitchell-robinson-facetime-call-trolling-celtics",
-            "date": "2026-12-14T19:35:00.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "New Miles McBride trade intel emerges amid injuries and contract uncertainty",
-            "url": "https://www.postingandtoasting.com/knicks-rumors/92296/new-york-knicks-miles-mcbride-trade-availability-contract-extension-sam-amick",
-            "date": "2026-12-14T17:09:35.000Z",
-            "source": "Posting and Toasting"
           }
         ],
         "failedSources": [],
