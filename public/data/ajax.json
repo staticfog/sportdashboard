@@ -941,9 +941,21 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-16T12:15:50.230Z",
+    "updatedAt": "2026-12-17T02:14:42.336Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "Berghuis, Ter Stegen en drietal terug bij Ajax voor Getafe, Edvardsen ontbreekt",
+        "url": "https://nos.nl/l/2644186",
+        "date": "2026-12-16T14:37:37.000Z",
+        "source": "NOS"
+      },
+      {
+        "title": "Goed nieuws voor Ajax: viertal keert terug voor beslissend duel in Europa",
+        "url": "https://www.parool.nl/ajax/goed-nieuws-voor-ajax-viertal-keert-terug-voor-beslissend-duel-in-europa~b25622bd/",
+        "date": "2026-12-16T12:29:00.000Z",
+        "source": "Het Parool"
+      },
       {
         "title": "Ajax snakt naar winterstop na moeizame zege op Cambuur: ‘We zijn niet de beste versie van onszelf’",
         "url": "https://www.parool.nl/sport/ajax-snakt-naar-winterstop-na-moeizame-zege-op-cambuur-we-zijn-niet-de-beste-versie-van-onszelf~b49d95f3/",
@@ -967,30 +979,18 @@
         "url": "https://www.parool.nl/sport/de-vastomlijnde-voetbalvisie-van-michel-bracht-hem-naar-ajax-maar-blijkt-nu-ook-zijn-grootste-beperking~b04d08f5/",
         "date": "2026-12-11T06:22:00.000Z",
         "source": "Het Parool"
-      },
-      {
-        "title": "Twaalf aanhoudingen in België bij wedstrijd Ajax tegen STVV",
-        "url": "https://www.parool.nl/sport/twaalf-aanhoudingen-in-belgie-bij-wedstrijd-ajax-tegen-stvv~b071730d/",
-        "date": "2026-12-11T02:06:05.000Z",
-        "source": "Het Parool"
-      },
-      {
-        "title": "Futloos Ajax zet zichzelf voor schut in Sint-Truiden: onderuit bij nummer 13 van België",
-        "url": "https://www.parool.nl/ajax/futloos-ajax-zet-zichzelf-voor-schut-in-sint-truiden-onderuit-bij-nummer-13-van-belgie~b650e1f3/",
-        "date": "2026-12-10T18:50:00.000Z",
-        "source": "Het Parool"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "Ajax won drie van de laatste vijf duels, maar verloor op 10 december met 0-2 bij Sint-Truidense in de Conference League. In de Eredivisie staat Ajax tweede met 35 punten uit 16 duels; in de Conference League tiende. In het nieuws: een benauwde zege op Cambuur waarmee Ajax in het spoor van koploper PSV blijft.",
-    "hash": "f35ef4fbb92637cdbd0a5bb96c34af8169e2bf9670d6394470a7d8d919267025",
-    "generatedAt": "2026-12-16T12:15:50.230Z",
+    "text": "Ajax is in vorm met drie zeges in de laatste vijf duels, maar verloor op 10 december met 0-2 bij Sint-Truidense. In de Eredivisie staat Ajax tweede met 35 punten, in de Conference League tiende. In het nieuws: meerdere spelers keren terug voor het duel met Getafe.",
+    "hash": "58ab792870a20775aa1307bac87bfa4508aa426b5d6aece4af8725d3b2a8eefa",
+    "generatedAt": "2026-12-17T02:14:42.336Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-16T12:15:50.230Z",
+  "updatedAt": "2026-12-17T02:14:42.336Z",
   "sections": {
     "games:espn-soccer/ned.1-139": {
       "status": "ok",
@@ -2320,9 +2320,21 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-16T12:15:50.230Z",
+      "updatedAt": "2026-12-17T02:14:42.336Z",
       "data": {
         "items": [
+          {
+            "title": "Berghuis, Ter Stegen en drietal terug bij Ajax voor Getafe, Edvardsen ontbreekt",
+            "url": "https://nos.nl/l/2644186",
+            "date": "2026-12-16T14:37:37.000Z",
+            "source": "NOS"
+          },
+          {
+            "title": "Goed nieuws voor Ajax: viertal keert terug voor beslissend duel in Europa",
+            "url": "https://www.parool.nl/ajax/goed-nieuws-voor-ajax-viertal-keert-terug-voor-beslissend-duel-in-europa~b25622bd/",
+            "date": "2026-12-16T12:29:00.000Z",
+            "source": "Het Parool"
+          },
           {
             "title": "Ajax snakt naar winterstop na moeizame zege op Cambuur: ‘We zijn niet de beste versie van onszelf’",
             "url": "https://www.parool.nl/sport/ajax-snakt-naar-winterstop-na-moeizame-zege-op-cambuur-we-zijn-niet-de-beste-versie-van-onszelf~b49d95f3/",
@@ -2345,18 +2357,6 @@
             "title": "De vastomlijnde voetbalvisie van Míchel bracht hem naar Ajax, maar blijkt nu ook zijn grootste beperking",
             "url": "https://www.parool.nl/sport/de-vastomlijnde-voetbalvisie-van-michel-bracht-hem-naar-ajax-maar-blijkt-nu-ook-zijn-grootste-beperking~b04d08f5/",
             "date": "2026-12-11T06:22:00.000Z",
-            "source": "Het Parool"
-          },
-          {
-            "title": "Twaalf aanhoudingen in België bij wedstrijd Ajax tegen STVV",
-            "url": "https://www.parool.nl/sport/twaalf-aanhoudingen-in-belgie-bij-wedstrijd-ajax-tegen-stvv~b071730d/",
-            "date": "2026-12-11T02:06:05.000Z",
-            "source": "Het Parool"
-          },
-          {
-            "title": "Futloos Ajax zet zichzelf voor schut in Sint-Truiden: onderuit bij nummer 13 van België",
-            "url": "https://www.parool.nl/ajax/futloos-ajax-zet-zichzelf-voor-schut-in-sint-truiden-onderuit-bij-nummer-13-van-belgie~b650e1f3/",
-            "date": "2026-12-10T18:50:00.000Z",
             "source": "Het Parool"
           }
         ],

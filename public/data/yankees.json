@@ -177,9 +177,15 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-16T12:15:50.230Z",
+    "updatedAt": "2026-12-17T02:14:42.336Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "The youngest ranked pitching prospect in each farm system",
+        "url": "https://www.mlb.com/yankees/news/youngest-ranked-pitching-prospect-on-each-team-2026",
+        "date": "2026-12-17T00:23:15.000Z",
+        "source": "MLB.com"
+      },
       {
         "title": "Who will be the No. 1 prospect in each system one year from now?",
         "url": "https://www.mlb.com/yankees/news/predicting-each-team-s-top-prospect-at-end-of-2027",
@@ -209,24 +215,18 @@
         "url": "https://www.mlb.com/yankees/news/remembering-every-captain-yankees-history",
         "date": "2026-12-13T18:50:23.000Z",
         "source": "MLB.com"
-      },
-      {
-        "title": "Dec. 13: A splashy day in offseason history",
-        "url": "https://www.mlb.com/yankees/news/clemens-manny-a-rod-all-signed-december-13-c211095854",
-        "date": "2026-12-13T15:10:00.000Z",
-        "source": "MLB.com"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Yankees zitten buiten het seizoen. Ze eindigden als tweede in de AL East (93-68) en wonnen de Wild Card Series met 2-0 van Boston, maar gingen in de Division Series met 0-3 onderuit tegen Tampa Bay. In het nieuws: \"Yankees acquire Minor Leaguers Estévez and Trevizo\".",
-    "hash": "fcda8e1bc3b6e2ceb0b77da5993eaadf93faae9212c0206cc588552940a8e24e",
-    "generatedAt": "2026-12-16T12:15:50.230Z",
+    "text": "De Yankees zitten buiten het seizoen. Na twee ruime zeges op de Red Sox in de Wild Card Series verloren ze in de AL Division Series drie keer van de Rays. In de AL East staan ze tweede (93-68). In het nieuws: \"Yankees acquire Minor Leaguers Estévez and Trevizo\".",
+    "hash": "abcb1bd634812cf19ee70864fa384a07cecf9aaabc7e8fe75e06db71559b8508",
+    "generatedAt": "2026-12-17T02:14:42.336Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-16T12:15:50.230Z",
+  "updatedAt": "2026-12-17T02:14:42.336Z",
   "sections": {
     "games:mlb-147": {
       "status": "ok",
@@ -2542,9 +2542,15 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-16T12:15:50.230Z",
+      "updatedAt": "2026-12-17T02:14:42.336Z",
       "data": {
         "items": [
+          {
+            "title": "The youngest ranked pitching prospect in each farm system",
+            "url": "https://www.mlb.com/yankees/news/youngest-ranked-pitching-prospect-on-each-team-2026",
+            "date": "2026-12-17T00:23:15.000Z",
+            "source": "MLB.com"
+          },
           {
             "title": "Who will be the No. 1 prospect in each system one year from now?",
             "url": "https://www.mlb.com/yankees/news/predicting-each-team-s-top-prospect-at-end-of-2027",
@@ -2573,12 +2579,6 @@
             "title": "A look back at all 16 captains in Yankees franchise history",
             "url": "https://www.mlb.com/yankees/news/remembering-every-captain-yankees-history",
             "date": "2026-12-13T18:50:23.000Z",
-            "source": "MLB.com"
-          },
-          {
-            "title": "Dec. 13: A splashy day in offseason history",
-            "url": "https://www.mlb.com/yankees/news/clemens-manny-a-rod-all-signed-december-13-c211095854",
-            "date": "2026-12-13T15:10:00.000Z",
             "source": "MLB.com"
           }
         ],
