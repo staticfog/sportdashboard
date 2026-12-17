@@ -16,7 +16,7 @@
   },
   "results": {
     "status": "ok",
-    "updatedAt": "2026-12-14T07:42:07.682Z",
+    "updatedAt": "2026-12-17T21:07:24.891Z",
     "issues": [],
     "items": [
       {
@@ -88,7 +88,7 @@
   },
   "fixtures": {
     "status": "ok",
-    "updatedAt": "2026-12-14T07:42:07.682Z",
+    "updatedAt": "2026-12-17T21:07:24.891Z",
     "issues": [],
     "items": [
       {
@@ -99,9 +99,9 @@
         "home": true,
         "opponent": "Getafe",
         "opponentShort": "GET",
-        "status": "scheduled",
-        "teamScore": null,
-        "opponentScore": null,
+        "status": "live",
+        "teamScore": 1,
+        "opponentScore": 0,
         "outcome": null
       },
       {
@@ -941,9 +941,15 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-17T02:14:42.336Z",
+    "updatedAt": "2026-12-17T21:07:24.891Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "Verdediger Bouwman zet tiental Ajax op voorsprong tegen Getafe",
+        "url": "https://www.parool.nl/ajax/live-ajax-getafe-verdediger-bouwman-zet-tiental-ajax-op-voorsprong-tegen-getafe~b49ddd089/",
+        "date": "2026-12-17T15:43:00.000Z",
+        "source": "Het Parool"
+      },
       {
         "title": "Berghuis, Ter Stegen en drietal terug bij Ajax voor Getafe, Edvardsen ontbreekt",
         "url": "https://nos.nl/l/2644186",
@@ -973,25 +979,104 @@
         "url": "https://www.parool.nl/ajax/het-verhaal-achter-de-aanvoerdersband-van-ajax-die-25-jaar-bestaat-ik-dacht-waarom-zou-ik-een-band-in-de-kleuren-van-rotterdam-dragen~b4251212/",
         "date": "2026-12-12T02:00:00.000Z",
         "source": "Het Parool"
-      },
-      {
-        "title": "De vastomlijnde voetbalvisie van Míchel bracht hem naar Ajax, maar blijkt nu ook zijn grootste beperking",
-        "url": "https://www.parool.nl/sport/de-vastomlijnde-voetbalvisie-van-michel-bracht-hem-naar-ajax-maar-blijkt-nu-ook-zijn-grootste-beperking~b04d08f5/",
-        "date": "2026-12-11T06:22:00.000Z",
-        "source": "Het Parool"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "Ajax is in vorm met drie zeges in de laatste vijf duels, maar verloor op 10 december met 0-2 bij Sint-Truidense. In de Eredivisie staat Ajax tweede met 35 punten, in de Conference League tiende. In het nieuws: meerdere spelers keren terug voor het duel met Getafe.",
-    "hash": "58ab792870a20775aa1307bac87bfa4508aa426b5d6aece4af8725d3b2a8eefa",
-    "generatedAt": "2026-12-17T02:14:42.336Z",
+    "text": "Ajax won drie van de laatste vijf duels; enige nederlaag was 0-2 bij Sint-Truidense op 10 december. In de Eredivisie staat Ajax tweede van 18 met 35 punten, in de Conference League tiende van 36. In het nieuws: een benauwde zege op Cambuur dankzij invallers.",
+    "hash": "4ad91f40da2e1034e9762e1933887ecb75d19cb04593f33716cb781d4e83548c",
+    "generatedAt": "2026-12-17T21:07:24.891Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-17T02:14:42.336Z",
+  "updatedAt": "2026-12-17T21:07:24.891Z",
   "sections": {
+    "games:espn-soccer/uefa.europa.conf-139": {
+      "status": "ok",
+      "updatedAt": "2026-12-17T21:07:24.891Z",
+      "data": [
+        {
+          "id": "espn-401915630",
+          "date": "2026-12-10T20:00:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": false,
+          "opponent": "Sint-Truidense",
+          "opponentShort": "STVV",
+          "status": "final",
+          "teamScore": 0,
+          "opponentScore": 2,
+          "outcome": "V"
+        },
+        {
+          "id": "espn-401915815",
+          "date": "2026-11-26T17:45:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": true,
+          "opponent": "FC Thun",
+          "opponentShort": "THUN",
+          "status": "final",
+          "teamScore": 4,
+          "opponentScore": 0,
+          "outcome": "W"
+        },
+        {
+          "id": "espn-401915829",
+          "date": "2026-11-05T17:45:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": false,
+          "opponent": "FC Midtjylland",
+          "opponentShort": "MID",
+          "status": "final",
+          "teamScore": 6,
+          "opponentScore": 1,
+          "outcome": "W"
+        },
+        {
+          "id": "espn-401915837",
+          "date": "2026-10-22T19:00:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": true,
+          "opponent": "Atalanta",
+          "opponentShort": "ATA",
+          "status": "final",
+          "teamScore": 2,
+          "opponentScore": 0,
+          "outcome": "W"
+        },
+        {
+          "id": "espn-401915861",
+          "date": "2026-10-15T16:45:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": false,
+          "opponent": "Hajduk Split",
+          "opponentShort": "HAJ",
+          "status": "final",
+          "teamScore": 1,
+          "opponentScore": 2,
+          "outcome": "V"
+        },
+        {
+          "id": "espn-401915731",
+          "date": "2026-12-17T20:00:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": true,
+          "opponent": "Getafe",
+          "opponentShort": "GET",
+          "status": "live",
+          "teamScore": 1,
+          "opponentScore": 0,
+          "outcome": null
+        }
+      ],
+      "error": null
+    },
     "games:espn-soccer/ned.1-139": {
       "status": "ok",
       "updatedAt": "2026-12-14T07:42:07.682Z",
@@ -1433,91 +1518,6 @@
           "home": false,
           "opponent": "SC Cambuur",
           "opponentShort": "CAM",
-          "status": "scheduled",
-          "teamScore": null,
-          "opponentScore": null,
-          "outcome": null
-        }
-      ],
-      "error": null
-    },
-    "games:espn-soccer/uefa.europa.conf-139": {
-      "status": "ok",
-      "updatedAt": "2026-12-11T03:17:32.278Z",
-      "data": [
-        {
-          "id": "espn-401915630",
-          "date": "2026-12-10T20:00:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": false,
-          "opponent": "Sint-Truidense",
-          "opponentShort": "STVV",
-          "status": "final",
-          "teamScore": 0,
-          "opponentScore": 2,
-          "outcome": "V"
-        },
-        {
-          "id": "espn-401915815",
-          "date": "2026-11-26T17:45:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": true,
-          "opponent": "FC Thun",
-          "opponentShort": "THUN",
-          "status": "final",
-          "teamScore": 4,
-          "opponentScore": 0,
-          "outcome": "W"
-        },
-        {
-          "id": "espn-401915829",
-          "date": "2026-11-05T17:45:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": false,
-          "opponent": "FC Midtjylland",
-          "opponentShort": "MID",
-          "status": "final",
-          "teamScore": 6,
-          "opponentScore": 1,
-          "outcome": "W"
-        },
-        {
-          "id": "espn-401915837",
-          "date": "2026-10-22T19:00:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": true,
-          "opponent": "Atalanta",
-          "opponentShort": "ATA",
-          "status": "final",
-          "teamScore": 2,
-          "opponentScore": 0,
-          "outcome": "W"
-        },
-        {
-          "id": "espn-401915861",
-          "date": "2026-10-15T16:45:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": false,
-          "opponent": "Hajduk Split",
-          "opponentShort": "HAJ",
-          "status": "final",
-          "teamScore": 1,
-          "opponentScore": 2,
-          "outcome": "V"
-        },
-        {
-          "id": "espn-401915731",
-          "date": "2026-12-17T20:00:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": true,
-          "opponent": "Getafe",
-          "opponentShort": "GET",
           "status": "scheduled",
           "teamScore": null,
           "opponentScore": null,
@@ -2320,9 +2320,15 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-17T02:14:42.336Z",
+      "updatedAt": "2026-12-17T21:07:24.891Z",
       "data": {
         "items": [
+          {
+            "title": "Verdediger Bouwman zet tiental Ajax op voorsprong tegen Getafe",
+            "url": "https://www.parool.nl/ajax/live-ajax-getafe-verdediger-bouwman-zet-tiental-ajax-op-voorsprong-tegen-getafe~b49ddd089/",
+            "date": "2026-12-17T15:43:00.000Z",
+            "source": "Het Parool"
+          },
           {
             "title": "Berghuis, Ter Stegen en drietal terug bij Ajax voor Getafe, Edvardsen ontbreekt",
             "url": "https://nos.nl/l/2644186",
@@ -2351,12 +2357,6 @@
             "title": "Het verhaal achter de aanvoerdersband van Ajax, die 25 jaar bestaat: ‘Ik dacht: waarom zou ik een band in de kleuren van Rotterdam dragen?’",
             "url": "https://www.parool.nl/ajax/het-verhaal-achter-de-aanvoerdersband-van-ajax-die-25-jaar-bestaat-ik-dacht-waarom-zou-ik-een-band-in-de-kleuren-van-rotterdam-dragen~b4251212/",
             "date": "2026-12-12T02:00:00.000Z",
-            "source": "Het Parool"
-          },
-          {
-            "title": "De vastomlijnde voetbalvisie van Míchel bracht hem naar Ajax, maar blijkt nu ook zijn grootste beperking",
-            "url": "https://www.parool.nl/sport/de-vastomlijnde-voetbalvisie-van-michel-bracht-hem-naar-ajax-maar-blijkt-nu-ook-zijn-grootste-beperking~b04d08f5/",
-            "date": "2026-12-11T06:22:00.000Z",
             "source": "Het Parool"
           }
         ],
