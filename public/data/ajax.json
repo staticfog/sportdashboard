@@ -16,9 +16,22 @@
   },
   "results": {
     "status": "ok",
-    "updatedAt": "2026-12-17T21:07:24.891Z",
+    "updatedAt": "2026-12-18T08:01:39.526Z",
     "issues": [],
     "items": [
+      {
+        "id": "espn-401915731",
+        "date": "2026-12-17T20:00:00.000Z",
+        "timeKnown": true,
+        "competition": "Conference League",
+        "home": true,
+        "opponent": "Getafe",
+        "opponentShort": "GET",
+        "status": "final",
+        "teamScore": 1,
+        "opponentScore": 2,
+        "outcome": "V"
+      },
       {
         "id": "espn-401875520",
         "date": "2026-12-13T19:00:00.000Z",
@@ -70,40 +83,14 @@
         "teamScore": 1,
         "opponentScore": 1,
         "outcome": "G"
-      },
-      {
-        "id": "espn-401915815",
-        "date": "2026-11-26T17:45:00.000Z",
-        "timeKnown": true,
-        "competition": "Conference League",
-        "home": true,
-        "opponent": "FC Thun",
-        "opponentShort": "THUN",
-        "status": "final",
-        "teamScore": 4,
-        "opponentScore": 0,
-        "outcome": "W"
       }
     ]
   },
   "fixtures": {
     "status": "ok",
-    "updatedAt": "2026-12-17T21:07:24.891Z",
+    "updatedAt": "2026-12-18T08:01:39.526Z",
     "issues": [],
     "items": [
-      {
-        "id": "espn-401915731",
-        "date": "2026-12-17T20:00:00.000Z",
-        "timeKnown": true,
-        "competition": "Conference League",
-        "home": true,
-        "opponent": "Getafe",
-        "opponentShort": "GET",
-        "status": "live",
-        "teamScore": 1,
-        "opponentScore": 0,
-        "outcome": null
-      },
       {
         "id": "espn-401875507",
         "date": "2026-12-20T15:45:00.000Z",
@@ -138,6 +125,19 @@
         "home": true,
         "opponent": "FC Groningen",
         "opponentShort": "GRO",
+        "status": "scheduled",
+        "teamScore": null,
+        "opponentScore": null,
+        "outcome": null
+      },
+      {
+        "id": "espn-401875675",
+        "date": "2027-01-23T15:30:00.000Z",
+        "timeKnown": true,
+        "competition": "Eredivisie",
+        "home": true,
+        "opponent": "Telstar",
+        "opponentShort": "TEL",
         "status": "scheduled",
         "teamScore": null,
         "opponentScore": null,
@@ -419,7 +419,7 @@
     {
       "label": "Conference League",
       "status": "ok",
-      "updatedAt": "2026-12-11T03:17:32.278Z",
+      "updatedAt": "2026-12-18T08:01:39.526Z",
       "table": {
         "name": "Conference League",
         "columns": [
@@ -437,487 +437,487 @@
             "short": "MON",
             "highlight": false,
             "values": [
+              "6",
               "5",
-              "4",
               "1",
               "0",
-              "+7",
-              "13"
+              "+13",
+              "16"
             ]
           },
           {
             "rank": 2,
-            "team": "Sint-Truidense",
-            "short": "STVV",
+            "team": "SC Freiburg",
+            "short": "SCF",
             "highlight": false,
             "values": [
+              "6",
               "5",
+              "0",
+              "1",
+              "+4",
+              "15"
+            ]
+          },
+          {
+            "rank": 3,
+            "team": "Atalanta",
+            "short": "ATA",
+            "highlight": false,
+            "values": [
+              "6",
               "4",
               "1",
-              "0",
+              "1",
+              "+10",
+              "13"
+            ]
+          },
+          {
+            "rank": 4,
+            "team": "FC Lugano",
+            "short": "LUG",
+            "highlight": false,
+            "values": [
+              "6",
+              "4",
+              "1",
+              "1",
               "+7",
               "13"
             ]
           },
           {
-            "rank": 3,
-            "team": "Trabzonspor",
-            "short": "TRAB",
-            "highlight": false,
-            "values": [
-              "5",
-              "4",
-              "0",
-              "1",
-              "+6",
-              "12"
-            ]
-          },
-          {
-            "rank": 4,
-            "team": "SC Freiburg",
-            "short": "SCF",
-            "highlight": false,
-            "values": [
-              "5",
-              "4",
-              "0",
-              "1",
-              "+1",
-              "12"
-            ]
-          },
-          {
             "rank": 5,
-            "team": "Brighton & Hove Albion",
-            "short": "BHA",
+            "team": "Sint-Truidense",
+            "short": "STVV",
             "highlight": false,
             "values": [
-              "5",
-              "3",
-              "2",
-              "0",
-              "+9",
-              "11"
+              "6",
+              "4",
+              "1",
+              "1",
+              "+5",
+              "13"
             ]
           },
           {
             "rank": 6,
-            "team": "Atalanta",
-            "short": "ATA",
+            "team": "Brighton & Hove Albion",
+            "short": "BHA",
             "highlight": false,
             "values": [
-              "5",
+              "6",
               "3",
-              "1",
-              "1",
-              "+6",
-              "10"
+              "3",
+              "0",
+              "+9",
+              "12"
             ]
           },
           {
             "rank": 7,
-            "team": "FC Lugano",
-            "short": "LUG",
+            "team": "Trabzonspor",
+            "short": "TRAB",
             "highlight": false,
             "values": [
-              "5",
-              "3",
-              "1",
-              "1",
+              "6",
+              "4",
+              "0",
+              "2",
               "+5",
-              "10"
+              "12"
             ]
           },
           {
             "rank": 8,
-            "team": "Universitatea Craiova",
-            "short": "CRA",
-            "highlight": false,
-            "values": [
-              "5",
-              "3",
-              "1",
-              "1",
-              "+3",
-              "10"
-            ]
-          },
-          {
-            "rank": 9,
-            "team": "SK Brann",
-            "short": "SKBR",
-            "highlight": false,
-            "values": [
-              "5",
-              "3",
-              "1",
-              "1",
-              "+2",
-              "10"
-            ]
-          },
-          {
-            "rank": 10,
-            "team": "Ajax Amsterdam",
-            "short": "AJA",
-            "highlight": true,
-            "values": [
-              "5",
-              "3",
-              "0",
-              "2",
-              "+8",
-              "9"
-            ]
-          },
-          {
-            "rank": 11,
-            "team": "Panathinaikos",
-            "short": "PAO",
-            "highlight": false,
-            "values": [
-              "5",
-              "3",
-              "0",
-              "2",
-              "+4",
-              "9"
-            ]
-          },
-          {
-            "rank": 12,
             "team": "FC Twente",
             "short": "TWE",
             "highlight": false,
             "values": [
-              "5",
-              "3",
+              "6",
+              "4",
               "0",
               "2",
-              "+4",
-              "9"
+              "+5",
+              "12"
             ]
           },
           {
-            "rank": 13,
+            "rank": 9,
             "team": "FC Nordsjælland",
             "short": "FCN",
             "highlight": false,
             "values": [
-              "5",
-              "2",
+              "6",
+              "3",
               "2",
               "1",
-              "+3",
-              "8"
+              "+7",
+              "11"
             ]
           },
           {
-            "rank": 14,
-            "team": "AGF",
-            "short": "AGF",
-            "highlight": false,
-            "values": [
-              "5",
-              "2",
-              "2",
-              "1",
-              "+3",
-              "8"
-            ]
-          },
-          {
-            "rank": 15,
+            "rank": 10,
             "team": "F.C. København",
             "short": "KBH",
             "highlight": false,
             "values": [
-              "5",
-              "2",
+              "6",
+              "3",
               "2",
               "1",
-              "+2",
-              "8"
+              "+5",
+              "11"
             ]
           },
           {
-            "rank": 16,
+            "rank": 11,
             "team": "Red Star Belgrade",
             "short": "RSB",
             "highlight": false,
             "values": [
-              "5",
-              "2",
+              "6",
+              "3",
               "2",
               "1",
-              "+1",
-              "8"
+              "+2",
+              "11"
             ]
           },
           {
-            "rank": 17,
-            "team": "Egnatia",
-            "short": "EGN",
-            "highlight": false,
-            "values": [
-              "5",
-              "2",
-              "2",
-              "1",
-              "+1",
-              "8"
-            ]
-          },
-          {
-            "rank": 18,
+            "rank": 12,
             "team": "KAA Gent",
             "short": "GENT",
             "highlight": false,
             "values": [
-              "5",
-              "2",
+              "6",
+              "3",
               "2",
               "1",
+              "+2",
+              "11"
+            ]
+          },
+          {
+            "rank": 13,
+            "team": "Panathinaikos",
+            "short": "PAO",
+            "highlight": false,
+            "values": [
+              "6",
+              "3",
+              "1",
+              "2",
+              "+4",
+              "10"
+            ]
+          },
+          {
+            "rank": 14,
+            "team": "Braga",
+            "short": "SCB",
+            "highlight": false,
+            "values": [
+              "6",
+              "3",
+              "1",
+              "2",
+              "+4",
+              "10"
+            ]
+          },
+          {
+            "rank": 15,
+            "team": "Universitatea Craiova",
+            "short": "CRA",
+            "highlight": false,
+            "values": [
+              "6",
+              "3",
+              "1",
+              "2",
+              "0",
+              "10"
+            ]
+          },
+          {
+            "rank": 16,
+            "team": "SK Brann",
+            "short": "SKBR",
+            "highlight": false,
+            "values": [
+              "6",
+              "3",
+              "1",
+              "2",
+              "0",
+              "10"
+            ]
+          },
+          {
+            "rank": 17,
+            "team": "Ajax Amsterdam",
+            "short": "AJA",
+            "highlight": true,
+            "values": [
+              "6",
+              "3",
+              "0",
+              "3",
+              "+7",
+              "9"
+            ]
+          },
+          {
+            "rank": 18,
+            "team": "AGF",
+            "short": "AGF",
+            "highlight": false,
+            "values": [
+              "6",
+              "2",
+              "3",
+              "1",
+              "+3",
+              "9"
+            ]
+          },
+          {
+            "rank": 19,
+            "team": "FC Midtjylland",
+            "short": "MID",
+            "highlight": false,
+            "values": [
+              "6",
+              "2",
+              "2",
+              "2",
               "0",
               "8"
             ]
           },
           {
-            "rank": 19,
-            "team": "Braga",
-            "short": "SCB",
-            "highlight": false,
-            "values": [
-              "5",
-              "2",
-              "1",
-              "2",
-              "+2",
-              "7"
-            ]
-          },
-          {
             "rank": 20,
-            "team": "Mjällby AIF",
-            "short": "MJA",
-            "highlight": false,
-            "values": [
-              "5",
-              "2",
-              "1",
-              "2",
-              "+2",
-              "7"
-            ]
-          },
-          {
-            "rank": 21,
-            "team": "FC Midtjylland",
-            "short": "MID",
-            "highlight": false,
-            "values": [
-              "5",
-              "2",
-              "1",
-              "2",
-              "0",
-              "7"
-            ]
-          },
-          {
-            "rank": 22,
-            "team": "Hajduk Split",
-            "short": "HAJ",
-            "highlight": false,
-            "values": [
-              "5",
-              "2",
-              "0",
-              "3",
-              "-5",
-              "6"
-            ]
-          },
-          {
-            "rank": 23,
             "team": "Jablonec",
             "short": "JABL",
             "highlight": false,
             "values": [
-              "5",
-              "1",
+              "6",
+              "2",
+              "2",
+              "2",
+              "0",
+              "8"
+            ]
+          },
+          {
+            "rank": 21,
+            "team": "Egnatia",
+            "short": "EGN",
+            "highlight": false,
+            "values": [
+              "6",
+              "2",
               "2",
               "2",
               "-1",
-              "5"
+              "8"
             ]
           },
           {
-            "rank": 24,
-            "team": "Kairat Almaty",
-            "short": "KAI",
-            "highlight": false,
-            "values": [
-              "5",
-              "1",
-              "2",
-              "2",
-              "-6",
-              "5"
-            ]
-          },
-          {
-            "rank": 25,
-            "team": "Getafe",
-            "short": "GET",
-            "highlight": false,
-            "values": [
-              "5",
-              "1",
-              "1",
-              "3",
-              "-2",
-              "4"
-            ]
-          },
-          {
-            "rank": 26,
+            "rank": 22,
             "team": "CSKA Sofia",
             "short": "CSKA",
             "highlight": false,
             "values": [
-              "5",
-              "1",
+              "6",
+              "2",
               "1",
               "3",
-              "-2",
-              "4"
+              "+1",
+              "7"
             ]
           },
           {
-            "rank": 27,
-            "team": "Iberia 1999",
-            "short": "IBE",
+            "rank": 23,
+            "team": "Getafe",
+            "short": "GET",
             "highlight": false,
             "values": [
-              "5",
-              "1",
+              "6",
+              "2",
               "1",
               "3",
-              "-3",
-              "4"
+              "-1",
+              "7"
             ]
           },
           {
-            "rank": 28,
+            "rank": 24,
             "team": "Heart of Midlothian",
             "short": "HOM",
             "highlight": false,
             "values": [
-              "5",
-              "1",
+              "6",
+              "2",
               "1",
               "3",
+              "-2",
+              "7"
+            ]
+          },
+          {
+            "rank": 25,
+            "team": "Mjällby AIF",
+            "short": "MJA",
+            "highlight": false,
+            "values": [
+              "6",
+              "2",
+              "1",
+              "3",
+              "-2",
+              "7"
+            ]
+          },
+          {
+            "rank": 26,
+            "team": "Hajduk Split",
+            "short": "HAJ",
+            "highlight": false,
+            "values": [
+              "6",
+              "2",
+              "1",
+              "3",
+              "-5",
+              "7"
+            ]
+          },
+          {
+            "rank": 27,
+            "team": "Riga FC",
+            "short": "RIG",
+            "highlight": false,
+            "values": [
+              "6",
+              "1",
+              "3",
+              "2",
+              "-1",
+              "6"
+            ]
+          },
+          {
+            "rank": 28,
+            "team": "Kairat Almaty",
+            "short": "KAI",
+            "highlight": false,
+            "values": [
+              "6",
+              "1",
+              "2",
+              "3",
+              "-7",
+              "5"
+            ]
+          },
+          {
+            "rank": 29,
+            "team": "Iberia 1999",
+            "short": "IBE",
+            "highlight": false,
+            "values": [
+              "6",
+              "1",
+              "1",
+              "4",
               "-4",
               "4"
             ]
           },
           {
-            "rank": 29,
-            "team": "Pafos",
-            "short": "PAF",
-            "highlight": false,
-            "values": [
-              "5",
-              "1",
-              "1",
-              "3",
-              "-5",
-              "4"
-            ]
-          },
-          {
             "rank": 30,
-            "team": "Borac Banja Luka",
-            "short": "BBL",
-            "highlight": false,
-            "values": [
-              "5",
-              "1",
-              "0",
-              "4",
-              "-3",
-              "3"
-            ]
-          },
-          {
-            "rank": 31,
-            "team": "FC Thun",
-            "short": "THUN",
-            "highlight": false,
-            "values": [
-              "5",
-              "1",
-              "0",
-              "4",
-              "-5",
-              "3"
-            ]
-          },
-          {
-            "rank": 32,
             "team": "Inter D'Escaldes",
             "short": "IDE",
             "highlight": false,
             "values": [
-              "5",
+              "6",
               "1",
-              "0",
+              "1",
               "4",
               "-6",
-              "3"
+              "4"
             ]
           },
           {
-            "rank": 33,
-            "team": "Riga FC",
-            "short": "RIG",
+            "rank": 31,
+            "team": "Pafos",
+            "short": "PAF",
             "highlight": false,
             "values": [
-              "5",
-              "0",
-              "3",
-              "2",
+              "6",
+              "1",
+              "1",
+              "4",
               "-7",
-              "3"
+              "4"
             ]
           },
           {
-            "rank": 34,
-            "team": "Lincoln Red Imps",
-            "short": "LRI",
+            "rank": 32,
+            "team": "FC Thun",
+            "short": "THUN",
             "highlight": false,
             "values": [
-              "5",
+              "6",
               "1",
               "0",
-              "4",
+              "5",
               "-8",
               "3"
             ]
           },
           {
-            "rank": 35,
+            "rank": 33,
+            "team": "Borac Banja Luka",
+            "short": "BBL",
+            "highlight": false,
+            "values": [
+              "6",
+              "1",
+              "0",
+              "5",
+              "-9",
+              "3"
+            ]
+          },
+          {
+            "rank": 34,
             "team": "Kauno Zalgiris",
             "short": "ZAL",
             "highlight": false,
             "values": [
-              "5",
+              "6",
               "1",
               "0",
-              "4",
-              "-10",
+              "5",
+              "-13",
+              "3"
+            ]
+          },
+          {
+            "rank": 35,
+            "team": "Lincoln Red Imps",
+            "short": "LRI",
+            "highlight": false,
+            "values": [
+              "6",
+              "1",
+              "0",
+              "5",
+              "-14",
               "3"
             ]
           },
@@ -927,11 +927,11 @@
             "short": "KUPS",
             "highlight": false,
             "values": [
-              "5",
+              "6",
               "0",
               "1",
-              "4",
-              "-9",
+              "5",
+              "-13",
               "1"
             ]
           }
@@ -941,142 +941,57 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-17T21:07:24.891Z",
+    "updatedAt": "2026-12-18T08:01:39.526Z",
     "failedSources": [],
     "items": [
       {
-        "title": "Verdediger Bouwman zet tiental Ajax op voorsprong tegen Getafe",
-        "url": "https://www.parool.nl/ajax/live-ajax-getafe-verdediger-bouwman-zet-tiental-ajax-op-voorsprong-tegen-getafe~b49ddd089/",
-        "date": "2026-12-17T15:43:00.000Z",
-        "source": "Het Parool"
+        "title": "Er moet veel verbeterd worden bij Ajax vindt coach Míchel, die boos is op Tolu",
+        "url": "https://nos.nl/l/2644456",
+        "date": "2026-12-18T07:27:09.000Z",
+        "source": "NOS"
       },
       {
-        "title": "Berghuis, Ter Stegen en drietal terug bij Ajax voor Getafe, Edvardsen ontbreekt",
-        "url": "https://nos.nl/l/2644186",
-        "date": "2026-12-16T14:37:37.000Z",
+        "title": "Ajax naar tussenronde Conference League na late nederlaag, Twente profiteert",
+        "url": "https://nos.nl/l/2644431",
+        "date": "2026-12-17T22:15:28.000Z",
         "source": "NOS"
+      },
+      {
+        "title": "Tiental Ajax verliest in slotfase van Getafe en moet tussenronde Conference League spelen",
+        "url": "https://nos.nl/l/2644430",
+        "date": "2026-12-17T22:00:33.000Z",
+        "source": "NOS"
+      },
+      {
+        "title": "Twente klopt Kairat Almaty en grijpt dankzij nederlaag Ajax ticket achtste finales",
+        "url": "https://nos.nl/l/2644428",
+        "date": "2026-12-17T21:59:12.000Z",
+        "source": "NOS"
+      },
+      {
+        "title": "Ajax veroordeeld tot tussenronde Conference League na twee treffers Getafe in slotfase",
+        "url": "https://www.parool.nl/ajax/getafe-draait-het-nog-helemaal-om-in-slotfase-en-veroordeelt-ajax-tot-tussenronde~b49ddd089/",
+        "date": "2026-12-17T15:43:00.000Z",
+        "source": "Het Parool"
       },
       {
         "title": "Goed nieuws voor Ajax: viertal keert terug voor beslissend duel in Europa",
         "url": "https://www.parool.nl/ajax/goed-nieuws-voor-ajax-viertal-keert-terug-voor-beslissend-duel-in-europa~b25622bd/",
         "date": "2026-12-16T12:29:00.000Z",
         "source": "Het Parool"
-      },
-      {
-        "title": "Ajax snakt naar winterstop na moeizame zege op Cambuur: ‘We zijn niet de beste versie van onszelf’",
-        "url": "https://www.parool.nl/sport/ajax-snakt-naar-winterstop-na-moeizame-zege-op-cambuur-we-zijn-niet-de-beste-versie-van-onszelf~b49d95f3/",
-        "date": "2026-12-14T04:02:00.000Z",
-        "source": "Het Parool"
-      },
-      {
-        "title": "Ajax boekt dankzij invallers benauwde zege op Cambuur en blijft in spoor van koploper PSV",
-        "url": "https://www.parool.nl/ajax/ajax-boekt-dankzij-invallers-benauwde-zege-op-cambuur-en-blijft-in-spoor-van-koploper-psv~b0b788f7/",
-        "date": "2026-12-13T18:32:00.000Z",
-        "source": "Het Parool"
-      },
-      {
-        "title": "Het verhaal achter de aanvoerdersband van Ajax, die 25 jaar bestaat: ‘Ik dacht: waarom zou ik een band in de kleuren van Rotterdam dragen?’",
-        "url": "https://www.parool.nl/ajax/het-verhaal-achter-de-aanvoerdersband-van-ajax-die-25-jaar-bestaat-ik-dacht-waarom-zou-ik-een-band-in-de-kleuren-van-rotterdam-dragen~b4251212/",
-        "date": "2026-12-12T02:00:00.000Z",
-        "source": "Het Parool"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "Ajax won drie van de laatste vijf duels; enige nederlaag was 0-2 bij Sint-Truidense op 10 december. In de Eredivisie staat Ajax tweede van 18 met 35 punten, in de Conference League tiende van 36. In het nieuws: een benauwde zege op Cambuur dankzij invallers.",
-    "hash": "4ad91f40da2e1034e9762e1933887ecb75d19cb04593f33716cb781d4e83548c",
-    "generatedAt": "2026-12-17T21:07:24.891Z",
+    "text": "Ajax wint in december in de Eredivisie maar verliest in de Conference League, met een 1-2 thuisnederlaag tegen Getafe op 17 december. In de Eredivisie staat Ajax tweede van 18 met 35 punten, in de Conference League 17e van 36. In het nieuws: Ajax naar de tussenronde van de Conference League.",
+    "hash": "8e1e54ab903c18665374b0144810ed03daa323c3427d447c3162f2566a37dd4c",
+    "generatedAt": "2026-12-18T08:01:39.526Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-17T21:07:24.891Z",
+  "updatedAt": "2026-12-18T08:01:39.526Z",
   "sections": {
-    "games:espn-soccer/uefa.europa.conf-139": {
-      "status": "ok",
-      "updatedAt": "2026-12-17T21:07:24.891Z",
-      "data": [
-        {
-          "id": "espn-401915630",
-          "date": "2026-12-10T20:00:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": false,
-          "opponent": "Sint-Truidense",
-          "opponentShort": "STVV",
-          "status": "final",
-          "teamScore": 0,
-          "opponentScore": 2,
-          "outcome": "V"
-        },
-        {
-          "id": "espn-401915815",
-          "date": "2026-11-26T17:45:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": true,
-          "opponent": "FC Thun",
-          "opponentShort": "THUN",
-          "status": "final",
-          "teamScore": 4,
-          "opponentScore": 0,
-          "outcome": "W"
-        },
-        {
-          "id": "espn-401915829",
-          "date": "2026-11-05T17:45:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": false,
-          "opponent": "FC Midtjylland",
-          "opponentShort": "MID",
-          "status": "final",
-          "teamScore": 6,
-          "opponentScore": 1,
-          "outcome": "W"
-        },
-        {
-          "id": "espn-401915837",
-          "date": "2026-10-22T19:00:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": true,
-          "opponent": "Atalanta",
-          "opponentShort": "ATA",
-          "status": "final",
-          "teamScore": 2,
-          "opponentScore": 0,
-          "outcome": "W"
-        },
-        {
-          "id": "espn-401915861",
-          "date": "2026-10-15T16:45:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": false,
-          "opponent": "Hajduk Split",
-          "opponentShort": "HAJ",
-          "status": "final",
-          "teamScore": 1,
-          "opponentScore": 2,
-          "outcome": "V"
-        },
-        {
-          "id": "espn-401915731",
-          "date": "2026-12-17T20:00:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": true,
-          "opponent": "Getafe",
-          "opponentShort": "GET",
-          "status": "live",
-          "teamScore": 1,
-          "opponentScore": 0,
-          "outcome": null
-        }
-      ],
-      "error": null
-    },
     "games:espn-soccer/ned.1-139": {
       "status": "ok",
       "updatedAt": "2026-12-14T07:42:07.682Z",
@@ -1526,9 +1441,94 @@
       ],
       "error": null
     },
+    "games:espn-soccer/uefa.europa.conf-139": {
+      "status": "ok",
+      "updatedAt": "2026-12-18T08:01:39.526Z",
+      "data": [
+        {
+          "id": "espn-401915731",
+          "date": "2026-12-17T20:00:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": true,
+          "opponent": "Getafe",
+          "opponentShort": "GET",
+          "status": "final",
+          "teamScore": 1,
+          "opponentScore": 2,
+          "outcome": "V"
+        },
+        {
+          "id": "espn-401915630",
+          "date": "2026-12-10T20:00:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": false,
+          "opponent": "Sint-Truidense",
+          "opponentShort": "STVV",
+          "status": "final",
+          "teamScore": 0,
+          "opponentScore": 2,
+          "outcome": "V"
+        },
+        {
+          "id": "espn-401915815",
+          "date": "2026-11-26T17:45:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": true,
+          "opponent": "FC Thun",
+          "opponentShort": "THUN",
+          "status": "final",
+          "teamScore": 4,
+          "opponentScore": 0,
+          "outcome": "W"
+        },
+        {
+          "id": "espn-401915829",
+          "date": "2026-11-05T17:45:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": false,
+          "opponent": "FC Midtjylland",
+          "opponentShort": "MID",
+          "status": "final",
+          "teamScore": 6,
+          "opponentScore": 1,
+          "outcome": "W"
+        },
+        {
+          "id": "espn-401915837",
+          "date": "2026-10-22T19:00:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": true,
+          "opponent": "Atalanta",
+          "opponentShort": "ATA",
+          "status": "final",
+          "teamScore": 2,
+          "opponentScore": 0,
+          "outcome": "W"
+        },
+        {
+          "id": "espn-401915861",
+          "date": "2026-10-15T16:45:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": false,
+          "opponent": "Hajduk Split",
+          "opponentShort": "HAJ",
+          "status": "final",
+          "teamScore": 1,
+          "opponentScore": 2,
+          "outcome": "V"
+        }
+      ],
+      "error": null
+    },
     "standings:espn-soccer/uefa.europa.conf-139": {
       "status": "ok",
-      "updatedAt": "2026-12-11T03:17:32.278Z",
+      "updatedAt": "2026-12-18T08:01:39.526Z",
       "data": {
         "name": "Conference League",
         "columns": [
@@ -1546,487 +1546,487 @@
             "short": "MON",
             "highlight": false,
             "values": [
+              "6",
               "5",
-              "4",
               "1",
               "0",
-              "+7",
-              "13"
+              "+13",
+              "16"
             ]
           },
           {
             "rank": 2,
-            "team": "Sint-Truidense",
-            "short": "STVV",
+            "team": "SC Freiburg",
+            "short": "SCF",
             "highlight": false,
             "values": [
+              "6",
               "5",
+              "0",
+              "1",
+              "+4",
+              "15"
+            ]
+          },
+          {
+            "rank": 3,
+            "team": "Atalanta",
+            "short": "ATA",
+            "highlight": false,
+            "values": [
+              "6",
               "4",
               "1",
-              "0",
+              "1",
+              "+10",
+              "13"
+            ]
+          },
+          {
+            "rank": 4,
+            "team": "FC Lugano",
+            "short": "LUG",
+            "highlight": false,
+            "values": [
+              "6",
+              "4",
+              "1",
+              "1",
               "+7",
               "13"
             ]
           },
           {
-            "rank": 3,
-            "team": "Trabzonspor",
-            "short": "TRAB",
-            "highlight": false,
-            "values": [
-              "5",
-              "4",
-              "0",
-              "1",
-              "+6",
-              "12"
-            ]
-          },
-          {
-            "rank": 4,
-            "team": "SC Freiburg",
-            "short": "SCF",
-            "highlight": false,
-            "values": [
-              "5",
-              "4",
-              "0",
-              "1",
-              "+1",
-              "12"
-            ]
-          },
-          {
             "rank": 5,
-            "team": "Brighton & Hove Albion",
-            "short": "BHA",
+            "team": "Sint-Truidense",
+            "short": "STVV",
             "highlight": false,
             "values": [
-              "5",
-              "3",
-              "2",
-              "0",
-              "+9",
-              "11"
+              "6",
+              "4",
+              "1",
+              "1",
+              "+5",
+              "13"
             ]
           },
           {
             "rank": 6,
-            "team": "Atalanta",
-            "short": "ATA",
+            "team": "Brighton & Hove Albion",
+            "short": "BHA",
             "highlight": false,
             "values": [
-              "5",
+              "6",
               "3",
-              "1",
-              "1",
-              "+6",
-              "10"
+              "3",
+              "0",
+              "+9",
+              "12"
             ]
           },
           {
             "rank": 7,
-            "team": "FC Lugano",
-            "short": "LUG",
+            "team": "Trabzonspor",
+            "short": "TRAB",
             "highlight": false,
             "values": [
-              "5",
-              "3",
-              "1",
-              "1",
+              "6",
+              "4",
+              "0",
+              "2",
               "+5",
-              "10"
+              "12"
             ]
           },
           {
             "rank": 8,
-            "team": "Universitatea Craiova",
-            "short": "CRA",
-            "highlight": false,
-            "values": [
-              "5",
-              "3",
-              "1",
-              "1",
-              "+3",
-              "10"
-            ]
-          },
-          {
-            "rank": 9,
-            "team": "SK Brann",
-            "short": "SKBR",
-            "highlight": false,
-            "values": [
-              "5",
-              "3",
-              "1",
-              "1",
-              "+2",
-              "10"
-            ]
-          },
-          {
-            "rank": 10,
-            "team": "Ajax Amsterdam",
-            "short": "AJA",
-            "highlight": true,
-            "values": [
-              "5",
-              "3",
-              "0",
-              "2",
-              "+8",
-              "9"
-            ]
-          },
-          {
-            "rank": 11,
-            "team": "Panathinaikos",
-            "short": "PAO",
-            "highlight": false,
-            "values": [
-              "5",
-              "3",
-              "0",
-              "2",
-              "+4",
-              "9"
-            ]
-          },
-          {
-            "rank": 12,
             "team": "FC Twente",
             "short": "TWE",
             "highlight": false,
             "values": [
-              "5",
-              "3",
+              "6",
+              "4",
               "0",
               "2",
-              "+4",
-              "9"
+              "+5",
+              "12"
             ]
           },
           {
-            "rank": 13,
+            "rank": 9,
             "team": "FC Nordsjælland",
             "short": "FCN",
             "highlight": false,
             "values": [
-              "5",
-              "2",
+              "6",
+              "3",
               "2",
               "1",
-              "+3",
-              "8"
+              "+7",
+              "11"
             ]
           },
           {
-            "rank": 14,
-            "team": "AGF",
-            "short": "AGF",
-            "highlight": false,
-            "values": [
-              "5",
-              "2",
-              "2",
-              "1",
-              "+3",
-              "8"
-            ]
-          },
-          {
-            "rank": 15,
+            "rank": 10,
             "team": "F.C. København",
             "short": "KBH",
             "highlight": false,
             "values": [
-              "5",
-              "2",
+              "6",
+              "3",
               "2",
               "1",
-              "+2",
-              "8"
+              "+5",
+              "11"
             ]
           },
           {
-            "rank": 16,
+            "rank": 11,
             "team": "Red Star Belgrade",
             "short": "RSB",
             "highlight": false,
             "values": [
-              "5",
-              "2",
+              "6",
+              "3",
               "2",
               "1",
-              "+1",
-              "8"
+              "+2",
+              "11"
             ]
           },
           {
-            "rank": 17,
-            "team": "Egnatia",
-            "short": "EGN",
-            "highlight": false,
-            "values": [
-              "5",
-              "2",
-              "2",
-              "1",
-              "+1",
-              "8"
-            ]
-          },
-          {
-            "rank": 18,
+            "rank": 12,
             "team": "KAA Gent",
             "short": "GENT",
             "highlight": false,
             "values": [
-              "5",
-              "2",
+              "6",
+              "3",
               "2",
               "1",
+              "+2",
+              "11"
+            ]
+          },
+          {
+            "rank": 13,
+            "team": "Panathinaikos",
+            "short": "PAO",
+            "highlight": false,
+            "values": [
+              "6",
+              "3",
+              "1",
+              "2",
+              "+4",
+              "10"
+            ]
+          },
+          {
+            "rank": 14,
+            "team": "Braga",
+            "short": "SCB",
+            "highlight": false,
+            "values": [
+              "6",
+              "3",
+              "1",
+              "2",
+              "+4",
+              "10"
+            ]
+          },
+          {
+            "rank": 15,
+            "team": "Universitatea Craiova",
+            "short": "CRA",
+            "highlight": false,
+            "values": [
+              "6",
+              "3",
+              "1",
+              "2",
+              "0",
+              "10"
+            ]
+          },
+          {
+            "rank": 16,
+            "team": "SK Brann",
+            "short": "SKBR",
+            "highlight": false,
+            "values": [
+              "6",
+              "3",
+              "1",
+              "2",
+              "0",
+              "10"
+            ]
+          },
+          {
+            "rank": 17,
+            "team": "Ajax Amsterdam",
+            "short": "AJA",
+            "highlight": true,
+            "values": [
+              "6",
+              "3",
+              "0",
+              "3",
+              "+7",
+              "9"
+            ]
+          },
+          {
+            "rank": 18,
+            "team": "AGF",
+            "short": "AGF",
+            "highlight": false,
+            "values": [
+              "6",
+              "2",
+              "3",
+              "1",
+              "+3",
+              "9"
+            ]
+          },
+          {
+            "rank": 19,
+            "team": "FC Midtjylland",
+            "short": "MID",
+            "highlight": false,
+            "values": [
+              "6",
+              "2",
+              "2",
+              "2",
               "0",
               "8"
             ]
           },
           {
-            "rank": 19,
-            "team": "Braga",
-            "short": "SCB",
-            "highlight": false,
-            "values": [
-              "5",
-              "2",
-              "1",
-              "2",
-              "+2",
-              "7"
-            ]
-          },
-          {
             "rank": 20,
-            "team": "Mjällby AIF",
-            "short": "MJA",
-            "highlight": false,
-            "values": [
-              "5",
-              "2",
-              "1",
-              "2",
-              "+2",
-              "7"
-            ]
-          },
-          {
-            "rank": 21,
-            "team": "FC Midtjylland",
-            "short": "MID",
-            "highlight": false,
-            "values": [
-              "5",
-              "2",
-              "1",
-              "2",
-              "0",
-              "7"
-            ]
-          },
-          {
-            "rank": 22,
-            "team": "Hajduk Split",
-            "short": "HAJ",
-            "highlight": false,
-            "values": [
-              "5",
-              "2",
-              "0",
-              "3",
-              "-5",
-              "6"
-            ]
-          },
-          {
-            "rank": 23,
             "team": "Jablonec",
             "short": "JABL",
             "highlight": false,
             "values": [
-              "5",
-              "1",
+              "6",
+              "2",
+              "2",
+              "2",
+              "0",
+              "8"
+            ]
+          },
+          {
+            "rank": 21,
+            "team": "Egnatia",
+            "short": "EGN",
+            "highlight": false,
+            "values": [
+              "6",
+              "2",
               "2",
               "2",
               "-1",
-              "5"
+              "8"
             ]
           },
           {
-            "rank": 24,
-            "team": "Kairat Almaty",
-            "short": "KAI",
-            "highlight": false,
-            "values": [
-              "5",
-              "1",
-              "2",
-              "2",
-              "-6",
-              "5"
-            ]
-          },
-          {
-            "rank": 25,
-            "team": "Getafe",
-            "short": "GET",
-            "highlight": false,
-            "values": [
-              "5",
-              "1",
-              "1",
-              "3",
-              "-2",
-              "4"
-            ]
-          },
-          {
-            "rank": 26,
+            "rank": 22,
             "team": "CSKA Sofia",
             "short": "CSKA",
             "highlight": false,
             "values": [
-              "5",
-              "1",
+              "6",
+              "2",
               "1",
               "3",
-              "-2",
-              "4"
+              "+1",
+              "7"
             ]
           },
           {
-            "rank": 27,
-            "team": "Iberia 1999",
-            "short": "IBE",
+            "rank": 23,
+            "team": "Getafe",
+            "short": "GET",
             "highlight": false,
             "values": [
-              "5",
-              "1",
+              "6",
+              "2",
               "1",
               "3",
-              "-3",
-              "4"
+              "-1",
+              "7"
             ]
           },
           {
-            "rank": 28,
+            "rank": 24,
             "team": "Heart of Midlothian",
             "short": "HOM",
             "highlight": false,
             "values": [
-              "5",
-              "1",
+              "6",
+              "2",
               "1",
               "3",
+              "-2",
+              "7"
+            ]
+          },
+          {
+            "rank": 25,
+            "team": "Mjällby AIF",
+            "short": "MJA",
+            "highlight": false,
+            "values": [
+              "6",
+              "2",
+              "1",
+              "3",
+              "-2",
+              "7"
+            ]
+          },
+          {
+            "rank": 26,
+            "team": "Hajduk Split",
+            "short": "HAJ",
+            "highlight": false,
+            "values": [
+              "6",
+              "2",
+              "1",
+              "3",
+              "-5",
+              "7"
+            ]
+          },
+          {
+            "rank": 27,
+            "team": "Riga FC",
+            "short": "RIG",
+            "highlight": false,
+            "values": [
+              "6",
+              "1",
+              "3",
+              "2",
+              "-1",
+              "6"
+            ]
+          },
+          {
+            "rank": 28,
+            "team": "Kairat Almaty",
+            "short": "KAI",
+            "highlight": false,
+            "values": [
+              "6",
+              "1",
+              "2",
+              "3",
+              "-7",
+              "5"
+            ]
+          },
+          {
+            "rank": 29,
+            "team": "Iberia 1999",
+            "short": "IBE",
+            "highlight": false,
+            "values": [
+              "6",
+              "1",
+              "1",
+              "4",
               "-4",
               "4"
             ]
           },
           {
-            "rank": 29,
-            "team": "Pafos",
-            "short": "PAF",
-            "highlight": false,
-            "values": [
-              "5",
-              "1",
-              "1",
-              "3",
-              "-5",
-              "4"
-            ]
-          },
-          {
             "rank": 30,
-            "team": "Borac Banja Luka",
-            "short": "BBL",
-            "highlight": false,
-            "values": [
-              "5",
-              "1",
-              "0",
-              "4",
-              "-3",
-              "3"
-            ]
-          },
-          {
-            "rank": 31,
-            "team": "FC Thun",
-            "short": "THUN",
-            "highlight": false,
-            "values": [
-              "5",
-              "1",
-              "0",
-              "4",
-              "-5",
-              "3"
-            ]
-          },
-          {
-            "rank": 32,
             "team": "Inter D'Escaldes",
             "short": "IDE",
             "highlight": false,
             "values": [
-              "5",
+              "6",
               "1",
-              "0",
+              "1",
               "4",
               "-6",
-              "3"
+              "4"
             ]
           },
           {
-            "rank": 33,
-            "team": "Riga FC",
-            "short": "RIG",
+            "rank": 31,
+            "team": "Pafos",
+            "short": "PAF",
             "highlight": false,
             "values": [
-              "5",
-              "0",
-              "3",
-              "2",
+              "6",
+              "1",
+              "1",
+              "4",
               "-7",
-              "3"
+              "4"
             ]
           },
           {
-            "rank": 34,
-            "team": "Lincoln Red Imps",
-            "short": "LRI",
+            "rank": 32,
+            "team": "FC Thun",
+            "short": "THUN",
             "highlight": false,
             "values": [
-              "5",
+              "6",
               "1",
               "0",
-              "4",
+              "5",
               "-8",
               "3"
             ]
           },
           {
-            "rank": 35,
+            "rank": 33,
+            "team": "Borac Banja Luka",
+            "short": "BBL",
+            "highlight": false,
+            "values": [
+              "6",
+              "1",
+              "0",
+              "5",
+              "-9",
+              "3"
+            ]
+          },
+          {
+            "rank": 34,
             "team": "Kauno Zalgiris",
             "short": "ZAL",
             "highlight": false,
             "values": [
-              "5",
+              "6",
               "1",
               "0",
-              "4",
-              "-10",
+              "5",
+              "-13",
+              "3"
+            ]
+          },
+          {
+            "rank": 35,
+            "team": "Lincoln Red Imps",
+            "short": "LRI",
+            "highlight": false,
+            "values": [
+              "6",
+              "1",
+              "0",
+              "5",
+              "-14",
               "3"
             ]
           },
@@ -2036,11 +2036,11 @@
             "short": "KUPS",
             "highlight": false,
             "values": [
-              "5",
+              "6",
               "0",
               "1",
-              "4",
-              "-9",
+              "5",
+              "-13",
               "1"
             ]
           }
@@ -2320,43 +2320,43 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-17T21:07:24.891Z",
+      "updatedAt": "2026-12-18T08:01:39.526Z",
       "data": {
         "items": [
           {
-            "title": "Verdediger Bouwman zet tiental Ajax op voorsprong tegen Getafe",
-            "url": "https://www.parool.nl/ajax/live-ajax-getafe-verdediger-bouwman-zet-tiental-ajax-op-voorsprong-tegen-getafe~b49ddd089/",
-            "date": "2026-12-17T15:43:00.000Z",
-            "source": "Het Parool"
+            "title": "Er moet veel verbeterd worden bij Ajax vindt coach Míchel, die boos is op Tolu",
+            "url": "https://nos.nl/l/2644456",
+            "date": "2026-12-18T07:27:09.000Z",
+            "source": "NOS"
           },
           {
-            "title": "Berghuis, Ter Stegen en drietal terug bij Ajax voor Getafe, Edvardsen ontbreekt",
-            "url": "https://nos.nl/l/2644186",
-            "date": "2026-12-16T14:37:37.000Z",
+            "title": "Ajax naar tussenronde Conference League na late nederlaag, Twente profiteert",
+            "url": "https://nos.nl/l/2644431",
+            "date": "2026-12-17T22:15:28.000Z",
             "source": "NOS"
+          },
+          {
+            "title": "Tiental Ajax verliest in slotfase van Getafe en moet tussenronde Conference League spelen",
+            "url": "https://nos.nl/l/2644430",
+            "date": "2026-12-17T22:00:33.000Z",
+            "source": "NOS"
+          },
+          {
+            "title": "Twente klopt Kairat Almaty en grijpt dankzij nederlaag Ajax ticket achtste finales",
+            "url": "https://nos.nl/l/2644428",
+            "date": "2026-12-17T21:59:12.000Z",
+            "source": "NOS"
+          },
+          {
+            "title": "Ajax veroordeeld tot tussenronde Conference League na twee treffers Getafe in slotfase",
+            "url": "https://www.parool.nl/ajax/getafe-draait-het-nog-helemaal-om-in-slotfase-en-veroordeelt-ajax-tot-tussenronde~b49ddd089/",
+            "date": "2026-12-17T15:43:00.000Z",
+            "source": "Het Parool"
           },
           {
             "title": "Goed nieuws voor Ajax: viertal keert terug voor beslissend duel in Europa",
             "url": "https://www.parool.nl/ajax/goed-nieuws-voor-ajax-viertal-keert-terug-voor-beslissend-duel-in-europa~b25622bd/",
             "date": "2026-12-16T12:29:00.000Z",
-            "source": "Het Parool"
-          },
-          {
-            "title": "Ajax snakt naar winterstop na moeizame zege op Cambuur: ‘We zijn niet de beste versie van onszelf’",
-            "url": "https://www.parool.nl/sport/ajax-snakt-naar-winterstop-na-moeizame-zege-op-cambuur-we-zijn-niet-de-beste-versie-van-onszelf~b49d95f3/",
-            "date": "2026-12-14T04:02:00.000Z",
-            "source": "Het Parool"
-          },
-          {
-            "title": "Ajax boekt dankzij invallers benauwde zege op Cambuur en blijft in spoor van koploper PSV",
-            "url": "https://www.parool.nl/ajax/ajax-boekt-dankzij-invallers-benauwde-zege-op-cambuur-en-blijft-in-spoor-van-koploper-psv~b0b788f7/",
-            "date": "2026-12-13T18:32:00.000Z",
-            "source": "Het Parool"
-          },
-          {
-            "title": "Het verhaal achter de aanvoerdersband van Ajax, die 25 jaar bestaat: ‘Ik dacht: waarom zou ik een band in de kleuren van Rotterdam dragen?’",
-            "url": "https://www.parool.nl/ajax/het-verhaal-achter-de-aanvoerdersband-van-ajax-die-25-jaar-bestaat-ik-dacht-waarom-zou-ik-een-band-in-de-kleuren-van-rotterdam-dragen~b4251212/",
-            "date": "2026-12-12T02:00:00.000Z",
             "source": "Het Parool"
           }
         ],

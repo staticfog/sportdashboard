@@ -148,7 +148,7 @@
     {
       "label": "Stand",
       "status": "ok",
-      "updatedAt": "2026-12-17T21:07:24.891Z",
+      "updatedAt": "2026-12-18T08:01:39.526Z",
       "table": {
         "name": "Atlantic",
         "columns": [
@@ -178,11 +178,11 @@
             "short": "PHI",
             "highlight": false,
             "values": [
-              "18",
+              "19",
               "9",
-              ".667",
-              "1",
-              "L4"
+              ".679",
+              "0.5",
+              "W1"
             ]
           },
           {
@@ -279,7 +279,7 @@
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-17T21:07:24.891Z",
+  "updatedAt": "2026-12-18T08:01:39.526Z",
   "sections": {
     "games:espn-basketball/nba-18": {
       "status": "ok",
@@ -1356,7 +1356,7 @@
     },
     "standings:espn-basketball/nba-18": {
       "status": "ok",
-      "updatedAt": "2026-12-17T21:07:24.891Z",
+      "updatedAt": "2026-12-18T08:01:39.526Z",
       "data": {
         "name": "Atlantic",
         "columns": [
@@ -1386,11 +1386,11 @@
             "short": "PHI",
             "highlight": false,
             "values": [
-              "18",
+              "19",
               "9",
-              ".667",
-              "1",
-              "L4"
+              ".679",
+              "0.5",
+              "W1"
             ]
           },
           {
