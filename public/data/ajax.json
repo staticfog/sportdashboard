@@ -149,7 +149,7 @@
     {
       "label": "Eredivisie",
       "status": "ok",
-      "updatedAt": "2026-12-14T07:42:07.682Z",
+      "updatedAt": "2026-12-18T23:34:47.348Z",
       "table": {
         "name": "Eredivisie",
         "columns": [
@@ -359,6 +359,20 @@
           },
           {
             "rank": 15,
+            "team": "Telstar",
+            "short": "TEL",
+            "highlight": false,
+            "values": [
+              "17",
+              "3",
+              "5",
+              "9",
+              "-11",
+              "14"
+            ]
+          },
+          {
+            "rank": 16,
             "team": "Sparta Rotterdam",
             "short": "SPA",
             "highlight": false,
@@ -369,20 +383,6 @@
               "8",
               "-15",
               "13"
-            ]
-          },
-          {
-            "rank": 16,
-            "team": "Telstar",
-            "short": "TEL",
-            "highlight": false,
-            "values": [
-              "16",
-              "2",
-              "5",
-              "9",
-              "-13",
-              "11"
             ]
           },
           {
@@ -405,11 +405,11 @@
             "short": "WIL",
             "highlight": false,
             "values": [
-              "16",
+              "17",
               "1",
               "5",
-              "10",
-              "-29",
+              "11",
+              "-31",
               "8"
             ]
           }
@@ -990,8 +990,93 @@
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-18T08:01:39.526Z",
+  "updatedAt": "2026-12-18T23:34:47.348Z",
   "sections": {
+    "games:espn-soccer/uefa.europa.conf-139": {
+      "status": "ok",
+      "updatedAt": "2026-12-18T08:01:39.526Z",
+      "data": [
+        {
+          "id": "espn-401915731",
+          "date": "2026-12-17T20:00:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": true,
+          "opponent": "Getafe",
+          "opponentShort": "GET",
+          "status": "final",
+          "teamScore": 1,
+          "opponentScore": 2,
+          "outcome": "V"
+        },
+        {
+          "id": "espn-401915630",
+          "date": "2026-12-10T20:00:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": false,
+          "opponent": "Sint-Truidense",
+          "opponentShort": "STVV",
+          "status": "final",
+          "teamScore": 0,
+          "opponentScore": 2,
+          "outcome": "V"
+        },
+        {
+          "id": "espn-401915815",
+          "date": "2026-11-26T17:45:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": true,
+          "opponent": "FC Thun",
+          "opponentShort": "THUN",
+          "status": "final",
+          "teamScore": 4,
+          "opponentScore": 0,
+          "outcome": "W"
+        },
+        {
+          "id": "espn-401915829",
+          "date": "2026-11-05T17:45:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": false,
+          "opponent": "FC Midtjylland",
+          "opponentShort": "MID",
+          "status": "final",
+          "teamScore": 6,
+          "opponentScore": 1,
+          "outcome": "W"
+        },
+        {
+          "id": "espn-401915837",
+          "date": "2026-10-22T19:00:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": true,
+          "opponent": "Atalanta",
+          "opponentShort": "ATA",
+          "status": "final",
+          "teamScore": 2,
+          "opponentScore": 0,
+          "outcome": "W"
+        },
+        {
+          "id": "espn-401915861",
+          "date": "2026-10-15T16:45:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": false,
+          "opponent": "Hajduk Split",
+          "opponentShort": "HAJ",
+          "status": "final",
+          "teamScore": 1,
+          "opponentScore": 2,
+          "outcome": "V"
+        }
+      ],
+      "error": null
+    },
     "games:espn-soccer/ned.1-139": {
       "status": "ok",
       "updatedAt": "2026-12-14T07:42:07.682Z",
@@ -1437,91 +1522,6 @@
           "teamScore": null,
           "opponentScore": null,
           "outcome": null
-        }
-      ],
-      "error": null
-    },
-    "games:espn-soccer/uefa.europa.conf-139": {
-      "status": "ok",
-      "updatedAt": "2026-12-18T08:01:39.526Z",
-      "data": [
-        {
-          "id": "espn-401915731",
-          "date": "2026-12-17T20:00:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": true,
-          "opponent": "Getafe",
-          "opponentShort": "GET",
-          "status": "final",
-          "teamScore": 1,
-          "opponentScore": 2,
-          "outcome": "V"
-        },
-        {
-          "id": "espn-401915630",
-          "date": "2026-12-10T20:00:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": false,
-          "opponent": "Sint-Truidense",
-          "opponentShort": "STVV",
-          "status": "final",
-          "teamScore": 0,
-          "opponentScore": 2,
-          "outcome": "V"
-        },
-        {
-          "id": "espn-401915815",
-          "date": "2026-11-26T17:45:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": true,
-          "opponent": "FC Thun",
-          "opponentShort": "THUN",
-          "status": "final",
-          "teamScore": 4,
-          "opponentScore": 0,
-          "outcome": "W"
-        },
-        {
-          "id": "espn-401915829",
-          "date": "2026-11-05T17:45:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": false,
-          "opponent": "FC Midtjylland",
-          "opponentShort": "MID",
-          "status": "final",
-          "teamScore": 6,
-          "opponentScore": 1,
-          "outcome": "W"
-        },
-        {
-          "id": "espn-401915837",
-          "date": "2026-10-22T19:00:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": true,
-          "opponent": "Atalanta",
-          "opponentShort": "ATA",
-          "status": "final",
-          "teamScore": 2,
-          "opponentScore": 0,
-          "outcome": "W"
-        },
-        {
-          "id": "espn-401915861",
-          "date": "2026-10-15T16:45:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": false,
-          "opponent": "Hajduk Split",
-          "opponentShort": "HAJ",
-          "status": "final",
-          "teamScore": 1,
-          "opponentScore": 2,
-          "outcome": "V"
         }
       ],
       "error": null
@@ -2050,7 +2050,7 @@
     },
     "standings:espn-soccer/ned.1-139": {
       "status": "ok",
-      "updatedAt": "2026-12-14T07:42:07.682Z",
+      "updatedAt": "2026-12-18T23:34:47.348Z",
       "data": {
         "name": "Eredivisie",
         "columns": [
@@ -2260,6 +2260,20 @@
           },
           {
             "rank": 15,
+            "team": "Telstar",
+            "short": "TEL",
+            "highlight": false,
+            "values": [
+              "17",
+              "3",
+              "5",
+              "9",
+              "-11",
+              "14"
+            ]
+          },
+          {
+            "rank": 16,
             "team": "Sparta Rotterdam",
             "short": "SPA",
             "highlight": false,
@@ -2270,20 +2284,6 @@
               "8",
               "-15",
               "13"
-            ]
-          },
-          {
-            "rank": 16,
-            "team": "Telstar",
-            "short": "TEL",
-            "highlight": false,
-            "values": [
-              "16",
-              "2",
-              "5",
-              "9",
-              "-13",
-              "11"
             ]
           },
           {
@@ -2306,11 +2306,11 @@
             "short": "WIL",
             "highlight": false,
             "values": [
-              "16",
+              "17",
               "1",
               "5",
-              "10",
-              "-29",
+              "11",
+              "-31",
               "8"
             ]
           }
