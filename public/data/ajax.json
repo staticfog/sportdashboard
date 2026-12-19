@@ -149,7 +149,7 @@
     {
       "label": "Eredivisie",
       "status": "ok",
-      "updatedAt": "2026-12-18T23:34:47.348Z",
+      "updatedAt": "2026-12-19T22:56:35.747Z",
       "table": {
         "name": "Eredivisie",
         "columns": [
@@ -195,12 +195,12 @@
             "short": "HEE",
             "highlight": false,
             "values": [
-              "16",
+              "17",
               "10",
-              "3",
+              "4",
               "3",
               "+15",
-              "33"
+              "34"
             ]
           },
           {
@@ -223,12 +223,12 @@
             "short": "AZ",
             "highlight": false,
             "values": [
-              "16",
-              "8",
+              "17",
+              "9",
               "3",
               "5",
-              "+10",
-              "27"
+              "+12",
+              "30"
             ]
           },
           {
@@ -251,30 +251,16 @@
             "short": "FOR",
             "highlight": false,
             "values": [
-              "16",
+              "17",
               "6",
               "6",
-              "4",
-              "-1",
+              "5",
+              "-2",
               "24"
             ]
           },
           {
             "rank": 8,
-            "team": "Excelsior",
-            "short": "EXC",
-            "highlight": false,
-            "values": [
-              "15",
-              "6",
-              "2",
-              "7",
-              "-9",
-              "20"
-            ]
-          },
-          {
-            "rank": 9,
             "team": "FC Groningen",
             "short": "GRO",
             "highlight": false,
@@ -288,7 +274,7 @@
             ]
           },
           {
-            "rank": 10,
+            "rank": 9,
             "team": "NEC Nijmegen",
             "short": "NEC",
             "highlight": false,
@@ -302,7 +288,7 @@
             ]
           },
           {
-            "rank": 11,
+            "rank": 10,
             "team": "Go Ahead Eagles",
             "short": "GAE",
             "highlight": false,
@@ -312,6 +298,20 @@
               "5",
               "6",
               "-10",
+              "20"
+            ]
+          },
+          {
+            "rank": 11,
+            "team": "Excelsior",
+            "short": "EXC",
+            "highlight": false,
+            "values": [
+              "16",
+              "6",
+              "2",
+              "8",
+              "-11",
               "20"
             ]
           },
@@ -335,12 +335,12 @@
             "short": "UTR",
             "highlight": false,
             "values": [
-              "16",
+              "17",
               "5",
-              "3",
+              "4",
               "8",
               "-16",
-              "18"
+              "19"
             ]
           },
           {
@@ -359,6 +359,20 @@
           },
           {
             "rank": 15,
+            "team": "Sparta Rotterdam",
+            "short": "SPA",
+            "highlight": false,
+            "values": [
+              "16",
+              "4",
+              "4",
+              "8",
+              "-14",
+              "16"
+            ]
+          },
+          {
+            "rank": 16,
             "team": "Telstar",
             "short": "TEL",
             "highlight": false,
@@ -369,20 +383,6 @@
               "9",
               "-11",
               "14"
-            ]
-          },
-          {
-            "rank": 16,
-            "team": "Sparta Rotterdam",
-            "short": "SPA",
-            "highlight": false,
-            "values": [
-              "15",
-              "3",
-              "4",
-              "8",
-              "-15",
-              "13"
             ]
           },
           {
@@ -941,7 +941,7 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-19T04:56:01.240Z",
+    "updatedAt": "2026-12-19T22:56:35.747Z",
     "failedSources": [],
     "items": [
       {
@@ -957,40 +957,40 @@
         "source": "NOS"
       },
       {
-        "title": "Ajax naar tussenronde Conference League na late nederlaag, Twente profiteert",
-        "url": "https://nos.nl/l/2644431",
-        "date": "2026-12-17T22:15:28.000Z",
-        "source": "NOS"
-      },
-      {
-        "title": "Tiental Ajax verliest in slotfase van Getafe en moet tussenronde Conference League spelen",
-        "url": "https://nos.nl/l/2644430",
-        "date": "2026-12-17T22:00:33.000Z",
-        "source": "NOS"
-      },
-      {
-        "title": "Twente klopt Kairat Almaty en grijpt dankzij nederlaag Ajax ticket achtste finales",
-        "url": "https://nos.nl/l/2644428",
-        "date": "2026-12-17T21:59:12.000Z",
-        "source": "NOS"
-      },
-      {
         "title": "Ajax veroordeeld tot tussenronde Conference League na twee treffers Getafe in slotfase",
         "url": "https://www.parool.nl/ajax/getafe-draait-het-nog-helemaal-om-in-slotfase-en-veroordeelt-ajax-tot-tussenronde~b49ddd089/",
         "date": "2026-12-17T15:43:00.000Z",
+        "source": "Het Parool"
+      },
+      {
+        "title": "Goed nieuws voor Ajax: viertal keert terug voor beslissend duel in Europa",
+        "url": "https://www.parool.nl/ajax/goed-nieuws-voor-ajax-viertal-keert-terug-voor-beslissend-duel-in-europa~b25622bd/",
+        "date": "2026-12-16T12:29:00.000Z",
+        "source": "Het Parool"
+      },
+      {
+        "title": "Ajax snakt naar winterstop na moeizame zege op Cambuur: ‘We zijn niet de beste versie van onszelf’",
+        "url": "https://www.parool.nl/sport/ajax-snakt-naar-winterstop-na-moeizame-zege-op-cambuur-we-zijn-niet-de-beste-versie-van-onszelf~b49d95f3/",
+        "date": "2026-12-14T04:02:00.000Z",
+        "source": "Het Parool"
+      },
+      {
+        "title": "Ajax boekt dankzij invallers benauwde zege op Cambuur en blijft in spoor van koploper PSV",
+        "url": "https://www.parool.nl/ajax/ajax-boekt-dankzij-invallers-benauwde-zege-op-cambuur-en-blijft-in-spoor-van-koploper-psv~b0b788f7/",
+        "date": "2026-12-13T18:32:00.000Z",
         "source": "Het Parool"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "Ajax is in de Eredivisie in goede vorm en staat tweede met 35 punten uit 16 duels. In de Conference League volgden twee nederlagen op rij, waaronder 1-2 tegen Getafe op 17 december. In het nieuws: Ajax moet na die nederlaag de tussenronde van de Conference League spelen.",
-    "hash": "1b7833a734d7895e20cff9e37d9f9c2aca1d97eed47cbb985f26cae9dab8e42a",
-    "generatedAt": "2026-12-19T04:56:01.240Z",
+    "text": "Ajax staat tweede in de Eredivisie (35 punten uit 16 duels) en is daar in de laatste drie wedstrijden ongeslagen. In de Conference League gingen de laatste twee duels verloren, onder meer 1-2 thuis tegen Getafe op 17 dec; Ajax is daar 17e van 36. In het nieuws: Ajax veroordeeld tot tussenronde Conference League.",
+    "hash": "752a86c3980dd4f9296a1fc4b855da124322abd029592720fbc3e50c2d0392d5",
+    "generatedAt": "2026-12-19T22:56:35.747Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-19T04:56:01.240Z",
+  "updatedAt": "2026-12-19T22:56:35.747Z",
   "sections": {
     "games:espn-soccer/ned.1-139": {
       "status": "ok",
@@ -1526,6 +1526,276 @@
       ],
       "error": null
     },
+    "standings:espn-soccer/ned.1-139": {
+      "status": "ok",
+      "updatedAt": "2026-12-19T22:56:35.747Z",
+      "data": {
+        "name": "Eredivisie",
+        "columns": [
+          "GS",
+          "W",
+          "G",
+          "V",
+          "DS",
+          "P"
+        ],
+        "rows": [
+          {
+            "rank": 1,
+            "team": "PSV Eindhoven",
+            "short": "PSV",
+            "highlight": false,
+            "values": [
+              "16",
+              "12",
+              "2",
+              "2",
+              "+36",
+              "38"
+            ]
+          },
+          {
+            "rank": 2,
+            "team": "Ajax Amsterdam",
+            "short": "AJA",
+            "highlight": true,
+            "values": [
+              "16",
+              "10",
+              "5",
+              "1",
+              "+25",
+              "35"
+            ]
+          },
+          {
+            "rank": 3,
+            "team": "Heerenveen",
+            "short": "HEE",
+            "highlight": false,
+            "values": [
+              "17",
+              "10",
+              "4",
+              "3",
+              "+15",
+              "34"
+            ]
+          },
+          {
+            "rank": 4,
+            "team": "FC Twente",
+            "short": "TWE",
+            "highlight": false,
+            "values": [
+              "15",
+              "9",
+              "3",
+              "3",
+              "+19",
+              "30"
+            ]
+          },
+          {
+            "rank": 5,
+            "team": "AZ Alkmaar",
+            "short": "AZ",
+            "highlight": false,
+            "values": [
+              "17",
+              "9",
+              "3",
+              "5",
+              "+12",
+              "30"
+            ]
+          },
+          {
+            "rank": 6,
+            "team": "Feyenoord Rotterdam",
+            "short": "FEY",
+            "highlight": false,
+            "values": [
+              "16",
+              "7",
+              "5",
+              "4",
+              "+16",
+              "26"
+            ]
+          },
+          {
+            "rank": 7,
+            "team": "Fortuna Sittard",
+            "short": "FOR",
+            "highlight": false,
+            "values": [
+              "17",
+              "6",
+              "6",
+              "5",
+              "-2",
+              "24"
+            ]
+          },
+          {
+            "rank": 8,
+            "team": "FC Groningen",
+            "short": "GRO",
+            "highlight": false,
+            "values": [
+              "16",
+              "5",
+              "5",
+              "6",
+              "0",
+              "20"
+            ]
+          },
+          {
+            "rank": 9,
+            "team": "NEC Nijmegen",
+            "short": "NEC",
+            "highlight": false,
+            "values": [
+              "16",
+              "5",
+              "5",
+              "6",
+              "-1",
+              "20"
+            ]
+          },
+          {
+            "rank": 10,
+            "team": "Go Ahead Eagles",
+            "short": "GAE",
+            "highlight": false,
+            "values": [
+              "16",
+              "5",
+              "5",
+              "6",
+              "-10",
+              "20"
+            ]
+          },
+          {
+            "rank": 11,
+            "team": "Excelsior",
+            "short": "EXC",
+            "highlight": false,
+            "values": [
+              "16",
+              "6",
+              "2",
+              "8",
+              "-11",
+              "20"
+            ]
+          },
+          {
+            "rank": 12,
+            "team": "SC Cambuur",
+            "short": "CAM",
+            "highlight": false,
+            "values": [
+              "16",
+              "5",
+              "4",
+              "7",
+              "-3",
+              "19"
+            ]
+          },
+          {
+            "rank": 13,
+            "team": "FC Utrecht",
+            "short": "UTR",
+            "highlight": false,
+            "values": [
+              "17",
+              "5",
+              "4",
+              "8",
+              "-16",
+              "19"
+            ]
+          },
+          {
+            "rank": 14,
+            "team": "PEC Zwolle",
+            "short": "PEC",
+            "highlight": false,
+            "values": [
+              "16",
+              "4",
+              "5",
+              "7",
+              "-11",
+              "17"
+            ]
+          },
+          {
+            "rank": 15,
+            "team": "Sparta Rotterdam",
+            "short": "SPA",
+            "highlight": false,
+            "values": [
+              "16",
+              "4",
+              "4",
+              "8",
+              "-14",
+              "16"
+            ]
+          },
+          {
+            "rank": 16,
+            "team": "Telstar",
+            "short": "TEL",
+            "highlight": false,
+            "values": [
+              "17",
+              "3",
+              "5",
+              "9",
+              "-11",
+              "14"
+            ]
+          },
+          {
+            "rank": 17,
+            "team": "ADO Den Haag",
+            "short": "ADO",
+            "highlight": false,
+            "values": [
+              "15",
+              "2",
+              "4",
+              "9",
+              "-13",
+              "10"
+            ]
+          },
+          {
+            "rank": 18,
+            "team": "Willem II",
+            "short": "WIL",
+            "highlight": false,
+            "values": [
+              "17",
+              "1",
+              "5",
+              "11",
+              "-31",
+              "8"
+            ]
+          }
+        ]
+      },
+      "error": null
+    },
     "standings:espn-soccer/uefa.europa.conf-139": {
       "status": "ok",
       "updatedAt": "2026-12-18T08:01:39.526Z",
@@ -2048,279 +2318,9 @@
       },
       "error": null
     },
-    "standings:espn-soccer/ned.1-139": {
-      "status": "ok",
-      "updatedAt": "2026-12-18T23:34:47.348Z",
-      "data": {
-        "name": "Eredivisie",
-        "columns": [
-          "GS",
-          "W",
-          "G",
-          "V",
-          "DS",
-          "P"
-        ],
-        "rows": [
-          {
-            "rank": 1,
-            "team": "PSV Eindhoven",
-            "short": "PSV",
-            "highlight": false,
-            "values": [
-              "16",
-              "12",
-              "2",
-              "2",
-              "+36",
-              "38"
-            ]
-          },
-          {
-            "rank": 2,
-            "team": "Ajax Amsterdam",
-            "short": "AJA",
-            "highlight": true,
-            "values": [
-              "16",
-              "10",
-              "5",
-              "1",
-              "+25",
-              "35"
-            ]
-          },
-          {
-            "rank": 3,
-            "team": "Heerenveen",
-            "short": "HEE",
-            "highlight": false,
-            "values": [
-              "16",
-              "10",
-              "3",
-              "3",
-              "+15",
-              "33"
-            ]
-          },
-          {
-            "rank": 4,
-            "team": "FC Twente",
-            "short": "TWE",
-            "highlight": false,
-            "values": [
-              "15",
-              "9",
-              "3",
-              "3",
-              "+19",
-              "30"
-            ]
-          },
-          {
-            "rank": 5,
-            "team": "AZ Alkmaar",
-            "short": "AZ",
-            "highlight": false,
-            "values": [
-              "16",
-              "8",
-              "3",
-              "5",
-              "+10",
-              "27"
-            ]
-          },
-          {
-            "rank": 6,
-            "team": "Feyenoord Rotterdam",
-            "short": "FEY",
-            "highlight": false,
-            "values": [
-              "16",
-              "7",
-              "5",
-              "4",
-              "+16",
-              "26"
-            ]
-          },
-          {
-            "rank": 7,
-            "team": "Fortuna Sittard",
-            "short": "FOR",
-            "highlight": false,
-            "values": [
-              "16",
-              "6",
-              "6",
-              "4",
-              "-1",
-              "24"
-            ]
-          },
-          {
-            "rank": 8,
-            "team": "Excelsior",
-            "short": "EXC",
-            "highlight": false,
-            "values": [
-              "15",
-              "6",
-              "2",
-              "7",
-              "-9",
-              "20"
-            ]
-          },
-          {
-            "rank": 9,
-            "team": "FC Groningen",
-            "short": "GRO",
-            "highlight": false,
-            "values": [
-              "16",
-              "5",
-              "5",
-              "6",
-              "0",
-              "20"
-            ]
-          },
-          {
-            "rank": 10,
-            "team": "NEC Nijmegen",
-            "short": "NEC",
-            "highlight": false,
-            "values": [
-              "16",
-              "5",
-              "5",
-              "6",
-              "-1",
-              "20"
-            ]
-          },
-          {
-            "rank": 11,
-            "team": "Go Ahead Eagles",
-            "short": "GAE",
-            "highlight": false,
-            "values": [
-              "16",
-              "5",
-              "5",
-              "6",
-              "-10",
-              "20"
-            ]
-          },
-          {
-            "rank": 12,
-            "team": "SC Cambuur",
-            "short": "CAM",
-            "highlight": false,
-            "values": [
-              "16",
-              "5",
-              "4",
-              "7",
-              "-3",
-              "19"
-            ]
-          },
-          {
-            "rank": 13,
-            "team": "FC Utrecht",
-            "short": "UTR",
-            "highlight": false,
-            "values": [
-              "16",
-              "5",
-              "3",
-              "8",
-              "-16",
-              "18"
-            ]
-          },
-          {
-            "rank": 14,
-            "team": "PEC Zwolle",
-            "short": "PEC",
-            "highlight": false,
-            "values": [
-              "16",
-              "4",
-              "5",
-              "7",
-              "-11",
-              "17"
-            ]
-          },
-          {
-            "rank": 15,
-            "team": "Telstar",
-            "short": "TEL",
-            "highlight": false,
-            "values": [
-              "17",
-              "3",
-              "5",
-              "9",
-              "-11",
-              "14"
-            ]
-          },
-          {
-            "rank": 16,
-            "team": "Sparta Rotterdam",
-            "short": "SPA",
-            "highlight": false,
-            "values": [
-              "15",
-              "3",
-              "4",
-              "8",
-              "-15",
-              "13"
-            ]
-          },
-          {
-            "rank": 17,
-            "team": "ADO Den Haag",
-            "short": "ADO",
-            "highlight": false,
-            "values": [
-              "15",
-              "2",
-              "4",
-              "9",
-              "-13",
-              "10"
-            ]
-          },
-          {
-            "rank": 18,
-            "team": "Willem II",
-            "short": "WIL",
-            "highlight": false,
-            "values": [
-              "17",
-              "1",
-              "5",
-              "11",
-              "-31",
-              "8"
-            ]
-          }
-        ]
-      },
-      "error": null
-    },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-19T04:56:01.240Z",
+      "updatedAt": "2026-12-19T22:56:35.747Z",
       "data": {
         "items": [
           {
@@ -2336,27 +2336,27 @@
             "source": "NOS"
           },
           {
-            "title": "Ajax naar tussenronde Conference League na late nederlaag, Twente profiteert",
-            "url": "https://nos.nl/l/2644431",
-            "date": "2026-12-17T22:15:28.000Z",
-            "source": "NOS"
-          },
-          {
-            "title": "Tiental Ajax verliest in slotfase van Getafe en moet tussenronde Conference League spelen",
-            "url": "https://nos.nl/l/2644430",
-            "date": "2026-12-17T22:00:33.000Z",
-            "source": "NOS"
-          },
-          {
-            "title": "Twente klopt Kairat Almaty en grijpt dankzij nederlaag Ajax ticket achtste finales",
-            "url": "https://nos.nl/l/2644428",
-            "date": "2026-12-17T21:59:12.000Z",
-            "source": "NOS"
-          },
-          {
             "title": "Ajax veroordeeld tot tussenronde Conference League na twee treffers Getafe in slotfase",
             "url": "https://www.parool.nl/ajax/getafe-draait-het-nog-helemaal-om-in-slotfase-en-veroordeelt-ajax-tot-tussenronde~b49ddd089/",
             "date": "2026-12-17T15:43:00.000Z",
+            "source": "Het Parool"
+          },
+          {
+            "title": "Goed nieuws voor Ajax: viertal keert terug voor beslissend duel in Europa",
+            "url": "https://www.parool.nl/ajax/goed-nieuws-voor-ajax-viertal-keert-terug-voor-beslissend-duel-in-europa~b25622bd/",
+            "date": "2026-12-16T12:29:00.000Z",
+            "source": "Het Parool"
+          },
+          {
+            "title": "Ajax snakt naar winterstop na moeizame zege op Cambuur: ‘We zijn niet de beste versie van onszelf’",
+            "url": "https://www.parool.nl/sport/ajax-snakt-naar-winterstop-na-moeizame-zege-op-cambuur-we-zijn-niet-de-beste-versie-van-onszelf~b49d95f3/",
+            "date": "2026-12-14T04:02:00.000Z",
+            "source": "Het Parool"
+          },
+          {
+            "title": "Ajax boekt dankzij invallers benauwde zege op Cambuur en blijft in spoor van koploper PSV",
+            "url": "https://www.parool.nl/ajax/ajax-boekt-dankzij-invallers-benauwde-zege-op-cambuur-en-blijft-in-spoor-van-koploper-psv~b0b788f7/",
+            "date": "2026-12-13T18:32:00.000Z",
             "source": "Het Parool"
           }
         ],
