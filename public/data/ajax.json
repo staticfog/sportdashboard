@@ -941,9 +941,15 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-18T08:01:39.526Z",
+    "updatedAt": "2026-12-19T04:56:01.240Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "Míchel en Cruijff krikten Ajax op tot een voldoende, maar kunnen ze ook doorschakelen naar goed?",
+        "url": "https://www.parool.nl/sport/michel-en-cruijff-krikten-ajax-op-tot-een-voldoende-maar-kunnen-ze-ook-doorschakelen-naar-goed~b90c98a1/",
+        "date": "2026-12-19T02:00:25.000Z",
+        "source": "Het Parool"
+      },
       {
         "title": "Er moet veel verbeterd worden bij Ajax vindt coach Míchel, die boos is op Tolu",
         "url": "https://nos.nl/l/2644456",
@@ -973,110 +979,19 @@
         "url": "https://www.parool.nl/ajax/getafe-draait-het-nog-helemaal-om-in-slotfase-en-veroordeelt-ajax-tot-tussenronde~b49ddd089/",
         "date": "2026-12-17T15:43:00.000Z",
         "source": "Het Parool"
-      },
-      {
-        "title": "Goed nieuws voor Ajax: viertal keert terug voor beslissend duel in Europa",
-        "url": "https://www.parool.nl/ajax/goed-nieuws-voor-ajax-viertal-keert-terug-voor-beslissend-duel-in-europa~b25622bd/",
-        "date": "2026-12-16T12:29:00.000Z",
-        "source": "Het Parool"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "Ajax wint in december in de Eredivisie maar verliest in de Conference League, met een 1-2 thuisnederlaag tegen Getafe op 17 december. In de Eredivisie staat Ajax tweede van 18 met 35 punten, in de Conference League 17e van 36. In het nieuws: Ajax naar de tussenronde van de Conference League.",
-    "hash": "8e1e54ab903c18665374b0144810ed03daa323c3427d447c3162f2566a37dd4c",
-    "generatedAt": "2026-12-18T08:01:39.526Z",
+    "text": "Ajax is in de Eredivisie in goede vorm en staat tweede met 35 punten uit 16 duels. In de Conference League volgden twee nederlagen op rij, waaronder 1-2 tegen Getafe op 17 december. In het nieuws: Ajax moet na die nederlaag de tussenronde van de Conference League spelen.",
+    "hash": "1b7833a734d7895e20cff9e37d9f9c2aca1d97eed47cbb985f26cae9dab8e42a",
+    "generatedAt": "2026-12-19T04:56:01.240Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-18T23:34:47.348Z",
+  "updatedAt": "2026-12-19T04:56:01.240Z",
   "sections": {
-    "games:espn-soccer/uefa.europa.conf-139": {
-      "status": "ok",
-      "updatedAt": "2026-12-18T08:01:39.526Z",
-      "data": [
-        {
-          "id": "espn-401915731",
-          "date": "2026-12-17T20:00:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": true,
-          "opponent": "Getafe",
-          "opponentShort": "GET",
-          "status": "final",
-          "teamScore": 1,
-          "opponentScore": 2,
-          "outcome": "V"
-        },
-        {
-          "id": "espn-401915630",
-          "date": "2026-12-10T20:00:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": false,
-          "opponent": "Sint-Truidense",
-          "opponentShort": "STVV",
-          "status": "final",
-          "teamScore": 0,
-          "opponentScore": 2,
-          "outcome": "V"
-        },
-        {
-          "id": "espn-401915815",
-          "date": "2026-11-26T17:45:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": true,
-          "opponent": "FC Thun",
-          "opponentShort": "THUN",
-          "status": "final",
-          "teamScore": 4,
-          "opponentScore": 0,
-          "outcome": "W"
-        },
-        {
-          "id": "espn-401915829",
-          "date": "2026-11-05T17:45:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": false,
-          "opponent": "FC Midtjylland",
-          "opponentShort": "MID",
-          "status": "final",
-          "teamScore": 6,
-          "opponentScore": 1,
-          "outcome": "W"
-        },
-        {
-          "id": "espn-401915837",
-          "date": "2026-10-22T19:00:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": true,
-          "opponent": "Atalanta",
-          "opponentShort": "ATA",
-          "status": "final",
-          "teamScore": 2,
-          "opponentScore": 0,
-          "outcome": "W"
-        },
-        {
-          "id": "espn-401915861",
-          "date": "2026-10-15T16:45:00.000Z",
-          "timeKnown": true,
-          "competition": "Conference League",
-          "home": false,
-          "opponent": "Hajduk Split",
-          "opponentShort": "HAJ",
-          "status": "final",
-          "teamScore": 1,
-          "opponentScore": 2,
-          "outcome": "V"
-        }
-      ],
-      "error": null
-    },
     "games:espn-soccer/ned.1-139": {
       "status": "ok",
       "updatedAt": "2026-12-14T07:42:07.682Z",
@@ -1522,6 +1437,91 @@
           "teamScore": null,
           "opponentScore": null,
           "outcome": null
+        }
+      ],
+      "error": null
+    },
+    "games:espn-soccer/uefa.europa.conf-139": {
+      "status": "ok",
+      "updatedAt": "2026-12-18T08:01:39.526Z",
+      "data": [
+        {
+          "id": "espn-401915731",
+          "date": "2026-12-17T20:00:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": true,
+          "opponent": "Getafe",
+          "opponentShort": "GET",
+          "status": "final",
+          "teamScore": 1,
+          "opponentScore": 2,
+          "outcome": "V"
+        },
+        {
+          "id": "espn-401915630",
+          "date": "2026-12-10T20:00:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": false,
+          "opponent": "Sint-Truidense",
+          "opponentShort": "STVV",
+          "status": "final",
+          "teamScore": 0,
+          "opponentScore": 2,
+          "outcome": "V"
+        },
+        {
+          "id": "espn-401915815",
+          "date": "2026-11-26T17:45:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": true,
+          "opponent": "FC Thun",
+          "opponentShort": "THUN",
+          "status": "final",
+          "teamScore": 4,
+          "opponentScore": 0,
+          "outcome": "W"
+        },
+        {
+          "id": "espn-401915829",
+          "date": "2026-11-05T17:45:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": false,
+          "opponent": "FC Midtjylland",
+          "opponentShort": "MID",
+          "status": "final",
+          "teamScore": 6,
+          "opponentScore": 1,
+          "outcome": "W"
+        },
+        {
+          "id": "espn-401915837",
+          "date": "2026-10-22T19:00:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": true,
+          "opponent": "Atalanta",
+          "opponentShort": "ATA",
+          "status": "final",
+          "teamScore": 2,
+          "opponentScore": 0,
+          "outcome": "W"
+        },
+        {
+          "id": "espn-401915861",
+          "date": "2026-10-15T16:45:00.000Z",
+          "timeKnown": true,
+          "competition": "Conference League",
+          "home": false,
+          "opponent": "Hajduk Split",
+          "opponentShort": "HAJ",
+          "status": "final",
+          "teamScore": 1,
+          "opponentScore": 2,
+          "outcome": "V"
         }
       ],
       "error": null
@@ -2320,9 +2320,15 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-18T08:01:39.526Z",
+      "updatedAt": "2026-12-19T04:56:01.240Z",
       "data": {
         "items": [
+          {
+            "title": "Míchel en Cruijff krikten Ajax op tot een voldoende, maar kunnen ze ook doorschakelen naar goed?",
+            "url": "https://www.parool.nl/sport/michel-en-cruijff-krikten-ajax-op-tot-een-voldoende-maar-kunnen-ze-ook-doorschakelen-naar-goed~b90c98a1/",
+            "date": "2026-12-19T02:00:25.000Z",
+            "source": "Het Parool"
+          },
           {
             "title": "Er moet veel verbeterd worden bij Ajax vindt coach Míchel, die boos is op Tolu",
             "url": "https://nos.nl/l/2644456",
@@ -2351,12 +2357,6 @@
             "title": "Ajax veroordeeld tot tussenronde Conference League na twee treffers Getafe in slotfase",
             "url": "https://www.parool.nl/ajax/getafe-draait-het-nog-helemaal-om-in-slotfase-en-veroordeelt-ajax-tot-tussenronde~b49ddd089/",
             "date": "2026-12-17T15:43:00.000Z",
-            "source": "Het Parool"
-          },
-          {
-            "title": "Goed nieuws voor Ajax: viertal keert terug voor beslissend duel in Europa",
-            "url": "https://www.parool.nl/ajax/goed-nieuws-voor-ajax-viertal-keert-terug-voor-beslissend-duel-in-europa~b25622bd/",
-            "date": "2026-12-16T12:29:00.000Z",
             "source": "Het Parool"
           }
         ],
