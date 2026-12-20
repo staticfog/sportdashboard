@@ -204,56 +204,56 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-20T01:48:33.643Z",
+    "updatedAt": "2026-12-20T19:15:02.649Z",
     "failedSources": [],
     "items": [
       {
-        "title": "NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games",
-        "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
-        "date": "2026-12-20T01:42:51.000Z",
+        "title": "Eagles' Saquon Barkley suffers another stinger, Joe Milton carted off in loss",
+        "url": "https://www.espn.com/nfl/story/_/id/50832077/eagles-saquon-barkley-game-suffering-stinger",
+        "date": "2026-12-20T12:41:53.000Z",
         "source": "ESPN"
       },
       {
-        "title": "Game Recap: Seahawks 25, Eagles 17",
-        "url": "https://www.philadelphiaeagles.com/news/live-updates-seahawks-vs-eagles-nfl-week-15-2026-jaxon-smith-njigba-joe-milton-sam-darnold-devonta-smith",
-        "date": "2026-12-20T01:42:00.000Z",
-        "source": "philadelphiaeagles.com"
-      },
-      {
-        "title": "Eagles' Saquon Barkley suffers another stinger, exits early in loss to Seahawks",
-        "url": "https://www.espn.com/nfl/story/_/id/50832077/eagles-saquon-barkley-game-suffering-stinger",
-        "date": "2026-12-20T01:14:30.000Z",
+        "title": "Seahawks find 'ways to win,' take 1½-game lead over Rams in NFC wild-card chase",
+        "url": "https://www.espn.com/nfl/story/_/id/50834582/seahawks-bypass-fancy-points-do-enough-outlast-eagles",
+        "date": "2026-12-20T05:06:55.000Z",
         "source": "ESPN"
       },
       {
         "title": "Seahawks bounce back from allowing big plays to beat the Eagles 25-17 and aid their playoff hopes",
         "url": "http://www.espn.com/nfl/recap?gameId=401873125",
-        "date": "2026-12-20T01:01:33.000Z",
+        "date": "2026-12-20T02:46:33.000Z",
         "source": "ESPN"
       },
       {
-        "title": "NFL Week 15 Arrivals: Smith-Njigba rocks leather before Seahawks-Eagles",
-        "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15",
-        "date": "2026-12-20T00:54:55.000Z",
-        "source": "ESPN"
+        "title": "Game Recap: Seahawks 25, Eagles 17",
+        "url": "https://www.philadelphiaeagles.com/news/live-updates-seahawks-vs-eagles-nfl-week-15-2026-jaxon-smith-njigba-joe-milton-sam-darnold-devonta-smith",
+        "date": "2026-12-20T02:29:00.000Z",
+        "source": "philadelphiaeagles.com"
       },
       {
         "title": "Seahawks vs. Eagles Inactives",
         "url": "https://www.philadelphiaeagles.com/news/seahawks-vs-eagles-inactives-injuries-week-15-2026-jeremiah-trotter-jr-dallas-goedert-drew-kendall-jonathan-jones",
         "date": "2026-12-19T20:30:21.000Z",
         "source": "philadelphiaeagles.com"
+      },
+      {
+        "title": "'I love Ted Williams. He meant the world to me': The former Eagles coach taught more than X's and O's",
+        "url": "https://www.philadelphiaeagles.com/news/ted-williams-longest-tenured-coach-eagles-history",
+        "date": "2026-12-19T16:00:00.000Z",
+        "source": "philadelphiaeagles.com"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Eagles verloren hun laatste drie wedstrijden, het laatst op 19 december met 17-25 thuis tegen Seattle. Met 4 zeges en 10 nederlagen staan ze laatste in de NFC East. In het nieuws: Saquon Barkley zou tegen de Seahawks opnieuw een 'stinger' hebben opgelopen en vroegtijdig zijn uitgevallen.",
-    "hash": "08a930acdcec487ce03257002c483c7b22e518edd625677e0ebf705217595004",
-    "generatedAt": "2026-12-20T01:48:33.643Z",
+    "text": "De Eagles verloren drie wedstrijden op rij, met als laatste 17-25 thuis tegen de Seahawks op 19 dec. In de NFC East staan ze laatste (4e van 4) met 4-10. In het nieuws: een kop over een nieuwe stinger bij Saquon Barkley en Joe Milton die van het veld werd gereden.",
+    "hash": "8d1a1ee9bd365a789d61c2e688e740a3fbecbd3a64309051573744f4797372d6",
+    "generatedAt": "2026-12-20T19:15:02.649Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-20T01:48:33.643Z",
+  "updatedAt": "2026-12-20T19:15:02.649Z",
   "sections": {
     "games:espn-football/nfl-21": {
       "status": "ok",
@@ -554,43 +554,43 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-20T01:48:33.643Z",
+      "updatedAt": "2026-12-20T19:15:02.649Z",
       "data": {
         "items": [
           {
-            "title": "NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games",
-            "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
-            "date": "2026-12-20T01:42:51.000Z",
+            "title": "Eagles' Saquon Barkley suffers another stinger, Joe Milton carted off in loss",
+            "url": "https://www.espn.com/nfl/story/_/id/50832077/eagles-saquon-barkley-game-suffering-stinger",
+            "date": "2026-12-20T12:41:53.000Z",
             "source": "ESPN"
           },
           {
-            "title": "Game Recap: Seahawks 25, Eagles 17",
-            "url": "https://www.philadelphiaeagles.com/news/live-updates-seahawks-vs-eagles-nfl-week-15-2026-jaxon-smith-njigba-joe-milton-sam-darnold-devonta-smith",
-            "date": "2026-12-20T01:42:00.000Z",
-            "source": "philadelphiaeagles.com"
-          },
-          {
-            "title": "Eagles' Saquon Barkley suffers another stinger, exits early in loss to Seahawks",
-            "url": "https://www.espn.com/nfl/story/_/id/50832077/eagles-saquon-barkley-game-suffering-stinger",
-            "date": "2026-12-20T01:14:30.000Z",
+            "title": "Seahawks find 'ways to win,' take 1½-game lead over Rams in NFC wild-card chase",
+            "url": "https://www.espn.com/nfl/story/_/id/50834582/seahawks-bypass-fancy-points-do-enough-outlast-eagles",
+            "date": "2026-12-20T05:06:55.000Z",
             "source": "ESPN"
           },
           {
             "title": "Seahawks bounce back from allowing big plays to beat the Eagles 25-17 and aid their playoff hopes",
             "url": "http://www.espn.com/nfl/recap?gameId=401873125",
-            "date": "2026-12-20T01:01:33.000Z",
+            "date": "2026-12-20T02:46:33.000Z",
             "source": "ESPN"
           },
           {
-            "title": "NFL Week 15 Arrivals: Smith-Njigba rocks leather before Seahawks-Eagles",
-            "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15",
-            "date": "2026-12-20T00:54:55.000Z",
-            "source": "ESPN"
+            "title": "Game Recap: Seahawks 25, Eagles 17",
+            "url": "https://www.philadelphiaeagles.com/news/live-updates-seahawks-vs-eagles-nfl-week-15-2026-jaxon-smith-njigba-joe-milton-sam-darnold-devonta-smith",
+            "date": "2026-12-20T02:29:00.000Z",
+            "source": "philadelphiaeagles.com"
           },
           {
             "title": "Seahawks vs. Eagles Inactives",
             "url": "https://www.philadelphiaeagles.com/news/seahawks-vs-eagles-inactives-injuries-week-15-2026-jeremiah-trotter-jr-dallas-goedert-drew-kendall-jonathan-jones",
             "date": "2026-12-19T20:30:21.000Z",
+            "source": "philadelphiaeagles.com"
+          },
+          {
+            "title": "'I love Ted Williams. He meant the world to me': The former Eagles coach taught more than X's and O's",
+            "url": "https://www.philadelphiaeagles.com/news/ted-williams-longest-tenured-coach-eagles-history",
+            "date": "2026-12-19T16:00:00.000Z",
             "source": "philadelphiaeagles.com"
           }
         ],
