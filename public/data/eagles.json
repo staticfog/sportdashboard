@@ -15,9 +15,22 @@
   },
   "results": {
     "status": "ok",
-    "updatedAt": "2026-12-19T22:56:35.747Z",
+    "updatedAt": "2026-12-20T01:48:33.643Z",
     "issues": [],
     "items": [
+      {
+        "id": "espn-401873125",
+        "date": "2026-12-19T22:00:00.000Z",
+        "timeKnown": true,
+        "competition": "NFL",
+        "home": true,
+        "opponent": "Seattle Seahawks",
+        "opponentShort": "SEA",
+        "status": "final",
+        "teamScore": 17,
+        "opponentScore": 25,
+        "outcome": "V"
+      },
       {
         "id": "espn-401873114",
         "date": "2026-12-13T18:00:00.000Z",
@@ -69,40 +82,14 @@
         "teamScore": 19,
         "opponentScore": 16,
         "outcome": "W"
-      },
-      {
-        "id": "espn-401873044",
-        "date": "2026-11-08T18:00:00.000Z",
-        "timeKnown": true,
-        "competition": "NFL",
-        "home": true,
-        "opponent": "New York Giants",
-        "opponentShort": "NYG",
-        "status": "final",
-        "teamScore": 11,
-        "opponentScore": 19,
-        "outcome": "V"
       }
     ]
   },
   "fixtures": {
     "status": "ok",
-    "updatedAt": "2026-12-19T22:56:35.747Z",
+    "updatedAt": "2026-12-20T01:48:33.643Z",
     "issues": [],
     "items": [
-      {
-        "id": "espn-401873125",
-        "date": "2026-12-19T22:00:00.000Z",
-        "timeKnown": true,
-        "competition": "NFL",
-        "home": true,
-        "opponent": "Seattle Seahawks",
-        "opponentShort": "SEA",
-        "status": "live",
-        "teamScore": null,
-        "opponentScore": null,
-        "outcome": null
-      },
       {
         "id": "espn-401873140",
         "date": "2026-12-25T01:15:00.000Z",
@@ -148,7 +135,7 @@
     {
       "label": "Stand",
       "status": "ok",
-      "updatedAt": "2026-12-14T07:42:07.682Z",
+      "updatedAt": "2026-12-20T01:48:33.643Z",
       "table": {
         "name": "NFC East",
         "columns": [
@@ -205,10 +192,10 @@
             "highlight": true,
             "values": [
               "4",
-              "9",
+              "10",
               "0",
-              ".308",
-              "-97"
+              ".286",
+              "-105"
             ]
           }
         ]
@@ -217,25 +204,37 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-19T22:56:35.747Z",
+    "updatedAt": "2026-12-20T01:48:33.643Z",
     "failedSources": [],
     "items": [
       {
-        "title": "Live Updates: Seahawks vs. Eagles",
+        "title": "NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games",
+        "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
+        "date": "2026-12-20T01:42:51.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Game Recap: Seahawks 25, Eagles 17",
         "url": "https://www.philadelphiaeagles.com/news/live-updates-seahawks-vs-eagles-nfl-week-15-2026-jaxon-smith-njigba-joe-milton-sam-darnold-devonta-smith",
-        "date": "2026-12-19T22:52:00.000Z",
+        "date": "2026-12-20T01:42:00.000Z",
         "source": "philadelphiaeagles.com"
       },
       {
-        "title": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
-        "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026",
-        "date": "2026-12-19T22:23:07.000Z",
+        "title": "Eagles' Saquon Barkley suffers another stinger, exits early in loss to Seahawks",
+        "url": "https://www.espn.com/nfl/story/_/id/50832077/eagles-saquon-barkley-game-suffering-stinger",
+        "date": "2026-12-20T01:14:30.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Seahawks bounce back from allowing big plays to beat the Eagles 25-17 and aid their playoff hopes",
+        "url": "http://www.espn.com/nfl/recap?gameId=401873125",
+        "date": "2026-12-20T01:01:33.000Z",
         "source": "ESPN"
       },
       {
         "title": "NFL Week 15 Arrivals: Smith-Njigba rocks leather before Seahawks-Eagles",
         "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15",
-        "date": "2026-12-19T22:17:41.000Z",
+        "date": "2026-12-20T00:54:55.000Z",
         "source": "ESPN"
       },
       {
@@ -243,34 +242,22 @@
         "url": "https://www.philadelphiaeagles.com/news/seahawks-vs-eagles-inactives-injuries-week-15-2026-jeremiah-trotter-jr-dallas-goedert-drew-kendall-jonathan-jones",
         "date": "2026-12-19T20:30:21.000Z",
         "source": "philadelphiaeagles.com"
-      },
-      {
-        "title": "'I love Ted Williams. He meant the world to me': The former Eagles coach taught more than X's and O's",
-        "url": "https://www.philadelphiaeagles.com/news/ted-williams-longest-tenured-coach-eagles-history",
-        "date": "2026-12-19T16:00:00.000Z",
-        "source": "philadelphiaeagles.com"
-      },
-      {
-        "title": "How to bet Seahawks-Eagles: Tips, analysis and our top prop plays",
-        "url": "https://www.espn.com/espn/betting/story/_/id/50820282/nfl-week-15-odds-seahawks-eagles-betting-preview-props",
-        "date": "2026-12-19T13:37:42.000Z",
-        "source": "ESPN"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Eagles verloren hun laatste twee duels, op 13 december kansloos met 0-27 thuis tegen de Colts. Met 4 zeges en 9 nederlagen (puntensaldo -97) staan ze laatste in de NFC East. In het nieuws: een stuk over voormalig Eagles-coach Ted Williams.",
-    "hash": "8bded53c885ddc61480e328a36703bbcc38f94caa85bbe3627706eeefdeb5a54",
-    "generatedAt": "2026-12-19T22:56:35.747Z",
+    "text": "De Eagles verloren hun laatste drie wedstrijden, het laatst op 19 december met 17-25 thuis tegen Seattle. Met 4 zeges en 10 nederlagen staan ze laatste in de NFC East. In het nieuws: Saquon Barkley zou tegen de Seahawks opnieuw een 'stinger' hebben opgelopen en vroegtijdig zijn uitgevallen.",
+    "hash": "08a930acdcec487ce03257002c483c7b22e518edd625677e0ebf705217595004",
+    "generatedAt": "2026-12-20T01:48:33.643Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-19T22:56:35.747Z",
+  "updatedAt": "2026-12-20T01:48:33.643Z",
   "sections": {
     "games:espn-football/nfl-21": {
       "status": "ok",
-      "updatedAt": "2026-12-19T22:56:35.747Z",
+      "updatedAt": "2026-12-20T01:48:33.643Z",
       "data": [
         {
           "id": "espn-401872929",
@@ -449,10 +436,10 @@
           "home": true,
           "opponent": "Seattle Seahawks",
           "opponentShort": "SEA",
-          "status": "live",
-          "teamScore": null,
-          "opponentScore": null,
-          "outcome": null
+          "status": "final",
+          "teamScore": 17,
+          "opponentScore": 25,
+          "outcome": "V"
         },
         {
           "id": "espn-401873140",
@@ -498,7 +485,7 @@
     },
     "standings:espn-football/nfl-21": {
       "status": "ok",
-      "updatedAt": "2026-12-14T07:42:07.682Z",
+      "updatedAt": "2026-12-20T01:48:33.643Z",
       "data": {
         "name": "NFC East",
         "columns": [
@@ -555,10 +542,10 @@
             "highlight": true,
             "values": [
               "4",
-              "9",
+              "10",
               "0",
-              ".308",
-              "-97"
+              ".286",
+              "-105"
             ]
           }
         ]
@@ -567,25 +554,37 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-19T22:56:35.747Z",
+      "updatedAt": "2026-12-20T01:48:33.643Z",
       "data": {
         "items": [
           {
-            "title": "Live Updates: Seahawks vs. Eagles",
+            "title": "NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games",
+            "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
+            "date": "2026-12-20T01:42:51.000Z",
+            "source": "ESPN"
+          },
+          {
+            "title": "Game Recap: Seahawks 25, Eagles 17",
             "url": "https://www.philadelphiaeagles.com/news/live-updates-seahawks-vs-eagles-nfl-week-15-2026-jaxon-smith-njigba-joe-milton-sam-darnold-devonta-smith",
-            "date": "2026-12-19T22:52:00.000Z",
+            "date": "2026-12-20T01:42:00.000Z",
             "source": "philadelphiaeagles.com"
           },
           {
-            "title": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
-            "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026",
-            "date": "2026-12-19T22:23:07.000Z",
+            "title": "Eagles' Saquon Barkley suffers another stinger, exits early in loss to Seahawks",
+            "url": "https://www.espn.com/nfl/story/_/id/50832077/eagles-saquon-barkley-game-suffering-stinger",
+            "date": "2026-12-20T01:14:30.000Z",
+            "source": "ESPN"
+          },
+          {
+            "title": "Seahawks bounce back from allowing big plays to beat the Eagles 25-17 and aid their playoff hopes",
+            "url": "http://www.espn.com/nfl/recap?gameId=401873125",
+            "date": "2026-12-20T01:01:33.000Z",
             "source": "ESPN"
           },
           {
             "title": "NFL Week 15 Arrivals: Smith-Njigba rocks leather before Seahawks-Eagles",
             "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15",
-            "date": "2026-12-19T22:17:41.000Z",
+            "date": "2026-12-20T00:54:55.000Z",
             "source": "ESPN"
           },
           {
@@ -593,18 +592,6 @@
             "url": "https://www.philadelphiaeagles.com/news/seahawks-vs-eagles-inactives-injuries-week-15-2026-jeremiah-trotter-jr-dallas-goedert-drew-kendall-jonathan-jones",
             "date": "2026-12-19T20:30:21.000Z",
             "source": "philadelphiaeagles.com"
-          },
-          {
-            "title": "'I love Ted Williams. He meant the world to me': The former Eagles coach taught more than X's and O's",
-            "url": "https://www.philadelphiaeagles.com/news/ted-williams-longest-tenured-coach-eagles-history",
-            "date": "2026-12-19T16:00:00.000Z",
-            "source": "philadelphiaeagles.com"
-          },
-          {
-            "title": "How to bet Seahawks-Eagles: Tips, analysis and our top prop plays",
-            "url": "https://www.espn.com/espn/betting/story/_/id/50820282/nfl-week-15-odds-seahawks-eagles-betting-preview-props",
-            "date": "2026-12-19T13:37:42.000Z",
-            "source": "ESPN"
           }
         ],
         "failedSources": [],

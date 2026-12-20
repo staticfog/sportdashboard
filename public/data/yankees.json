@@ -177,9 +177,15 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-17T21:07:24.891Z",
+    "updatedAt": "2026-12-20T01:48:33.643Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "The best Minor League promos of 2026 -- one from every organization",
+        "url": "https://www.mlb.com/yankees/news/best-minor-league-promos-from-every-farm-system-in-2026",
+        "date": "2026-12-20T00:45:17.000Z",
+        "source": "MLB.com"
+      },
       {
         "title": "The Yankees' best homegrown Draft picks",
         "url": "https://www.mlb.com/yankees/news/yankees-best-homegrown-draft-picks",
@@ -209,24 +215,18 @@
         "url": "https://www.mlb.com/yankees/news/yankees-acquire-minor-leaguers-evan-estevez-and-jose-trevizo",
         "date": "2026-12-14T04:01:45.000Z",
         "source": "MLB.com"
-      },
-      {
-        "title": "The knuckleballer who helped make Billy Crystal's '61*' a cinematic masterpiece",
-        "url": "https://www.mlb.com/yankees/news/tom-candiotti-and-his-knuckleball-in-billy-crystal-movie-61",
-        "date": "2026-12-14T03:51:39.000Z",
-        "source": "MLB.com"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Yankees zitten buiten het seizoen: na twee zeges op de Boston Red Sox in de Wild Card Series gingen ze in de AL Division Series drie keer onderuit tegen de Tampa Bay Rays. In de AL East staan ze tweede van vijf (93-68). In het nieuws: de Yankees halen Minor Leaguers Estévez en Trevizo binnen.",
-    "hash": "c1757e667cdbb4f5a70228a66f84b4d2a59b978f0132dec1e8dc460fe92d38d1",
-    "generatedAt": "2026-12-17T21:07:24.891Z",
+    "text": "De Yankees zitten buiten het seizoen. Na twee zeges op de Red Sox in de Wild Card Series verloren ze alle drie de duels in de Division Series tegen de Rays. In de AL East werden ze tweede (93-68), 4,5 duels achter de koploper. In het nieuws: de beste zelfopgeleide draftkeuzes van de Yankees.",
+    "hash": "aace5f2f9dc5e61c80d51fa7cff786e4bf83eb4e069a3231df4beea8d6346d88",
+    "generatedAt": "2026-12-20T01:48:33.643Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-17T21:07:24.891Z",
+  "updatedAt": "2026-12-20T01:48:33.643Z",
   "sections": {
     "games:mlb-147": {
       "status": "ok",
@@ -2542,9 +2542,15 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-17T21:07:24.891Z",
+      "updatedAt": "2026-12-20T01:48:33.643Z",
       "data": {
         "items": [
+          {
+            "title": "The best Minor League promos of 2026 -- one from every organization",
+            "url": "https://www.mlb.com/yankees/news/best-minor-league-promos-from-every-farm-system-in-2026",
+            "date": "2026-12-20T00:45:17.000Z",
+            "source": "MLB.com"
+          },
           {
             "title": "The Yankees' best homegrown Draft picks",
             "url": "https://www.mlb.com/yankees/news/yankees-best-homegrown-draft-picks",
@@ -2573,12 +2579,6 @@
             "title": "Yankees acquire Minor Leaguers Estévez and Trevizo",
             "url": "https://www.mlb.com/yankees/news/yankees-acquire-minor-leaguers-evan-estevez-and-jose-trevizo",
             "date": "2026-12-14T04:01:45.000Z",
-            "source": "MLB.com"
-          },
-          {
-            "title": "The knuckleballer who helped make Billy Crystal's '61*' a cinematic masterpiece",
-            "url": "https://www.mlb.com/yankees/news/tom-candiotti-and-his-knuckleball-in-billy-crystal-movie-61",
-            "date": "2026-12-14T03:51:39.000Z",
             "source": "MLB.com"
           }
         ],
