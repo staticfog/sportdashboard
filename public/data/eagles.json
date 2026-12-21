@@ -135,7 +135,7 @@
     {
       "label": "Stand",
       "status": "ok",
-      "updatedAt": "2026-12-20T01:48:33.643Z",
+      "updatedAt": "2026-12-21T14:55:56.862Z",
       "table": {
         "name": "NFC East",
         "columns": [
@@ -152,11 +152,11 @@
             "short": "NYG",
             "highlight": false,
             "values": [
-              "7",
+              "8",
               "5",
               "1",
-              ".577",
-              "-22"
+              ".607",
+              "-14"
             ]
           },
           {
@@ -166,10 +166,10 @@
             "highlight": false,
             "values": [
               "6",
-              "6",
+              "7",
               "1",
-              ".500",
-              "-19"
+              ".464",
+              "-20"
             ]
           },
           {
@@ -179,10 +179,10 @@
             "highlight": false,
             "values": [
               "5",
-              "8",
+              "9",
               "0",
-              ".385",
-              "-2"
+              ".357",
+              "-9"
             ]
           },
           {
@@ -204,25 +204,13 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-20T19:15:02.649Z",
+    "updatedAt": "2026-12-21T14:55:56.862Z",
     "failedSources": [],
     "items": [
       {
-        "title": "Eagles' Saquon Barkley suffers another stinger, Joe Milton carted off in loss",
-        "url": "https://www.espn.com/nfl/story/_/id/50832077/eagles-saquon-barkley-game-suffering-stinger",
-        "date": "2026-12-20T12:41:53.000Z",
-        "source": "ESPN"
-      },
-      {
-        "title": "Seahawks find 'ways to win,' take 1½-game lead over Rams in NFC wild-card chase",
-        "url": "https://www.espn.com/nfl/story/_/id/50834582/seahawks-bypass-fancy-points-do-enough-outlast-eagles",
-        "date": "2026-12-20T05:06:55.000Z",
-        "source": "ESPN"
-      },
-      {
-        "title": "Seahawks bounce back from allowing big plays to beat the Eagles 25-17 and aid their playoff hopes",
-        "url": "http://www.espn.com/nfl/recap?gameId=401873125",
-        "date": "2026-12-20T02:46:33.000Z",
+        "title": "Sources: Eagles' Joe Milton III has high ankle sprain, rest of season in jeopardy",
+        "url": "https://www.espn.com/nfl/story/_/id/50842348/sources-eagles-joe-milton-iii-high-ankle-sprain",
+        "date": "2026-12-21T02:54:47.000Z",
         "source": "ESPN"
       },
       {
@@ -242,18 +230,30 @@
         "url": "https://www.philadelphiaeagles.com/news/ted-williams-longest-tenured-coach-eagles-history",
         "date": "2026-12-19T16:00:00.000Z",
         "source": "philadelphiaeagles.com"
+      },
+      {
+        "title": "Game Preview vs. Seahawks: Six storylines to follow",
+        "url": "https://www.philadelphiaeagles.com/news/game-preview-vs-seahawks-six-storylines-to-follow-eagles-nfl-week-15-2026-jaxon-smith-njigba-jsn-devonta-smith-joe-milton-sam-darnold",
+        "date": "2026-12-19T12:00:00.000Z",
+        "source": "philadelphiaeagles.com"
+      },
+      {
+        "title": "Eagles sign DT Gabe Hall to the active roster ahead of Saturday's game",
+        "url": "https://www.philadelphiaeagles.com/news/eagles-sign-dt-gabe-hall-to-the-active-roster-ahead-of-seahawks-saturday-nfl-week-15-2026",
+        "date": "2026-12-18T21:00:00.000Z",
+        "source": "philadelphiaeagles.com"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Eagles verloren drie wedstrijden op rij, met als laatste 17-25 thuis tegen de Seahawks op 19 dec. In de NFC East staan ze laatste (4e van 4) met 4-10. In het nieuws: een kop over een nieuwe stinger bij Saquon Barkley en Joe Milton die van het veld werd gereden.",
-    "hash": "8d1a1ee9bd365a789d61c2e688e740a3fbecbd3a64309051573744f4797372d6",
-    "generatedAt": "2026-12-20T19:15:02.649Z",
+    "text": "De Eagles verloren hun laatste drie wedstrijden, onder meer met 0-27 thuis tegen de Colts op 13 dec. Met 4 zeges en 10 nederlagen staan ze laatste (4e van 4) in de NFC East. In het nieuws: volgens bronnen van ESPN zou Joe Milton III een hoge enkelverstuiking hebben.",
+    "hash": "e4c89c7e4a5871958eedca8f6b4ad00d9c395043f45271712a11e11a7dc8162a",
+    "generatedAt": "2026-12-21T14:55:56.862Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-20T19:15:02.649Z",
+  "updatedAt": "2026-12-21T14:55:56.862Z",
   "sections": {
     "games:espn-football/nfl-21": {
       "status": "ok",
@@ -485,7 +485,7 @@
     },
     "standings:espn-football/nfl-21": {
       "status": "ok",
-      "updatedAt": "2026-12-20T01:48:33.643Z",
+      "updatedAt": "2026-12-21T14:55:56.862Z",
       "data": {
         "name": "NFC East",
         "columns": [
@@ -502,11 +502,11 @@
             "short": "NYG",
             "highlight": false,
             "values": [
-              "7",
+              "8",
               "5",
               "1",
-              ".577",
-              "-22"
+              ".607",
+              "-14"
             ]
           },
           {
@@ -516,10 +516,10 @@
             "highlight": false,
             "values": [
               "6",
-              "6",
+              "7",
               "1",
-              ".500",
-              "-19"
+              ".464",
+              "-20"
             ]
           },
           {
@@ -529,10 +529,10 @@
             "highlight": false,
             "values": [
               "5",
-              "8",
+              "9",
               "0",
-              ".385",
-              "-2"
+              ".357",
+              "-9"
             ]
           },
           {
@@ -554,25 +554,13 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-20T19:15:02.649Z",
+      "updatedAt": "2026-12-21T14:55:56.862Z",
       "data": {
         "items": [
           {
-            "title": "Eagles' Saquon Barkley suffers another stinger, Joe Milton carted off in loss",
-            "url": "https://www.espn.com/nfl/story/_/id/50832077/eagles-saquon-barkley-game-suffering-stinger",
-            "date": "2026-12-20T12:41:53.000Z",
-            "source": "ESPN"
-          },
-          {
-            "title": "Seahawks find 'ways to win,' take 1½-game lead over Rams in NFC wild-card chase",
-            "url": "https://www.espn.com/nfl/story/_/id/50834582/seahawks-bypass-fancy-points-do-enough-outlast-eagles",
-            "date": "2026-12-20T05:06:55.000Z",
-            "source": "ESPN"
-          },
-          {
-            "title": "Seahawks bounce back from allowing big plays to beat the Eagles 25-17 and aid their playoff hopes",
-            "url": "http://www.espn.com/nfl/recap?gameId=401873125",
-            "date": "2026-12-20T02:46:33.000Z",
+            "title": "Sources: Eagles' Joe Milton III has high ankle sprain, rest of season in jeopardy",
+            "url": "https://www.espn.com/nfl/story/_/id/50842348/sources-eagles-joe-milton-iii-high-ankle-sprain",
+            "date": "2026-12-21T02:54:47.000Z",
             "source": "ESPN"
           },
           {
@@ -591,6 +579,18 @@
             "title": "'I love Ted Williams. He meant the world to me': The former Eagles coach taught more than X's and O's",
             "url": "https://www.philadelphiaeagles.com/news/ted-williams-longest-tenured-coach-eagles-history",
             "date": "2026-12-19T16:00:00.000Z",
+            "source": "philadelphiaeagles.com"
+          },
+          {
+            "title": "Game Preview vs. Seahawks: Six storylines to follow",
+            "url": "https://www.philadelphiaeagles.com/news/game-preview-vs-seahawks-six-storylines-to-follow-eagles-nfl-week-15-2026-jaxon-smith-njigba-jsn-devonta-smith-joe-milton-sam-darnold",
+            "date": "2026-12-19T12:00:00.000Z",
+            "source": "philadelphiaeagles.com"
+          },
+          {
+            "title": "Eagles sign DT Gabe Hall to the active roster ahead of Saturday's game",
+            "url": "https://www.philadelphiaeagles.com/news/eagles-sign-dt-gabe-hall-to-the-active-roster-ahead-of-seahawks-saturday-nfl-week-15-2026",
+            "date": "2026-12-18T21:00:00.000Z",
             "source": "philadelphiaeagles.com"
           }
         ],
