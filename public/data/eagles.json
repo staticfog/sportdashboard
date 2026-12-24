@@ -204,56 +204,56 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-23T07:06:04.552Z",
+    "updatedAt": "2026-12-24T01:21:20.437Z",
     "failedSources": [],
     "items": [
       {
-        "title": "Spadaro: Tanner McKee will start Thursday vs. Texans",
-        "url": "https://www.philadelphiaeagles.com/news/tanner-mckee-will-start-thursday-vs-texans-eagles-qb-jalen-hurts-joe-milton-cole-payton",
-        "date": "2026-12-22T22:00:00.000Z",
-        "source": "philadelphiaeagles.com"
-      },
-      {
-        "title": "Cooper DeJean is giving back to the community for the holidays",
-        "url": "https://www.philadelphiaeagles.com/news/cooper-dejean-is-giving-back-to-the-community-for-the-holidays",
-        "date": "2026-12-22T17:30:00.000Z",
-        "source": "philadelphiaeagles.com"
-      },
-      {
-        "title": "NFL moves Eagles at 49ers kickoff to 4:25 PM",
-        "url": "https://www.philadelphiaeagles.com/news/nfl-moves-eagles-at-49ers-kickoff-to-425pm-2026-week-17",
-        "date": "2026-12-22T16:24:41.000Z",
-        "source": "philadelphiaeagles.com"
-      },
-      {
-        "title": "Eagles to start Tanner McKee at QB vs. Texans with Joe Milton III injured",
-        "url": "https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured",
-        "date": "2026-12-22T15:31:25.000Z",
+        "title": "Eagles host Texans in Christmas Eve matchup of teams eliminated from playoff race",
+        "url": "http://www.espn.com/nfl/preview?gameId=401873140",
+        "date": "2026-12-23T23:35:45.000Z",
         "source": "ESPN"
       },
       {
-        "title": "How to watch, stream, and listen | Texans vs. Eagles",
-        "url": "https://www.philadelphiaeagles.com/news/how-to-watch-stream-and-listen-texans-vs-eagles-nfl-week-16-tanner-mckee-cj-stroud-devonta-smith-nico-collins",
-        "date": "2026-12-22T15:00:00.000Z",
+        "title": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
+        "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir",
+        "date": "2026-12-23T22:33:21.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Eagles place Saquon Barkley, Joe Milton, and Byron Young on Injured Reserve",
+        "url": "https://www.philadelphiaeagles.com/news/eagles-place-saquon-barkley-joe-milton-and-byron-young-on-injured-reserve-aj-dillon-keyshawn-james-newby-zion-wilson",
+        "date": "2026-12-23T21:45:00.000Z",
         "source": "philadelphiaeagles.com"
       },
       {
         "title": "Texans vs. Eagles Injury Report",
         "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve",
-        "date": "2026-12-22T00:47:00.000Z",
+        "date": "2026-12-23T21:02:00.000Z",
+        "source": "philadelphiaeagles.com"
+      },
+      {
+        "title": "Sources: Eagles QB Joe Milton's season over due to high ankle sprain",
+        "url": "https://www.espn.com/nfl/story/_/id/50867307/eagles-qb-joe-milton-season-due-ankle-injury",
+        "date": "2026-12-23T18:55:55.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Eagles players deliver a holiday season full of surprises",
+        "url": "https://www.philadelphiaeagles.com/news/eagles-players-deliver-a-holiday-season-full-of-surprises-community-christmas-eve-thursday-night-football-saquon-barkley-braden-mann-cooper-dejean-jalyx-hunt",
+        "date": "2026-12-23T15:30:00.000Z",
         "source": "philadelphiaeagles.com"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Eagles verloren hun laatste drie wedstrijden, met als dieptepunt een 0-27 thuisnederlaag tegen de Colts op 13 december. Met 4 zeges en 10 nederlagen staan ze laatste in de NFC East. In het nieuws: Tanner McKee zou als quarterback starten tegen de Texans, omdat Joe Milton III geblesseerd is.",
-    "hash": "34e9d304b6ba794c478d0f6692906cfbb03d31c4ad3cfeb7a45189e20f3c488b",
-    "generatedAt": "2026-12-23T07:06:04.552Z",
+    "text": "De Philadelphia Eagles verloren hun laatste drie wedstrijden, met als dieptepunt 0-27 thuis tegen de Colts op 13 december. Met 4 zeges en 10 nederlagen staan ze laatste (4e van 4) in de NFC East, met een puntensaldo van -105. In het nieuws: de Eagles plaatsen Saquon Barkley, Joe Milton en Byron Young op de Injured Reserve-lijst.",
+    "hash": "965136afb2a414a4f6b987368a3eed1d64dfa45f844ed5500ed345fe165d3f57",
+    "generatedAt": "2026-12-24T01:21:20.437Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-23T07:06:04.552Z",
+  "updatedAt": "2026-12-24T01:21:20.437Z",
   "sections": {
     "games:espn-football/nfl-21": {
       "status": "ok",
@@ -554,43 +554,43 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-23T07:06:04.552Z",
+      "updatedAt": "2026-12-24T01:21:20.437Z",
       "data": {
         "items": [
           {
-            "title": "Spadaro: Tanner McKee will start Thursday vs. Texans",
-            "url": "https://www.philadelphiaeagles.com/news/tanner-mckee-will-start-thursday-vs-texans-eagles-qb-jalen-hurts-joe-milton-cole-payton",
-            "date": "2026-12-22T22:00:00.000Z",
-            "source": "philadelphiaeagles.com"
-          },
-          {
-            "title": "Cooper DeJean is giving back to the community for the holidays",
-            "url": "https://www.philadelphiaeagles.com/news/cooper-dejean-is-giving-back-to-the-community-for-the-holidays",
-            "date": "2026-12-22T17:30:00.000Z",
-            "source": "philadelphiaeagles.com"
-          },
-          {
-            "title": "NFL moves Eagles at 49ers kickoff to 4:25 PM",
-            "url": "https://www.philadelphiaeagles.com/news/nfl-moves-eagles-at-49ers-kickoff-to-425pm-2026-week-17",
-            "date": "2026-12-22T16:24:41.000Z",
-            "source": "philadelphiaeagles.com"
-          },
-          {
-            "title": "Eagles to start Tanner McKee at QB vs. Texans with Joe Milton III injured",
-            "url": "https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured",
-            "date": "2026-12-22T15:31:25.000Z",
+            "title": "Eagles host Texans in Christmas Eve matchup of teams eliminated from playoff race",
+            "url": "http://www.espn.com/nfl/preview?gameId=401873140",
+            "date": "2026-12-23T23:35:45.000Z",
             "source": "ESPN"
           },
           {
-            "title": "How to watch, stream, and listen | Texans vs. Eagles",
-            "url": "https://www.philadelphiaeagles.com/news/how-to-watch-stream-and-listen-texans-vs-eagles-nfl-week-16-tanner-mckee-cj-stroud-devonta-smith-nico-collins",
-            "date": "2026-12-22T15:00:00.000Z",
+            "title": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
+            "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir",
+            "date": "2026-12-23T22:33:21.000Z",
+            "source": "ESPN"
+          },
+          {
+            "title": "Eagles place Saquon Barkley, Joe Milton, and Byron Young on Injured Reserve",
+            "url": "https://www.philadelphiaeagles.com/news/eagles-place-saquon-barkley-joe-milton-and-byron-young-on-injured-reserve-aj-dillon-keyshawn-james-newby-zion-wilson",
+            "date": "2026-12-23T21:45:00.000Z",
             "source": "philadelphiaeagles.com"
           },
           {
             "title": "Texans vs. Eagles Injury Report",
             "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve",
-            "date": "2026-12-22T00:47:00.000Z",
+            "date": "2026-12-23T21:02:00.000Z",
+            "source": "philadelphiaeagles.com"
+          },
+          {
+            "title": "Sources: Eagles QB Joe Milton's season over due to high ankle sprain",
+            "url": "https://www.espn.com/nfl/story/_/id/50867307/eagles-qb-joe-milton-season-due-ankle-injury",
+            "date": "2026-12-23T18:55:55.000Z",
+            "source": "ESPN"
+          },
+          {
+            "title": "Eagles players deliver a holiday season full of surprises",
+            "url": "https://www.philadelphiaeagles.com/news/eagles-players-deliver-a-holiday-season-full-of-surprises-community-christmas-eve-thursday-night-football-saquon-barkley-braden-mann-cooper-dejean-jalyx-hunt",
+            "date": "2026-12-23T15:30:00.000Z",
             "source": "philadelphiaeagles.com"
           }
         ],
