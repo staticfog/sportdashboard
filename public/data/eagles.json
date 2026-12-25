@@ -15,9 +15,22 @@
   },
   "results": {
     "status": "ok",
-    "updatedAt": "2026-12-25T02:25:22.911Z",
+    "updatedAt": "2026-12-25T17:38:43.812Z",
     "issues": [],
     "items": [
+      {
+        "id": "espn-401873140",
+        "date": "2026-12-25T01:15:00.000Z",
+        "timeKnown": true,
+        "competition": "NFL",
+        "home": true,
+        "opponent": "Houston Texans",
+        "opponentShort": "HOU",
+        "status": "final",
+        "teamScore": 13,
+        "opponentScore": 17,
+        "outcome": "V"
+      },
       {
         "id": "espn-401873125",
         "date": "2026-12-19T22:00:00.000Z",
@@ -69,40 +82,14 @@
         "teamScore": 39,
         "opponentScore": 38,
         "outcome": "W"
-      },
-      {
-        "id": "espn-401873076",
-        "date": "2026-11-22T18:00:00.000Z",
-        "timeKnown": true,
-        "competition": "NFL",
-        "home": true,
-        "opponent": "Pittsburgh Steelers",
-        "opponentShort": "PIT",
-        "status": "final",
-        "teamScore": 19,
-        "opponentScore": 16,
-        "outcome": "W"
       }
     ]
   },
   "fixtures": {
     "status": "ok",
-    "updatedAt": "2026-12-25T02:25:22.911Z",
+    "updatedAt": "2026-12-25T17:38:43.812Z",
     "issues": [],
     "items": [
-      {
-        "id": "espn-401873140",
-        "date": "2026-12-25T01:15:00.000Z",
-        "timeKnown": true,
-        "competition": "NFL",
-        "home": true,
-        "opponent": "Houston Texans",
-        "opponentShort": "HOU",
-        "status": "live",
-        "teamScore": null,
-        "opponentScore": null,
-        "outcome": null
-      },
       {
         "id": "espn-401873170",
         "date": "2027-01-03T21:25:00.000Z",
@@ -135,7 +122,7 @@
     {
       "label": "Stand",
       "status": "ok",
-      "updatedAt": "2026-12-21T14:55:56.862Z",
+      "updatedAt": "2026-12-25T17:38:43.812Z",
       "table": {
         "name": "NFC East",
         "columns": [
@@ -192,10 +179,10 @@
             "highlight": true,
             "values": [
               "4",
-              "10",
+              "11",
               "0",
-              ".286",
-              "-105"
+              ".267",
+              "-109"
             ]
           }
         ]
@@ -204,25 +191,37 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-25T02:25:22.911Z",
+    "updatedAt": "2026-12-25T17:38:43.812Z",
     "failedSources": [],
     "items": [
       {
-        "title": "Eagles LB Jeremiah Trotter carted off with knee injury, ruled out vs. Texans",
-        "url": "https://www.espn.com/nfl/story/_/id/50876393/eagles-lb-jeremiah-trotter-carted-knee-injury-vs-texans",
-        "date": "2026-12-25T02:23:51.000Z",
+        "title": "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale",
+        "url": "https://www.espn.com/nfl/story/_/id/50877228/zach-ertz-gets-no-targets-stays-one-catch-shy-eagles-mark",
+        "date": "2026-12-25T15:58:08.000Z",
         "source": "ESPN"
       },
       {
-        "title": "Live Updates: Texans vs. Eagles",
-        "url": "https://www.philadelphiaeagles.com/news/live-updates-texans-vs-eagles-nfl-week-16-2026-thursday-night-football-christmas-eve",
-        "date": "2026-12-25T02:22:00.000Z",
+        "title": "Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly",
+        "url": "http://www.espn.com/nfl/recap?gameId=401873140",
+        "date": "2026-12-25T05:58:32.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Texans score late to beat Eagles in sloppy Christmas Eve game",
+        "url": "https://www.espn.com/nfl/story/_/id/50874851/2026-nfl-philadelphia-eagles-houston-texans-christmas-eve",
+        "date": "2026-12-25T05:29:47.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Game Recap: Texans 17, Eagles 13",
+        "url": "https://www.philadelphiaeagles.com/news/game-recap-texans-vs-eagles-nfl-week-16-2026-thursday-night-football-christmas-eve",
+        "date": "2026-12-25T05:29:00.000Z",
         "source": "philadelphiaeagles.com"
       },
       {
-        "title": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-        "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
-        "date": "2026-12-25T01:41:58.000Z",
+        "title": "Eagles LB Jeremiah Trotter Jr. carted off with knee injury, ruled out vs. Texans",
+        "url": "https://www.espn.com/nfl/story/_/id/50876393/eagles-lb-jeremiah-trotter-carted-knee-injury-vs-texans",
+        "date": "2026-12-25T02:48:31.000Z",
         "source": "ESPN"
       },
       {
@@ -230,34 +229,22 @@
         "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-inactives-nfl-week-16-thursday-night-football-christmas-eve-saquon-barkley-nolan-smith-joe-milton",
         "date": "2026-12-24T23:44:00.000Z",
         "source": "philadelphiaeagles.com"
-      },
-      {
-        "title": "Eagles elevate Erik Ezukanma and Carson Steele for Texans game",
-        "url": "https://www.philadelphiaeagles.com/news/eagles-elevate-erik-ezukanma-carson-steele-for-texans-game-2026-nfl-week-16-kelly-green",
-        "date": "2026-12-24T21:00:00.000Z",
-        "source": "philadelphiaeagles.com"
-      },
-      {
-        "title": "Best bets for Texans-Eagles on Christmas Eve: Tips, analysis and prop plays",
-        "url": "https://www.espn.com/espn/betting/story/_/id/50444161/nfl-week-16-odds-texans-eagles-betting-preview-props",
-        "date": "2026-12-24T16:29:32.000Z",
-        "source": "ESPN"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Eagles verloren hun laatste drie wedstrijden, waaronder een 0-27 thuisnederlaag tegen de Colts op 13 december. Met 4 zeges en 10 nederlagen (saldo -105) staan ze laatste in de NFC East. In het nieuws: linebacker Jeremiah Trotter met een knieblessure van het veld gereden.",
-    "hash": "dbf7d766b6815d1ff06212ce0611448f9cddb2c3b2cbd557f355277ad6456379",
-    "generatedAt": "2026-12-25T02:25:22.911Z",
+    "text": "De Philadelphia Eagles verloren vier wedstrijden op rij, het laatst op 25 december met 13-17 thuis tegen de Houston Texans. Met 4 zeges en 11 nederlagen staan ze laatste in de NFC East. In het nieuws: linebacker Jeremiah Trotter Jr. zou met een knieblessure van het veld zijn gereden.",
+    "hash": "675c2f6b4b1a076497f86cea075db0bc59407de717cd74f4bf26a5e365b89f15",
+    "generatedAt": "2026-12-25T17:38:43.812Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-25T02:25:22.911Z",
+  "updatedAt": "2026-12-25T17:38:43.812Z",
   "sections": {
     "games:espn-football/nfl-21": {
       "status": "ok",
-      "updatedAt": "2026-12-25T02:25:22.911Z",
+      "updatedAt": "2026-12-25T17:38:43.812Z",
       "data": [
         {
           "id": "espn-401872929",
@@ -449,10 +436,10 @@
           "home": true,
           "opponent": "Houston Texans",
           "opponentShort": "HOU",
-          "status": "live",
-          "teamScore": null,
-          "opponentScore": null,
-          "outcome": null
+          "status": "final",
+          "teamScore": 13,
+          "opponentScore": 17,
+          "outcome": "V"
         },
         {
           "id": "espn-401873170",
@@ -485,7 +472,7 @@
     },
     "standings:espn-football/nfl-21": {
       "status": "ok",
-      "updatedAt": "2026-12-21T14:55:56.862Z",
+      "updatedAt": "2026-12-25T17:38:43.812Z",
       "data": {
         "name": "NFC East",
         "columns": [
@@ -542,10 +529,10 @@
             "highlight": true,
             "values": [
               "4",
-              "10",
+              "11",
               "0",
-              ".286",
-              "-105"
+              ".267",
+              "-109"
             ]
           }
         ]
@@ -554,25 +541,37 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-25T02:25:22.911Z",
+      "updatedAt": "2026-12-25T17:38:43.812Z",
       "data": {
         "items": [
           {
-            "title": "Eagles LB Jeremiah Trotter carted off with knee injury, ruled out vs. Texans",
-            "url": "https://www.espn.com/nfl/story/_/id/50876393/eagles-lb-jeremiah-trotter-carted-knee-injury-vs-texans",
-            "date": "2026-12-25T02:23:51.000Z",
+            "title": "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale",
+            "url": "https://www.espn.com/nfl/story/_/id/50877228/zach-ertz-gets-no-targets-stays-one-catch-shy-eagles-mark",
+            "date": "2026-12-25T15:58:08.000Z",
             "source": "ESPN"
           },
           {
-            "title": "Live Updates: Texans vs. Eagles",
-            "url": "https://www.philadelphiaeagles.com/news/live-updates-texans-vs-eagles-nfl-week-16-2026-thursday-night-football-christmas-eve",
-            "date": "2026-12-25T02:22:00.000Z",
+            "title": "Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly",
+            "url": "http://www.espn.com/nfl/recap?gameId=401873140",
+            "date": "2026-12-25T05:58:32.000Z",
+            "source": "ESPN"
+          },
+          {
+            "title": "Texans score late to beat Eagles in sloppy Christmas Eve game",
+            "url": "https://www.espn.com/nfl/story/_/id/50874851/2026-nfl-philadelphia-eagles-houston-texans-christmas-eve",
+            "date": "2026-12-25T05:29:47.000Z",
+            "source": "ESPN"
+          },
+          {
+            "title": "Game Recap: Texans 17, Eagles 13",
+            "url": "https://www.philadelphiaeagles.com/news/game-recap-texans-vs-eagles-nfl-week-16-2026-thursday-night-football-christmas-eve",
+            "date": "2026-12-25T05:29:00.000Z",
             "source": "philadelphiaeagles.com"
           },
           {
-            "title": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-            "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
-            "date": "2026-12-25T01:41:58.000Z",
+            "title": "Eagles LB Jeremiah Trotter Jr. carted off with knee injury, ruled out vs. Texans",
+            "url": "https://www.espn.com/nfl/story/_/id/50876393/eagles-lb-jeremiah-trotter-carted-knee-injury-vs-texans",
+            "date": "2026-12-25T02:48:31.000Z",
             "source": "ESPN"
           },
           {
@@ -580,18 +579,6 @@
             "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-inactives-nfl-week-16-thursday-night-football-christmas-eve-saquon-barkley-nolan-smith-joe-milton",
             "date": "2026-12-24T23:44:00.000Z",
             "source": "philadelphiaeagles.com"
-          },
-          {
-            "title": "Eagles elevate Erik Ezukanma and Carson Steele for Texans game",
-            "url": "https://www.philadelphiaeagles.com/news/eagles-elevate-erik-ezukanma-carson-steele-for-texans-game-2026-nfl-week-16-kelly-green",
-            "date": "2026-12-24T21:00:00.000Z",
-            "source": "philadelphiaeagles.com"
-          },
-          {
-            "title": "Best bets for Texans-Eagles on Christmas Eve: Tips, analysis and prop plays",
-            "url": "https://www.espn.com/espn/betting/story/_/id/50444161/nfl-week-16-odds-texans-eagles-betting-preview-props",
-            "date": "2026-12-24T16:29:32.000Z",
-            "source": "ESPN"
           }
         ],
         "failedSources": [],
