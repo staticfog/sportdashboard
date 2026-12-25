@@ -15,7 +15,7 @@
   },
   "results": {
     "status": "ok",
-    "updatedAt": "2026-12-23T07:06:04.552Z",
+    "updatedAt": "2026-12-25T02:25:22.911Z",
     "issues": [],
     "items": [
       {
@@ -87,7 +87,7 @@
   },
   "fixtures": {
     "status": "ok",
-    "updatedAt": "2026-12-23T07:06:04.552Z",
+    "updatedAt": "2026-12-25T02:25:22.911Z",
     "issues": [],
     "items": [
       {
@@ -98,7 +98,7 @@
         "home": true,
         "opponent": "Houston Texans",
         "opponentShort": "HOU",
-        "status": "scheduled",
+        "status": "live",
         "teamScore": null,
         "opponentScore": null,
         "outcome": null
@@ -204,60 +204,60 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-24T01:21:20.437Z",
+    "updatedAt": "2026-12-25T02:25:22.911Z",
     "failedSources": [],
     "items": [
       {
-        "title": "Eagles host Texans in Christmas Eve matchup of teams eliminated from playoff race",
-        "url": "http://www.espn.com/nfl/preview?gameId=401873140",
-        "date": "2026-12-23T23:35:45.000Z",
+        "title": "Eagles LB Jeremiah Trotter carted off with knee injury, ruled out vs. Texans",
+        "url": "https://www.espn.com/nfl/story/_/id/50876393/eagles-lb-jeremiah-trotter-carted-knee-injury-vs-texans",
+        "date": "2026-12-25T02:23:51.000Z",
         "source": "ESPN"
       },
       {
-        "title": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
-        "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir",
-        "date": "2026-12-23T22:33:21.000Z",
+        "title": "Live Updates: Texans vs. Eagles",
+        "url": "https://www.philadelphiaeagles.com/news/live-updates-texans-vs-eagles-nfl-week-16-2026-thursday-night-football-christmas-eve",
+        "date": "2026-12-25T02:22:00.000Z",
+        "source": "philadelphiaeagles.com"
+      },
+      {
+        "title": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
+        "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
+        "date": "2026-12-25T01:41:58.000Z",
         "source": "ESPN"
       },
       {
-        "title": "Eagles place Saquon Barkley, Joe Milton, and Byron Young on Injured Reserve",
-        "url": "https://www.philadelphiaeagles.com/news/eagles-place-saquon-barkley-joe-milton-and-byron-young-on-injured-reserve-aj-dillon-keyshawn-james-newby-zion-wilson",
-        "date": "2026-12-23T21:45:00.000Z",
+        "title": "Texans vs. Eagles Inactives",
+        "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-inactives-nfl-week-16-thursday-night-football-christmas-eve-saquon-barkley-nolan-smith-joe-milton",
+        "date": "2026-12-24T23:44:00.000Z",
         "source": "philadelphiaeagles.com"
       },
       {
-        "title": "Texans vs. Eagles Injury Report",
-        "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve",
-        "date": "2026-12-23T21:02:00.000Z",
+        "title": "Eagles elevate Erik Ezukanma and Carson Steele for Texans game",
+        "url": "https://www.philadelphiaeagles.com/news/eagles-elevate-erik-ezukanma-carson-steele-for-texans-game-2026-nfl-week-16-kelly-green",
+        "date": "2026-12-24T21:00:00.000Z",
         "source": "philadelphiaeagles.com"
       },
       {
-        "title": "Sources: Eagles QB Joe Milton's season over due to high ankle sprain",
-        "url": "https://www.espn.com/nfl/story/_/id/50867307/eagles-qb-joe-milton-season-due-ankle-injury",
-        "date": "2026-12-23T18:55:55.000Z",
+        "title": "Best bets for Texans-Eagles on Christmas Eve: Tips, analysis and prop plays",
+        "url": "https://www.espn.com/espn/betting/story/_/id/50444161/nfl-week-16-odds-texans-eagles-betting-preview-props",
+        "date": "2026-12-24T16:29:32.000Z",
         "source": "ESPN"
-      },
-      {
-        "title": "Eagles players deliver a holiday season full of surprises",
-        "url": "https://www.philadelphiaeagles.com/news/eagles-players-deliver-a-holiday-season-full-of-surprises-community-christmas-eve-thursday-night-football-saquon-barkley-braden-mann-cooper-dejean-jalyx-hunt",
-        "date": "2026-12-23T15:30:00.000Z",
-        "source": "philadelphiaeagles.com"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Philadelphia Eagles verloren hun laatste drie wedstrijden, met als dieptepunt 0-27 thuis tegen de Colts op 13 december. Met 4 zeges en 10 nederlagen staan ze laatste (4e van 4) in de NFC East, met een puntensaldo van -105. In het nieuws: de Eagles plaatsen Saquon Barkley, Joe Milton en Byron Young op de Injured Reserve-lijst.",
-    "hash": "965136afb2a414a4f6b987368a3eed1d64dfa45f844ed5500ed345fe165d3f57",
-    "generatedAt": "2026-12-24T01:21:20.437Z",
+    "text": "De Eagles verloren hun laatste drie wedstrijden, waaronder een 0-27 thuisnederlaag tegen de Colts op 13 december. Met 4 zeges en 10 nederlagen (saldo -105) staan ze laatste in de NFC East. In het nieuws: linebacker Jeremiah Trotter met een knieblessure van het veld gereden.",
+    "hash": "dbf7d766b6815d1ff06212ce0611448f9cddb2c3b2cbd557f355277ad6456379",
+    "generatedAt": "2026-12-25T02:25:22.911Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-24T01:21:20.437Z",
+  "updatedAt": "2026-12-25T02:25:22.911Z",
   "sections": {
     "games:espn-football/nfl-21": {
       "status": "ok",
-      "updatedAt": "2026-12-23T07:06:04.552Z",
+      "updatedAt": "2026-12-25T02:25:22.911Z",
       "data": [
         {
           "id": "espn-401872929",
@@ -449,7 +449,7 @@
           "home": true,
           "opponent": "Houston Texans",
           "opponentShort": "HOU",
-          "status": "scheduled",
+          "status": "live",
           "teamScore": null,
           "opponentScore": null,
           "outcome": null
@@ -554,44 +554,44 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-24T01:21:20.437Z",
+      "updatedAt": "2026-12-25T02:25:22.911Z",
       "data": {
         "items": [
           {
-            "title": "Eagles host Texans in Christmas Eve matchup of teams eliminated from playoff race",
-            "url": "http://www.espn.com/nfl/preview?gameId=401873140",
-            "date": "2026-12-23T23:35:45.000Z",
+            "title": "Eagles LB Jeremiah Trotter carted off with knee injury, ruled out vs. Texans",
+            "url": "https://www.espn.com/nfl/story/_/id/50876393/eagles-lb-jeremiah-trotter-carted-knee-injury-vs-texans",
+            "date": "2026-12-25T02:23:51.000Z",
             "source": "ESPN"
           },
           {
-            "title": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
-            "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir",
-            "date": "2026-12-23T22:33:21.000Z",
+            "title": "Live Updates: Texans vs. Eagles",
+            "url": "https://www.philadelphiaeagles.com/news/live-updates-texans-vs-eagles-nfl-week-16-2026-thursday-night-football-christmas-eve",
+            "date": "2026-12-25T02:22:00.000Z",
+            "source": "philadelphiaeagles.com"
+          },
+          {
+            "title": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
+            "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
+            "date": "2026-12-25T01:41:58.000Z",
             "source": "ESPN"
           },
           {
-            "title": "Eagles place Saquon Barkley, Joe Milton, and Byron Young on Injured Reserve",
-            "url": "https://www.philadelphiaeagles.com/news/eagles-place-saquon-barkley-joe-milton-and-byron-young-on-injured-reserve-aj-dillon-keyshawn-james-newby-zion-wilson",
-            "date": "2026-12-23T21:45:00.000Z",
+            "title": "Texans vs. Eagles Inactives",
+            "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-inactives-nfl-week-16-thursday-night-football-christmas-eve-saquon-barkley-nolan-smith-joe-milton",
+            "date": "2026-12-24T23:44:00.000Z",
             "source": "philadelphiaeagles.com"
           },
           {
-            "title": "Texans vs. Eagles Injury Report",
-            "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve",
-            "date": "2026-12-23T21:02:00.000Z",
+            "title": "Eagles elevate Erik Ezukanma and Carson Steele for Texans game",
+            "url": "https://www.philadelphiaeagles.com/news/eagles-elevate-erik-ezukanma-carson-steele-for-texans-game-2026-nfl-week-16-kelly-green",
+            "date": "2026-12-24T21:00:00.000Z",
             "source": "philadelphiaeagles.com"
           },
           {
-            "title": "Sources: Eagles QB Joe Milton's season over due to high ankle sprain",
-            "url": "https://www.espn.com/nfl/story/_/id/50867307/eagles-qb-joe-milton-season-due-ankle-injury",
-            "date": "2026-12-23T18:55:55.000Z",
+            "title": "Best bets for Texans-Eagles on Christmas Eve: Tips, analysis and prop plays",
+            "url": "https://www.espn.com/espn/betting/story/_/id/50444161/nfl-week-16-odds-texans-eagles-betting-preview-props",
+            "date": "2026-12-24T16:29:32.000Z",
             "source": "ESPN"
-          },
-          {
-            "title": "Eagles players deliver a holiday season full of surprises",
-            "url": "https://www.philadelphiaeagles.com/news/eagles-players-deliver-a-holiday-season-full-of-surprises-community-christmas-eve-thursday-night-football-saquon-barkley-braden-mann-cooper-dejean-jalyx-hunt",
-            "date": "2026-12-23T15:30:00.000Z",
-            "source": "philadelphiaeagles.com"
           }
         ],
         "failedSources": [],

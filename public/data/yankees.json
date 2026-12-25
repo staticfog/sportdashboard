@@ -177,9 +177,15 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-24T01:21:20.437Z",
+    "updatedAt": "2026-12-25T02:25:22.911Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "Every Yankees no-hitter in history",
+        "url": "https://www.mlb.com/yankees/news/yankees-no-hitters",
+        "date": "2026-12-24T14:45:00.000Z",
+        "source": "MLB.com"
+      },
       {
         "title": "Bobby Shantz, oldest living former MVP & WS champ, dies at 101",
         "url": "https://www.mlb.com/yankees/news/bobby-shantz-dies-at-101",
@@ -209,24 +215,18 @@
         "url": "https://www.espn.com/mlb/story/_/id/50819219/mlb-lockout-angels-phillies-yankees-dodgers",
         "date": "2026-12-21T15:11:47.000Z",
         "source": "ESPN"
-      },
-      {
-        "title": "Ranking the top playoff heroes on the 2027 Hall of Fame ballot",
-        "url": "https://www.mlb.com/yankees/news/top-playoff-performers-on-2027-mlb-hall-of-fame-ballot",
-        "date": "2026-12-21T02:46:25.000Z",
-        "source": "MLB.com"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Yankees zitten buiten het seizoen. Na winst in de Wild Card Series tegen de Boston Red Sox (2-0) werden ze in de AL Division Series met 3-0 uitgeschakeld door de Tampa Bay Rays. In de AL East eindigden ze als tweede (93-68). In het nieuws: hoe de leiding van de Yankees de lockout doorbrengt.",
-    "hash": "d2f3430dc9aee7acd8445fc7b087340da110ec874a61ed718e9ddd9b3b3a34f0",
-    "generatedAt": "2026-12-24T01:21:20.437Z",
+    "text": "Buiten het seizoen: na twee ruime zeges op de Boston Red Sox in de Wild Card Series verloren de Yankees drie keer van de Tampa Bay Rays in de AL Division Series. In de AL East werden ze 2e van 5 (93-68), 4,5 achter. In het nieuws: een top 5 van Yankees-tweedehonkmannen.",
+    "hash": "3e9a09320e15e3738610ddec542e8d86283298104f72c96db288af1fd0a57bc5",
+    "generatedAt": "2026-12-25T02:25:22.911Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-24T01:21:20.437Z",
+  "updatedAt": "2026-12-25T02:25:22.911Z",
   "sections": {
     "games:mlb-147": {
       "status": "ok",
@@ -2542,9 +2542,15 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-24T01:21:20.437Z",
+      "updatedAt": "2026-12-25T02:25:22.911Z",
       "data": {
         "items": [
+          {
+            "title": "Every Yankees no-hitter in history",
+            "url": "https://www.mlb.com/yankees/news/yankees-no-hitters",
+            "date": "2026-12-24T14:45:00.000Z",
+            "source": "MLB.com"
+          },
           {
             "title": "Bobby Shantz, oldest living former MVP & WS champ, dies at 101",
             "url": "https://www.mlb.com/yankees/news/bobby-shantz-dies-at-101",
@@ -2574,12 +2580,6 @@
             "url": "https://www.espn.com/mlb/story/_/id/50819219/mlb-lockout-angels-phillies-yankees-dodgers",
             "date": "2026-12-21T15:11:47.000Z",
             "source": "ESPN"
-          },
-          {
-            "title": "Ranking the top playoff heroes on the 2027 Hall of Fame ballot",
-            "url": "https://www.mlb.com/yankees/news/top-playoff-performers-on-2027-mlb-hall-of-fame-ballot",
-            "date": "2026-12-21T02:46:25.000Z",
-            "source": "MLB.com"
           }
         ],
         "failedSources": [],

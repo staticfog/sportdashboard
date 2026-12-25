@@ -15,9 +15,22 @@
   },
   "results": {
     "status": "ok",
-    "updatedAt": "2026-12-24T01:21:20.437Z",
+    "updatedAt": "2026-12-25T02:25:22.911Z",
     "issues": [],
     "items": [
+      {
+        "id": "espn-401910178",
+        "date": "2026-12-24T00:30:00.000Z",
+        "timeKnown": true,
+        "competition": "NBA",
+        "home": true,
+        "opponent": "Utah Jazz",
+        "opponentShort": "UTAH",
+        "status": "final",
+        "teamScore": 114,
+        "opponentScore": 127,
+        "outcome": "V"
+      },
       {
         "id": "espn-401910160",
         "date": "2026-12-22T00:00:00.000Z",
@@ -69,40 +82,14 @@
         "teamScore": 113,
         "opponentScore": 107,
         "outcome": "W"
-      },
-      {
-        "id": "espn-401910094",
-        "date": "2026-12-13T01:30:00.000Z",
-        "timeKnown": true,
-        "competition": "NBA",
-        "home": false,
-        "opponent": "Miami Heat",
-        "opponentShort": "MIA",
-        "status": "final",
-        "teamScore": 98,
-        "opponentScore": 104,
-        "outcome": "V"
       }
     ]
   },
   "fixtures": {
     "status": "ok",
-    "updatedAt": "2026-12-24T01:21:20.437Z",
+    "updatedAt": "2026-12-25T02:25:22.911Z",
     "issues": [],
     "items": [
-      {
-        "id": "espn-401910178",
-        "date": "2026-12-24T00:30:00.000Z",
-        "timeKnown": true,
-        "competition": "NBA",
-        "home": true,
-        "opponent": "Utah Jazz",
-        "opponentShort": "UTAH",
-        "status": "live",
-        "teamScore": null,
-        "opponentScore": null,
-        "outcome": null
-      },
       {
         "id": "espn-401909097",
         "date": "2026-12-25T17:00:00.000Z",
@@ -141,6 +128,19 @@
         "teamScore": null,
         "opponentScore": null,
         "outcome": null
+      },
+      {
+        "id": "espn-401910234",
+        "date": "2027-01-01T02:00:00.000Z",
+        "timeKnown": true,
+        "competition": "NBA",
+        "home": false,
+        "opponent": "Phoenix Suns",
+        "opponentShort": "PHX",
+        "status": "scheduled",
+        "teamScore": null,
+        "opponentScore": null,
+        "outcome": null
       }
     ]
   },
@@ -148,7 +148,7 @@
     {
       "label": "Stand",
       "status": "ok",
-      "updatedAt": "2026-12-23T07:06:04.552Z",
+      "updatedAt": "2026-12-25T02:25:22.911Z",
       "table": {
         "name": "Atlantic",
         "columns": [
@@ -165,11 +165,11 @@
             "short": "BOS",
             "highlight": false,
             "values": [
-              "21",
+              "22",
               "8",
-              ".724",
+              ".733",
               "-",
-              "W9"
+              "W10"
             ]
           },
           {
@@ -179,10 +179,10 @@
             "highlight": false,
             "values": [
               "19",
-              "10",
-              ".655",
-              "2",
-              "L1"
+              "11",
+              ".633",
+              "3",
+              "L2"
             ]
           },
           {
@@ -192,10 +192,10 @@
             "highlight": true,
             "values": [
               "15",
-              "14",
-              ".517",
-              "6",
-              "L2"
+              "15",
+              ".500",
+              "7",
+              "L3"
             ]
           },
           {
@@ -205,10 +205,10 @@
             "highlight": false,
             "values": [
               "12",
-              "17",
-              ".414",
-              "9",
-              "L1"
+              "18",
+              ".400",
+              "10",
+              "L2"
             ]
           },
           {
@@ -218,10 +218,10 @@
             "highlight": false,
             "values": [
               "11",
-              "18",
-              ".379",
-              "10",
-              "W2"
+              "19",
+              ".367",
+              "11",
+              "L1"
             ]
           }
         ]
@@ -230,60 +230,60 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-24T01:21:20.437Z",
+    "updatedAt": "2026-12-25T02:25:22.911Z",
     "failedSources": [],
     "items": [
       {
-        "title": "Game Discussion Thread: Knicks vs. Jazz, December 23, 2026",
-        "url": "https://www.postingandtoasting.com/knicks-game-threads/92692/game-discussion-thread-knicks-vs-jazz-december-23-2026",
-        "date": "2026-12-24T00:00:00.000Z",
+        "title": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
+        "url": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
+        "date": "2026-12-25T01:03:00.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "BREAKING: Karl-Anthony Towns gets an extension for Christmas",
+        "url": "https://www.postingandtoasting.com/knicks-news/92737/breaking-karl-anthony-towns-gets-an-extension-for-christmas",
+        "date": "2026-12-25T00:09:13.000Z",
         "source": "Posting and Toasting"
       },
       {
-        "title": "Knicks Bulletin: ‘You’d have to ask him that’",
-        "url": "https://www.postingandtoasting.com/knicks-news/92681/knicks-bulletin-youd-have-to-ask-him-that",
-        "date": "2026-12-23T14:00:00.000Z",
+        "title": "The Knicks’ lack of depth is destroying them",
+        "url": "https://www.postingandtoasting.com/knicks-analysis/92711/the-knicks-lack-of-depth-is-destroying-them",
+        "date": "2026-12-24T21:18:31.000Z",
         "source": "Posting and Toasting"
       },
       {
-        "title": "Game Preview: Knicks vs. Jazz, December 23, 2026",
-        "url": "https://www.postingandtoasting.com/knicks-game-previews/92639/game-preview-knicks-vs-jazz-december-23-2026",
-        "date": "2026-12-23T07:00:00.000Z",
+        "title": "Josh Hart calls for Knicks to reflect as New York falls to .500",
+        "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500",
+        "date": "2026-12-24T16:24:02.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Knicks Bulletin: ‘It has more to do with… a lot of other things’",
+        "url": "https://www.postingandtoasting.com/knicks-news/92715/knicks-bulletin-it-has-more-to-do-with-a-lot-of-other-things",
+        "date": "2026-12-24T15:30:00.000Z",
         "source": "Posting and Toasting"
       },
       {
-        "title": "P&#038;T Comments Of The Week (Dec 15-21)",
-        "url": "https://www.postingandtoasting.com/knicks-game-threads/92609/pt-comments-of-the-week-dec-15-21",
-        "date": "2026-12-23T02:05:45.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "Five takeaways from the Knicks’ loss against the Cavaliers",
-        "url": "https://www.postingandtoasting.com/knicks-analysis/92661/five-takeaways-from-the-knicks-loss-against-the-cavaliers",
-        "date": "2026-12-22T22:00:00.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "It’s not all doom and gloom for the Knicks",
-        "url": "https://www.postingandtoasting.com/knicks-analysis/92635/its-not-all-doom-and-gloom-for-the-knicks",
-        "date": "2026-12-22T20:30:00.000Z",
-        "source": "Posting and Toasting"
+        "title": "Knicks host the Spurs in Christmas day action",
+        "url": "http://www.espn.com/nba/preview?gameId=401909097",
+        "date": "2026-12-24T07:03:32.000Z",
+        "source": "ESPN"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Knicks verloren hun laatste twee wedstrijden en wonnen er twee van de laatste vijf, allemaal uitwedstrijden. In de Atlantic staan ze derde van vijf met 15 zeges en 14 nederlagen, 6 wedstrijden achter de koploper. In het nieuws: vijf lessen uit de nederlaag tegen de Cavaliers op 22 december.",
-    "hash": "a0f031763f0e8c34f986d8d14217c1a4fcfa958532107d59e962ce15dc4962bc",
-    "generatedAt": "2026-12-24T01:21:20.437Z",
+    "text": "De Knicks verloren drie wedstrijden op rij, na eerder twee uitzeges. Met 15 zeges en 15 nederlagen staan ze derde van vijf in de Atlantic Division, op zeven wedstrijden van de koppositie. Er wordt geschreven over een contractverlenging van vier jaar en 220 miljoen dollar voor Karl-Anthony Towns.",
+    "hash": "36cd715d91a392339f0b62f4561ba72cb96d5625cffd7698b3f8f2e67e648aba",
+    "generatedAt": "2026-12-25T02:25:22.911Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-24T01:21:20.437Z",
+  "updatedAt": "2026-12-25T02:25:22.911Z",
   "sections": {
     "games:espn-basketball/nba-18": {
       "status": "ok",
-      "updatedAt": "2026-12-24T01:21:20.437Z",
+      "updatedAt": "2026-12-25T02:25:22.911Z",
       "data": [
         {
           "id": "espn-401909089",
@@ -670,10 +670,10 @@
           "home": true,
           "opponent": "Utah Jazz",
           "opponentShort": "UTAH",
-          "status": "live",
-          "teamScore": null,
-          "opponentScore": null,
-          "outcome": null
+          "status": "final",
+          "teamScore": 114,
+          "opponentScore": 127,
+          "outcome": "V"
         },
         {
           "id": "espn-401909097",
@@ -1356,7 +1356,7 @@
     },
     "standings:espn-basketball/nba-18": {
       "status": "ok",
-      "updatedAt": "2026-12-23T07:06:04.552Z",
+      "updatedAt": "2026-12-25T02:25:22.911Z",
       "data": {
         "name": "Atlantic",
         "columns": [
@@ -1373,11 +1373,11 @@
             "short": "BOS",
             "highlight": false,
             "values": [
-              "21",
+              "22",
               "8",
-              ".724",
+              ".733",
               "-",
-              "W9"
+              "W10"
             ]
           },
           {
@@ -1387,10 +1387,10 @@
             "highlight": false,
             "values": [
               "19",
-              "10",
-              ".655",
-              "2",
-              "L1"
+              "11",
+              ".633",
+              "3",
+              "L2"
             ]
           },
           {
@@ -1400,10 +1400,10 @@
             "highlight": true,
             "values": [
               "15",
-              "14",
-              ".517",
-              "6",
-              "L2"
+              "15",
+              ".500",
+              "7",
+              "L3"
             ]
           },
           {
@@ -1413,10 +1413,10 @@
             "highlight": false,
             "values": [
               "12",
-              "17",
-              ".414",
-              "9",
-              "L1"
+              "18",
+              ".400",
+              "10",
+              "L2"
             ]
           },
           {
@@ -1426,10 +1426,10 @@
             "highlight": false,
             "values": [
               "11",
-              "18",
-              ".379",
-              "10",
-              "W2"
+              "19",
+              ".367",
+              "11",
+              "L1"
             ]
           }
         ]
@@ -1438,44 +1438,44 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-24T01:21:20.437Z",
+      "updatedAt": "2026-12-25T02:25:22.911Z",
       "data": {
         "items": [
           {
-            "title": "Game Discussion Thread: Knicks vs. Jazz, December 23, 2026",
-            "url": "https://www.postingandtoasting.com/knicks-game-threads/92692/game-discussion-thread-knicks-vs-jazz-december-23-2026",
-            "date": "2026-12-24T00:00:00.000Z",
+            "title": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
+            "url": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
+            "date": "2026-12-25T01:03:00.000Z",
+            "source": "ESPN"
+          },
+          {
+            "title": "BREAKING: Karl-Anthony Towns gets an extension for Christmas",
+            "url": "https://www.postingandtoasting.com/knicks-news/92737/breaking-karl-anthony-towns-gets-an-extension-for-christmas",
+            "date": "2026-12-25T00:09:13.000Z",
             "source": "Posting and Toasting"
           },
           {
-            "title": "Knicks Bulletin: ‘You’d have to ask him that’",
-            "url": "https://www.postingandtoasting.com/knicks-news/92681/knicks-bulletin-youd-have-to-ask-him-that",
-            "date": "2026-12-23T14:00:00.000Z",
+            "title": "The Knicks’ lack of depth is destroying them",
+            "url": "https://www.postingandtoasting.com/knicks-analysis/92711/the-knicks-lack-of-depth-is-destroying-them",
+            "date": "2026-12-24T21:18:31.000Z",
             "source": "Posting and Toasting"
           },
           {
-            "title": "Game Preview: Knicks vs. Jazz, December 23, 2026",
-            "url": "https://www.postingandtoasting.com/knicks-game-previews/92639/game-preview-knicks-vs-jazz-december-23-2026",
-            "date": "2026-12-23T07:00:00.000Z",
+            "title": "Josh Hart calls for Knicks to reflect as New York falls to .500",
+            "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500",
+            "date": "2026-12-24T16:24:02.000Z",
+            "source": "ESPN"
+          },
+          {
+            "title": "Knicks Bulletin: ‘It has more to do with… a lot of other things’",
+            "url": "https://www.postingandtoasting.com/knicks-news/92715/knicks-bulletin-it-has-more-to-do-with-a-lot-of-other-things",
+            "date": "2026-12-24T15:30:00.000Z",
             "source": "Posting and Toasting"
           },
           {
-            "title": "P&#038;T Comments Of The Week (Dec 15-21)",
-            "url": "https://www.postingandtoasting.com/knicks-game-threads/92609/pt-comments-of-the-week-dec-15-21",
-            "date": "2026-12-23T02:05:45.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Five takeaways from the Knicks’ loss against the Cavaliers",
-            "url": "https://www.postingandtoasting.com/knicks-analysis/92661/five-takeaways-from-the-knicks-loss-against-the-cavaliers",
-            "date": "2026-12-22T22:00:00.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "It’s not all doom and gloom for the Knicks",
-            "url": "https://www.postingandtoasting.com/knicks-analysis/92635/its-not-all-doom-and-gloom-for-the-knicks",
-            "date": "2026-12-22T20:30:00.000Z",
-            "source": "Posting and Toasting"
+            "title": "Knicks host the Spurs in Christmas day action",
+            "url": "http://www.espn.com/nba/preview?gameId=401909097",
+            "date": "2026-12-24T07:03:32.000Z",
+            "source": "ESPN"
           }
         ],
         "failedSources": [],
