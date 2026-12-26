@@ -191,27 +191,9 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-25T17:38:43.812Z",
+    "updatedAt": "2026-12-26T09:43:47.657Z",
     "failedSources": [],
     "items": [
-      {
-        "title": "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale",
-        "url": "https://www.espn.com/nfl/story/_/id/50877228/zach-ertz-gets-no-targets-stays-one-catch-shy-eagles-mark",
-        "date": "2026-12-25T15:58:08.000Z",
-        "source": "ESPN"
-      },
-      {
-        "title": "Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly",
-        "url": "http://www.espn.com/nfl/recap?gameId=401873140",
-        "date": "2026-12-25T05:58:32.000Z",
-        "source": "ESPN"
-      },
-      {
-        "title": "Texans score late to beat Eagles in sloppy Christmas Eve game",
-        "url": "https://www.espn.com/nfl/story/_/id/50874851/2026-nfl-philadelphia-eagles-houston-texans-christmas-eve",
-        "date": "2026-12-25T05:29:47.000Z",
-        "source": "ESPN"
-      },
       {
         "title": "Game Recap: Texans 17, Eagles 13",
         "url": "https://www.philadelphiaeagles.com/news/game-recap-texans-vs-eagles-nfl-week-16-2026-thursday-night-football-christmas-eve",
@@ -219,28 +201,46 @@
         "source": "philadelphiaeagles.com"
       },
       {
-        "title": "Eagles LB Jeremiah Trotter Jr. carted off with knee injury, ruled out vs. Texans",
-        "url": "https://www.espn.com/nfl/story/_/id/50876393/eagles-lb-jeremiah-trotter-carted-knee-injury-vs-texans",
-        "date": "2026-12-25T02:48:31.000Z",
-        "source": "ESPN"
-      },
-      {
         "title": "Texans vs. Eagles Inactives",
         "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-inactives-nfl-week-16-thursday-night-football-christmas-eve-saquon-barkley-nolan-smith-joe-milton",
         "date": "2026-12-24T23:44:00.000Z",
+        "source": "philadelphiaeagles.com"
+      },
+      {
+        "title": "Eagles elevate Erik Ezukanma and Carson Steele for Texans game",
+        "url": "https://www.philadelphiaeagles.com/news/eagles-elevate-erik-ezukanma-carson-steele-for-texans-game-2026-nfl-week-16-kelly-green",
+        "date": "2026-12-24T21:00:00.000Z",
+        "source": "philadelphiaeagles.com"
+      },
+      {
+        "title": "Game Preview vs. Texans: Six storylines to follow",
+        "url": "https://www.philadelphiaeagles.com/news/game-preview-vs-texans-six-storylines-to-follow-tanner-mckee-cj-stroud-devonta-smith-nico-collins-cooper-dejean-reed-blankenship",
+        "date": "2026-12-24T12:00:00.000Z",
+        "source": "philadelphiaeagles.com"
+      },
+      {
+        "title": "Harold Carmichael on Zach Ertz and the Eagles' all-time receptions record: 'He deserves it'",
+        "url": "https://www.philadelphiaeagles.com/news/harold-carmichael-on-zach-ertz-and-the-eagles-all-time-receptions-record-he-deserves-it",
+        "date": "2026-12-24T10:00:16.000Z",
+        "source": "philadelphiaeagles.com"
+      },
+      {
+        "title": "How to watch, stream, and listen | Texans vs. Eagles",
+        "url": "https://www.philadelphiaeagles.com/news/how-to-watch-stream-and-listen-texans-vs-eagles-nfl-week-16-tanner-mckee-cj-stroud-devonta-smith-nico-collins",
+        "date": "2026-12-24T05:00:00.000Z",
         "source": "philadelphiaeagles.com"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Philadelphia Eagles verloren vier wedstrijden op rij, het laatst op 25 december met 13-17 thuis tegen de Houston Texans. Met 4 zeges en 11 nederlagen staan ze laatste in de NFC East. In het nieuws: linebacker Jeremiah Trotter Jr. zou met een knieblessure van het veld zijn gereden.",
-    "hash": "675c2f6b4b1a076497f86cea075db0bc59407de717cd74f4bf26a5e365b89f15",
-    "generatedAt": "2026-12-25T17:38:43.812Z",
+    "text": "De Eagles zitten in een slechte reeks van vier nederlagen op rij, met als laatste 13-17 tegen de Houston Texans op 25 december. Met 4 zeges en 11 nederlagen staan ze laatste in de NFC East, met een puntensaldo van -109. In het nieuws: Harold Carmichael over Zach Ertz en het clubrecord voor receptions.",
+    "hash": "2f74eba8184921f5c36b95ddd56bbf1b6655b84f78ac367dfebc70d6d8fef1f6",
+    "generatedAt": "2026-12-26T09:43:47.657Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-25T17:38:43.812Z",
+  "updatedAt": "2026-12-26T09:43:47.657Z",
   "sections": {
     "games:espn-football/nfl-21": {
       "status": "ok",
@@ -541,27 +541,9 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-25T17:38:43.812Z",
+      "updatedAt": "2026-12-26T09:43:47.657Z",
       "data": {
         "items": [
-          {
-            "title": "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale",
-            "url": "https://www.espn.com/nfl/story/_/id/50877228/zach-ertz-gets-no-targets-stays-one-catch-shy-eagles-mark",
-            "date": "2026-12-25T15:58:08.000Z",
-            "source": "ESPN"
-          },
-          {
-            "title": "Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly",
-            "url": "http://www.espn.com/nfl/recap?gameId=401873140",
-            "date": "2026-12-25T05:58:32.000Z",
-            "source": "ESPN"
-          },
-          {
-            "title": "Texans score late to beat Eagles in sloppy Christmas Eve game",
-            "url": "https://www.espn.com/nfl/story/_/id/50874851/2026-nfl-philadelphia-eagles-houston-texans-christmas-eve",
-            "date": "2026-12-25T05:29:47.000Z",
-            "source": "ESPN"
-          },
           {
             "title": "Game Recap: Texans 17, Eagles 13",
             "url": "https://www.philadelphiaeagles.com/news/game-recap-texans-vs-eagles-nfl-week-16-2026-thursday-night-football-christmas-eve",
@@ -569,15 +551,33 @@
             "source": "philadelphiaeagles.com"
           },
           {
-            "title": "Eagles LB Jeremiah Trotter Jr. carted off with knee injury, ruled out vs. Texans",
-            "url": "https://www.espn.com/nfl/story/_/id/50876393/eagles-lb-jeremiah-trotter-carted-knee-injury-vs-texans",
-            "date": "2026-12-25T02:48:31.000Z",
-            "source": "ESPN"
-          },
-          {
             "title": "Texans vs. Eagles Inactives",
             "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-inactives-nfl-week-16-thursday-night-football-christmas-eve-saquon-barkley-nolan-smith-joe-milton",
             "date": "2026-12-24T23:44:00.000Z",
+            "source": "philadelphiaeagles.com"
+          },
+          {
+            "title": "Eagles elevate Erik Ezukanma and Carson Steele for Texans game",
+            "url": "https://www.philadelphiaeagles.com/news/eagles-elevate-erik-ezukanma-carson-steele-for-texans-game-2026-nfl-week-16-kelly-green",
+            "date": "2026-12-24T21:00:00.000Z",
+            "source": "philadelphiaeagles.com"
+          },
+          {
+            "title": "Game Preview vs. Texans: Six storylines to follow",
+            "url": "https://www.philadelphiaeagles.com/news/game-preview-vs-texans-six-storylines-to-follow-tanner-mckee-cj-stroud-devonta-smith-nico-collins-cooper-dejean-reed-blankenship",
+            "date": "2026-12-24T12:00:00.000Z",
+            "source": "philadelphiaeagles.com"
+          },
+          {
+            "title": "Harold Carmichael on Zach Ertz and the Eagles' all-time receptions record: 'He deserves it'",
+            "url": "https://www.philadelphiaeagles.com/news/harold-carmichael-on-zach-ertz-and-the-eagles-all-time-receptions-record-he-deserves-it",
+            "date": "2026-12-24T10:00:16.000Z",
+            "source": "philadelphiaeagles.com"
+          },
+          {
+            "title": "How to watch, stream, and listen | Texans vs. Eagles",
+            "url": "https://www.philadelphiaeagles.com/news/how-to-watch-stream-and-listen-texans-vs-eagles-nfl-week-16-tanner-mckee-cj-stroud-devonta-smith-nico-collins",
+            "date": "2026-12-24T05:00:00.000Z",
             "source": "philadelphiaeagles.com"
           }
         ],

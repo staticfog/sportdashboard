@@ -15,9 +15,22 @@
   },
   "results": {
     "status": "ok",
-    "updatedAt": "2026-12-25T17:38:43.812Z",
+    "updatedAt": "2026-12-26T09:43:47.657Z",
     "issues": [],
     "items": [
+      {
+        "id": "espn-401909097",
+        "date": "2026-12-25T17:00:00.000Z",
+        "timeKnown": true,
+        "competition": "NBA",
+        "home": true,
+        "opponent": "San Antonio Spurs",
+        "opponentShort": "SA",
+        "status": "final",
+        "teamScore": 91,
+        "opponentScore": 93,
+        "outcome": "V"
+      },
       {
         "id": "espn-401910178",
         "date": "2026-12-24T00:30:00.000Z",
@@ -69,40 +82,14 @@
         "teamScore": 114,
         "opponentScore": 113,
         "outcome": "W"
-      },
-      {
-        "id": "espn-401910111",
-        "date": "2026-12-15T01:30:00.000Z",
-        "timeKnown": true,
-        "competition": "NBA",
-        "home": false,
-        "opponent": "Houston Rockets",
-        "opponentShort": "HOU",
-        "status": "final",
-        "teamScore": 113,
-        "opponentScore": 107,
-        "outcome": "W"
       }
     ]
   },
   "fixtures": {
     "status": "ok",
-    "updatedAt": "2026-12-25T17:38:43.812Z",
+    "updatedAt": "2026-12-26T09:43:47.657Z",
     "issues": [],
     "items": [
-      {
-        "id": "espn-401909097",
-        "date": "2026-12-25T17:00:00.000Z",
-        "timeKnown": true,
-        "competition": "NBA",
-        "home": true,
-        "opponent": "San Antonio Spurs",
-        "opponentShort": "SA",
-        "status": "live",
-        "teamScore": 18,
-        "opponentScore": 21,
-        "outcome": null
-      },
       {
         "id": "espn-401910198",
         "date": "2026-12-27T23:00:00.000Z",
@@ -141,6 +128,19 @@
         "teamScore": null,
         "opponentScore": null,
         "outcome": null
+      },
+      {
+        "id": "espn-401910242",
+        "date": "2027-01-02T22:00:00.000Z",
+        "timeKnown": true,
+        "competition": "NBA",
+        "home": false,
+        "opponent": "Denver Nuggets",
+        "opponentShort": "DEN",
+        "status": "scheduled",
+        "teamScore": null,
+        "opponentScore": null,
+        "outcome": null
       }
     ]
   },
@@ -148,7 +148,7 @@
     {
       "label": "Stand",
       "status": "ok",
-      "updatedAt": "2026-12-25T02:25:22.911Z",
+      "updatedAt": "2026-12-26T09:43:47.657Z",
       "table": {
         "name": "Atlantic",
         "columns": [
@@ -165,11 +165,11 @@
             "short": "BOS",
             "highlight": false,
             "values": [
-              "22",
+              "23",
               "8",
-              ".733",
+              ".742",
               "-",
-              "W10"
+              "W11"
             ]
           },
           {
@@ -178,11 +178,11 @@
             "short": "PHI",
             "highlight": false,
             "values": [
-              "19",
+              "20",
               "11",
-              ".633",
+              ".645",
               "3",
-              "L2"
+              "W1"
             ]
           },
           {
@@ -192,10 +192,10 @@
             "highlight": true,
             "values": [
               "15",
-              "15",
-              ".500",
-              "7",
-              "L3"
+              "16",
+              ".484",
+              "8",
+              "L4"
             ]
           },
           {
@@ -207,7 +207,7 @@
               "12",
               "18",
               ".400",
-              "10",
+              "10.5",
               "L2"
             ]
           },
@@ -220,7 +220,7 @@
               "11",
               "19",
               ".367",
-              "11",
+              "11.5",
               "L1"
             ]
           }
@@ -230,9 +230,33 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-25T17:38:43.812Z",
+    "updatedAt": "2026-12-26T09:43:47.657Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "Wembanyama battles through physical Knicks defense for clutch win at MSG",
+        "url": "https://www.espn.com/nba/story/_/id/50880361/wemby-battles-physical-knicks-defense-clutch-win",
+        "date": "2026-12-25T23:54:55.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Spurs 93, Knicks 91: “Wemby had more FT attempts than the Knicks….”",
+        "url": "https://www.postingandtoasting.com/knicks-scores-results/92767/spurs-93-knicks-91-wemby-had-more-ft-attempts-than-the-knicks",
+        "date": "2026-12-25T20:08:28.000Z",
+        "source": "Posting and Toasting"
+      },
+      {
+        "title": "Wembanyama has 41 points and 13 rebounds to lead Spurs past Knicks in Christmas NBA Finals rematch",
+        "url": "http://www.espn.com/nba/recap?gameId=401909097",
+        "date": "2026-12-25T20:02:34.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
+        "url": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
+        "date": "2026-12-25T18:04:50.000Z",
+        "source": "ESPN"
+      },
       {
         "title": "Knicks-Spurs and the most memorable regular-season NBA Finals rematches",
         "url": "https://www.espn.com/nba/story/_/id/39612477/nba-finals-regular-season-rematches",
@@ -244,46 +268,22 @@
         "url": "https://www.postingandtoasting.com/knicks-game-threads/92749/game-discussion-thread-knicks-vs-spurs-december-25-2026",
         "date": "2026-12-25T16:30:00.000Z",
         "source": "Posting and Toasting"
-      },
-      {
-        "title": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
-        "url": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
-        "date": "2026-12-25T13:56:34.000Z",
-        "source": "ESPN"
-      },
-      {
-        "title": "Knicks Bulletin: ‘Once A Knick, Always A Knick’",
-        "url": "https://www.postingandtoasting.com/knicks-news/92760/knicks-bulletin-once-a-knick-alwasy-a-knick",
-        "date": "2026-12-25T13:00:00.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "Christmas Day Preview: Knicks vs. Spurs, December 25, 2026",
-        "url": "https://www.postingandtoasting.com/knicks-game-previews/92578/christmas-day-preview-knicks-vs-spurs-december-25-2026",
-        "date": "2026-12-25T11:45:17.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "BREAKING: Karl-Anthony Towns gets an extension for Christmas",
-        "url": "https://www.postingandtoasting.com/knicks-news/92737/breaking-karl-anthony-towns-gets-an-extension-for-christmas",
-        "date": "2026-12-25T00:09:13.000Z",
-        "source": "Posting and Toasting"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Knicks verloren drie wedstrijden op rij, laatst op 24 december thuis van Utah Jazz (114-127). Met 15 zeges en 15 nederlagen staan ze derde van vijf in de Atlantic, 7 wedstrijden achter. In het nieuws: de Knicks zouden Karl-Anthony Towns hebben vastgelegd met een verlenging van vier jaar en 220 miljoen dollar.",
-    "hash": "5da94f163d565c1418a777abc5c0be4cab271641c5187197bf2e5de7c84bb62a",
-    "generatedAt": "2026-12-25T17:38:43.812Z",
+    "text": "De Knicks verloren vier wedstrijden op rij, met als laatste 91-93 thuis tegen de Spurs op 25 december. Met 15 zeges en 16 nederlagen staan ze derde van vijf in de Atlantic Division, op 8 wedstrijden achterstand. In het nieuws: de Knicks zouden Karl-Anthony Towns hebben vastgelegd met een verlenging van vier jaar en $220 miljoen.",
+    "hash": "bbd72b69351216ada16888f9798b3aafbd44d8a3d4c3c2e000ccc0d6bd2943db",
+    "generatedAt": "2026-12-26T09:43:47.657Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-25T17:38:43.812Z",
+  "updatedAt": "2026-12-26T09:43:47.657Z",
   "sections": {
     "games:espn-basketball/nba-18": {
       "status": "ok",
-      "updatedAt": "2026-12-25T17:38:43.812Z",
+      "updatedAt": "2026-12-26T09:43:47.657Z",
       "data": [
         {
           "id": "espn-401909089",
@@ -683,10 +683,10 @@
           "home": true,
           "opponent": "San Antonio Spurs",
           "opponentShort": "SA",
-          "status": "live",
-          "teamScore": 18,
-          "opponentScore": 21,
-          "outcome": null
+          "status": "final",
+          "teamScore": 91,
+          "opponentScore": 93,
+          "outcome": "V"
         },
         {
           "id": "espn-401910198",
@@ -1356,7 +1356,7 @@
     },
     "standings:espn-basketball/nba-18": {
       "status": "ok",
-      "updatedAt": "2026-12-25T02:25:22.911Z",
+      "updatedAt": "2026-12-26T09:43:47.657Z",
       "data": {
         "name": "Atlantic",
         "columns": [
@@ -1373,11 +1373,11 @@
             "short": "BOS",
             "highlight": false,
             "values": [
-              "22",
+              "23",
               "8",
-              ".733",
+              ".742",
               "-",
-              "W10"
+              "W11"
             ]
           },
           {
@@ -1386,11 +1386,11 @@
             "short": "PHI",
             "highlight": false,
             "values": [
-              "19",
+              "20",
               "11",
-              ".633",
+              ".645",
               "3",
-              "L2"
+              "W1"
             ]
           },
           {
@@ -1400,10 +1400,10 @@
             "highlight": true,
             "values": [
               "15",
-              "15",
-              ".500",
-              "7",
-              "L3"
+              "16",
+              ".484",
+              "8",
+              "L4"
             ]
           },
           {
@@ -1415,7 +1415,7 @@
               "12",
               "18",
               ".400",
-              "10",
+              "10.5",
               "L2"
             ]
           },
@@ -1428,7 +1428,7 @@
               "11",
               "19",
               ".367",
-              "11",
+              "11.5",
               "L1"
             ]
           }
@@ -1438,9 +1438,33 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-25T17:38:43.812Z",
+      "updatedAt": "2026-12-26T09:43:47.657Z",
       "data": {
         "items": [
+          {
+            "title": "Wembanyama battles through physical Knicks defense for clutch win at MSG",
+            "url": "https://www.espn.com/nba/story/_/id/50880361/wemby-battles-physical-knicks-defense-clutch-win",
+            "date": "2026-12-25T23:54:55.000Z",
+            "source": "ESPN"
+          },
+          {
+            "title": "Spurs 93, Knicks 91: “Wemby had more FT attempts than the Knicks….”",
+            "url": "https://www.postingandtoasting.com/knicks-scores-results/92767/spurs-93-knicks-91-wemby-had-more-ft-attempts-than-the-knicks",
+            "date": "2026-12-25T20:08:28.000Z",
+            "source": "Posting and Toasting"
+          },
+          {
+            "title": "Wembanyama has 41 points and 13 rebounds to lead Spurs past Knicks in Christmas NBA Finals rematch",
+            "url": "http://www.espn.com/nba/recap?gameId=401909097",
+            "date": "2026-12-25T20:02:34.000Z",
+            "source": "ESPN"
+          },
+          {
+            "title": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
+            "url": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
+            "date": "2026-12-25T18:04:50.000Z",
+            "source": "ESPN"
+          },
           {
             "title": "Knicks-Spurs and the most memorable regular-season NBA Finals rematches",
             "url": "https://www.espn.com/nba/story/_/id/39612477/nba-finals-regular-season-rematches",
@@ -1451,30 +1475,6 @@
             "title": "Game Discussion Thread: Knicks vs. Spurs, December 25, 2026",
             "url": "https://www.postingandtoasting.com/knicks-game-threads/92749/game-discussion-thread-knicks-vs-spurs-december-25-2026",
             "date": "2026-12-25T16:30:00.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
-            "url": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
-            "date": "2026-12-25T13:56:34.000Z",
-            "source": "ESPN"
-          },
-          {
-            "title": "Knicks Bulletin: ‘Once A Knick, Always A Knick’",
-            "url": "https://www.postingandtoasting.com/knicks-news/92760/knicks-bulletin-once-a-knick-alwasy-a-knick",
-            "date": "2026-12-25T13:00:00.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Christmas Day Preview: Knicks vs. Spurs, December 25, 2026",
-            "url": "https://www.postingandtoasting.com/knicks-game-previews/92578/christmas-day-preview-knicks-vs-spurs-december-25-2026",
-            "date": "2026-12-25T11:45:17.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "BREAKING: Karl-Anthony Towns gets an extension for Christmas",
-            "url": "https://www.postingandtoasting.com/knicks-news/92737/breaking-karl-anthony-towns-gets-an-extension-for-christmas",
-            "date": "2026-12-25T00:09:13.000Z",
             "source": "Posting and Toasting"
           }
         ],
