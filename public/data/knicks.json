@@ -15,7 +15,7 @@
   },
   "results": {
     "status": "ok",
-    "updatedAt": "2026-12-26T09:43:47.657Z",
+    "updatedAt": "2026-12-27T23:42:15.304Z",
     "issues": [],
     "items": [
       {
@@ -87,7 +87,7 @@
   },
   "fixtures": {
     "status": "ok",
-    "updatedAt": "2026-12-26T09:43:47.657Z",
+    "updatedAt": "2026-12-27T23:42:15.304Z",
     "issues": [],
     "items": [
       {
@@ -98,7 +98,7 @@
         "home": true,
         "opponent": "Brooklyn Nets",
         "opponentShort": "BKN",
-        "status": "scheduled",
+        "status": "live",
         "teamScore": null,
         "opponentScore": null,
         "outcome": null
@@ -230,60 +230,60 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-27T07:01:38.146Z",
+    "updatedAt": "2026-12-27T23:42:15.304Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "Knicks' Josh Hart reflects on his own contract hopes after KAT extension",
+        "url": "https://www.espn.com/nba/story/_/id/50895707/knicks-josh-hart-reflects-own-contract-hopes-karl-anthony-towns-extension",
+        "date": "2026-12-27T23:40:54.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Game Discussion Thread: Knicks vs. Nets, December 27, 2026",
+        "url": "https://www.postingandtoasting.com/knicks-game-threads/92820/game-discussion-thread-knicks-vs-nets-december-27-2026",
+        "date": "2026-12-27T22:30:00.000Z",
+        "source": "Posting and Toasting"
+      },
+      {
+        "title": "Knicks Bulletin: ‘I don’t care what the score is at the end of the game’",
+        "url": "https://www.postingandtoasting.com/knicks-news/92833/knicks-bulletin-i-dont-care-what-the-score-is-at-the-end-of-the-game",
+        "date": "2026-12-27T17:45:00.000Z",
+        "source": "Posting and Toasting"
+      },
+      {
+        "title": "Game Preview: Knicks vs. Nets, December 27, 2026",
+        "url": "https://www.postingandtoasting.com/knicks-game-previews/92827/game-preview-knicks-vs-nets-december-27-2026",
+        "date": "2026-12-27T13:30:03.000Z",
+        "source": "Posting and Toasting"
+      },
+      {
+        "title": "Brooklyn takes road win streak into matchup with New York",
+        "url": "http://www.espn.com/nba/preview?gameId=401910198",
+        "date": "2026-12-27T07:04:38.000Z",
+        "source": "ESPN"
+      },
       {
         "title": "Five takeaways from the Knicks’ Christmas Day loss to the Spurs",
         "url": "https://www.postingandtoasting.com/knicks-analysis/92793/five-takeaways-from-the-knicks-christmas-day-loss-to-the-spurs",
         "date": "2026-12-26T18:00:00.000Z",
         "source": "Posting and Toasting"
-      },
-      {
-        "title": "Knicks Bulletin: ‘17 free throws, but they had one guy outshoot our whole team by five’",
-        "url": "https://www.postingandtoasting.com/knicks-news/92787/knicks-bulletin-once-a-knick-always-a-knick",
-        "date": "2026-12-26T16:30:00.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "Karl-Anthony Towns’ extension is a godsend for Knicks’ future cap outlook",
-        "url": "https://www.postingandtoasting.com/knicks-analysis/92744/knicks-nba-karl-anthony-towns-extension-salary-cap-outlook-brunson-anunoby",
-        "date": "2026-12-26T14:47:08.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "Wembanyama battles through physical Knicks defense for clutch win at MSG",
-        "url": "https://www.espn.com/nba/story/_/id/50880361/wemby-battles-physical-knicks-defense-clutch-win",
-        "date": "2026-12-25T23:54:55.000Z",
-        "source": "ESPN"
-      },
-      {
-        "title": "Spurs 93, Knicks 91: “Wemby had more FT attempts than the Knicks….”",
-        "url": "https://www.postingandtoasting.com/knicks-scores-results/92767/spurs-93-knicks-91-wemby-had-more-ft-attempts-than-the-knicks",
-        "date": "2026-12-25T20:08:28.000Z",
-        "source": "Posting and Toasting"
-      },
-      {
-        "title": "Wembanyama has 41 points and 13 rebounds to lead Spurs past Knicks in Christmas NBA Finals rematch",
-        "url": "http://www.espn.com/nba/recap?gameId=401909097",
-        "date": "2026-12-25T20:02:34.000Z",
-        "source": "ESPN"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Knicks verloren hun laatste vier wedstrijden, het laatst op 25 december thuis van de Spurs (91-93). Met 15 zeges en 16 nederlagen staan ze derde van vijf in de Atlantic Division, op 8 wedstrijden van de koploper. In het nieuws: de verlenging van Karl-Anthony Towns en zijn betekenis voor de salarisruimte.",
-    "hash": "5b6e6f4a40cc5e0181153c2d45a0ff5f2fc49a1d7d1b7ffd53be24632145b8dc",
-    "generatedAt": "2026-12-27T07:01:38.146Z",
+    "text": "De Knicks zitten in een slechte reeks: vier nederlagen op rij, de laatste op 25 december thuis tegen San Antonio Spurs (91-93). Met 15 zeges en 16 nederlagen staan ze derde van vijf in de Atlantic Division, 8 duels achter de koploper. In het nieuws: Josh Hart over zijn eigen contractwensen na de verlenging van KAT.",
+    "hash": "db9237673b2ada8ff1b51517e0a9b64857ebdb3f499746e93f9f5916a4c04525",
+    "generatedAt": "2026-12-27T23:42:15.304Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-27T07:01:38.146Z",
+  "updatedAt": "2026-12-27T23:42:15.304Z",
   "sections": {
     "games:espn-basketball/nba-18": {
       "status": "ok",
-      "updatedAt": "2026-12-26T09:43:47.657Z",
+      "updatedAt": "2026-12-27T23:42:15.304Z",
       "data": [
         {
           "id": "espn-401909089",
@@ -696,7 +696,7 @@
           "home": true,
           "opponent": "Brooklyn Nets",
           "opponentShort": "BKN",
-          "status": "scheduled",
+          "status": "live",
           "teamScore": null,
           "opponentScore": null,
           "outcome": null
@@ -1438,44 +1438,44 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-27T07:01:38.146Z",
+      "updatedAt": "2026-12-27T23:42:15.304Z",
       "data": {
         "items": [
+          {
+            "title": "Knicks' Josh Hart reflects on his own contract hopes after KAT extension",
+            "url": "https://www.espn.com/nba/story/_/id/50895707/knicks-josh-hart-reflects-own-contract-hopes-karl-anthony-towns-extension",
+            "date": "2026-12-27T23:40:54.000Z",
+            "source": "ESPN"
+          },
+          {
+            "title": "Game Discussion Thread: Knicks vs. Nets, December 27, 2026",
+            "url": "https://www.postingandtoasting.com/knicks-game-threads/92820/game-discussion-thread-knicks-vs-nets-december-27-2026",
+            "date": "2026-12-27T22:30:00.000Z",
+            "source": "Posting and Toasting"
+          },
+          {
+            "title": "Knicks Bulletin: ‘I don’t care what the score is at the end of the game’",
+            "url": "https://www.postingandtoasting.com/knicks-news/92833/knicks-bulletin-i-dont-care-what-the-score-is-at-the-end-of-the-game",
+            "date": "2026-12-27T17:45:00.000Z",
+            "source": "Posting and Toasting"
+          },
+          {
+            "title": "Game Preview: Knicks vs. Nets, December 27, 2026",
+            "url": "https://www.postingandtoasting.com/knicks-game-previews/92827/game-preview-knicks-vs-nets-december-27-2026",
+            "date": "2026-12-27T13:30:03.000Z",
+            "source": "Posting and Toasting"
+          },
+          {
+            "title": "Brooklyn takes road win streak into matchup with New York",
+            "url": "http://www.espn.com/nba/preview?gameId=401910198",
+            "date": "2026-12-27T07:04:38.000Z",
+            "source": "ESPN"
+          },
           {
             "title": "Five takeaways from the Knicks’ Christmas Day loss to the Spurs",
             "url": "https://www.postingandtoasting.com/knicks-analysis/92793/five-takeaways-from-the-knicks-christmas-day-loss-to-the-spurs",
             "date": "2026-12-26T18:00:00.000Z",
             "source": "Posting and Toasting"
-          },
-          {
-            "title": "Knicks Bulletin: ‘17 free throws, but they had one guy outshoot our whole team by five’",
-            "url": "https://www.postingandtoasting.com/knicks-news/92787/knicks-bulletin-once-a-knick-always-a-knick",
-            "date": "2026-12-26T16:30:00.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Karl-Anthony Towns’ extension is a godsend for Knicks’ future cap outlook",
-            "url": "https://www.postingandtoasting.com/knicks-analysis/92744/knicks-nba-karl-anthony-towns-extension-salary-cap-outlook-brunson-anunoby",
-            "date": "2026-12-26T14:47:08.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Wembanyama battles through physical Knicks defense for clutch win at MSG",
-            "url": "https://www.espn.com/nba/story/_/id/50880361/wemby-battles-physical-knicks-defense-clutch-win",
-            "date": "2026-12-25T23:54:55.000Z",
-            "source": "ESPN"
-          },
-          {
-            "title": "Spurs 93, Knicks 91: “Wemby had more FT attempts than the Knicks….”",
-            "url": "https://www.postingandtoasting.com/knicks-scores-results/92767/spurs-93-knicks-91-wemby-had-more-ft-attempts-than-the-knicks",
-            "date": "2026-12-25T20:08:28.000Z",
-            "source": "Posting and Toasting"
-          },
-          {
-            "title": "Wembanyama has 41 points and 13 rebounds to lead Spurs past Knicks in Christmas NBA Finals rematch",
-            "url": "http://www.espn.com/nba/recap?gameId=401909097",
-            "date": "2026-12-25T20:02:34.000Z",
-            "source": "ESPN"
           }
         ],
         "failedSources": [],
