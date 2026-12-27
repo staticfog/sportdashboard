@@ -148,7 +148,7 @@
     {
       "label": "Stand",
       "status": "ok",
-      "updatedAt": "2026-12-26T09:43:47.657Z",
+      "updatedAt": "2026-12-27T07:01:38.146Z",
       "table": {
         "name": "Atlantic",
         "columns": [
@@ -205,10 +205,10 @@
             "highlight": false,
             "values": [
               "12",
-              "18",
-              ".400",
-              "10.5",
-              "L2"
+              "19",
+              ".387",
+              "11",
+              "L3"
             ]
           },
           {
@@ -217,11 +217,11 @@
             "short": "BKN",
             "highlight": false,
             "values": [
-              "11",
+              "12",
               "19",
-              ".367",
-              "11.5",
-              "L1"
+              ".387",
+              "11",
+              "W1"
             ]
           }
         ]
@@ -230,9 +230,27 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-26T09:43:47.657Z",
+    "updatedAt": "2026-12-27T07:01:38.146Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "Five takeaways from the Knicks’ Christmas Day loss to the Spurs",
+        "url": "https://www.postingandtoasting.com/knicks-analysis/92793/five-takeaways-from-the-knicks-christmas-day-loss-to-the-spurs",
+        "date": "2026-12-26T18:00:00.000Z",
+        "source": "Posting and Toasting"
+      },
+      {
+        "title": "Knicks Bulletin: ‘17 free throws, but they had one guy outshoot our whole team by five’",
+        "url": "https://www.postingandtoasting.com/knicks-news/92787/knicks-bulletin-once-a-knick-always-a-knick",
+        "date": "2026-12-26T16:30:00.000Z",
+        "source": "Posting and Toasting"
+      },
+      {
+        "title": "Karl-Anthony Towns’ extension is a godsend for Knicks’ future cap outlook",
+        "url": "https://www.postingandtoasting.com/knicks-analysis/92744/knicks-nba-karl-anthony-towns-extension-salary-cap-outlook-brunson-anunoby",
+        "date": "2026-12-26T14:47:08.000Z",
+        "source": "Posting and Toasting"
+      },
       {
         "title": "Wembanyama battles through physical Knicks defense for clutch win at MSG",
         "url": "https://www.espn.com/nba/story/_/id/50880361/wemby-battles-physical-knicks-defense-clutch-win",
@@ -250,36 +268,18 @@
         "url": "http://www.espn.com/nba/recap?gameId=401909097",
         "date": "2026-12-25T20:02:34.000Z",
         "source": "ESPN"
-      },
-      {
-        "title": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
-        "url": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
-        "date": "2026-12-25T18:04:50.000Z",
-        "source": "ESPN"
-      },
-      {
-        "title": "Knicks-Spurs and the most memorable regular-season NBA Finals rematches",
-        "url": "https://www.espn.com/nba/story/_/id/39612477/nba-finals-regular-season-rematches",
-        "date": "2026-12-25T16:55:11.000Z",
-        "source": "ESPN"
-      },
-      {
-        "title": "Game Discussion Thread: Knicks vs. Spurs, December 25, 2026",
-        "url": "https://www.postingandtoasting.com/knicks-game-threads/92749/game-discussion-thread-knicks-vs-spurs-december-25-2026",
-        "date": "2026-12-25T16:30:00.000Z",
-        "source": "Posting and Toasting"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Knicks verloren vier wedstrijden op rij, met als laatste 91-93 thuis tegen de Spurs op 25 december. Met 15 zeges en 16 nederlagen staan ze derde van vijf in de Atlantic Division, op 8 wedstrijden achterstand. In het nieuws: de Knicks zouden Karl-Anthony Towns hebben vastgelegd met een verlenging van vier jaar en $220 miljoen.",
-    "hash": "bbd72b69351216ada16888f9798b3aafbd44d8a3d4c3c2e000ccc0d6bd2943db",
-    "generatedAt": "2026-12-26T09:43:47.657Z",
+    "text": "De Knicks verloren hun laatste vier wedstrijden, het laatst op 25 december thuis van de Spurs (91-93). Met 15 zeges en 16 nederlagen staan ze derde van vijf in de Atlantic Division, op 8 wedstrijden van de koploper. In het nieuws: de verlenging van Karl-Anthony Towns en zijn betekenis voor de salarisruimte.",
+    "hash": "5b6e6f4a40cc5e0181153c2d45a0ff5f2fc49a1d7d1b7ffd53be24632145b8dc",
+    "generatedAt": "2026-12-27T07:01:38.146Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-26T09:43:47.657Z",
+  "updatedAt": "2026-12-27T07:01:38.146Z",
   "sections": {
     "games:espn-basketball/nba-18": {
       "status": "ok",
@@ -1356,7 +1356,7 @@
     },
     "standings:espn-basketball/nba-18": {
       "status": "ok",
-      "updatedAt": "2026-12-26T09:43:47.657Z",
+      "updatedAt": "2026-12-27T07:01:38.146Z",
       "data": {
         "name": "Atlantic",
         "columns": [
@@ -1413,10 +1413,10 @@
             "highlight": false,
             "values": [
               "12",
-              "18",
-              ".400",
-              "10.5",
-              "L2"
+              "19",
+              ".387",
+              "11",
+              "L3"
             ]
           },
           {
@@ -1425,11 +1425,11 @@
             "short": "BKN",
             "highlight": false,
             "values": [
-              "11",
+              "12",
               "19",
-              ".367",
-              "11.5",
-              "L1"
+              ".387",
+              "11",
+              "W1"
             ]
           }
         ]
@@ -1438,9 +1438,27 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-26T09:43:47.657Z",
+      "updatedAt": "2026-12-27T07:01:38.146Z",
       "data": {
         "items": [
+          {
+            "title": "Five takeaways from the Knicks’ Christmas Day loss to the Spurs",
+            "url": "https://www.postingandtoasting.com/knicks-analysis/92793/five-takeaways-from-the-knicks-christmas-day-loss-to-the-spurs",
+            "date": "2026-12-26T18:00:00.000Z",
+            "source": "Posting and Toasting"
+          },
+          {
+            "title": "Knicks Bulletin: ‘17 free throws, but they had one guy outshoot our whole team by five’",
+            "url": "https://www.postingandtoasting.com/knicks-news/92787/knicks-bulletin-once-a-knick-always-a-knick",
+            "date": "2026-12-26T16:30:00.000Z",
+            "source": "Posting and Toasting"
+          },
+          {
+            "title": "Karl-Anthony Towns’ extension is a godsend for Knicks’ future cap outlook",
+            "url": "https://www.postingandtoasting.com/knicks-analysis/92744/knicks-nba-karl-anthony-towns-extension-salary-cap-outlook-brunson-anunoby",
+            "date": "2026-12-26T14:47:08.000Z",
+            "source": "Posting and Toasting"
+          },
           {
             "title": "Wembanyama battles through physical Knicks defense for clutch win at MSG",
             "url": "https://www.espn.com/nba/story/_/id/50880361/wemby-battles-physical-knicks-defense-clutch-win",
@@ -1458,24 +1476,6 @@
             "url": "http://www.espn.com/nba/recap?gameId=401909097",
             "date": "2026-12-25T20:02:34.000Z",
             "source": "ESPN"
-          },
-          {
-            "title": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
-            "url": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
-            "date": "2026-12-25T18:04:50.000Z",
-            "source": "ESPN"
-          },
-          {
-            "title": "Knicks-Spurs and the most memorable regular-season NBA Finals rematches",
-            "url": "https://www.espn.com/nba/story/_/id/39612477/nba-finals-regular-season-rematches",
-            "date": "2026-12-25T16:55:11.000Z",
-            "source": "ESPN"
-          },
-          {
-            "title": "Game Discussion Thread: Knicks vs. Spurs, December 25, 2026",
-            "url": "https://www.postingandtoasting.com/knicks-game-threads/92749/game-discussion-thread-knicks-vs-spurs-december-25-2026",
-            "date": "2026-12-25T16:30:00.000Z",
-            "source": "Posting and Toasting"
           }
         ],
         "failedSources": [],
