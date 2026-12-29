@@ -15,9 +15,22 @@
   },
   "results": {
     "status": "ok",
-    "updatedAt": "2026-12-27T23:42:15.304Z",
+    "updatedAt": "2026-12-29T08:08:41.184Z",
     "issues": [],
     "items": [
+      {
+        "id": "espn-401910198",
+        "date": "2026-12-27T23:00:00.000Z",
+        "timeKnown": true,
+        "competition": "NBA",
+        "home": true,
+        "opponent": "Brooklyn Nets",
+        "opponentShort": "BKN",
+        "status": "final",
+        "teamScore": 115,
+        "opponentScore": 106,
+        "outcome": "W"
+      },
       {
         "id": "espn-401909097",
         "date": "2026-12-25T17:00:00.000Z",
@@ -69,40 +82,14 @@
         "teamScore": 105,
         "opponentScore": 108,
         "outcome": "V"
-      },
-      {
-        "id": "espn-401910126",
-        "date": "2026-12-17T01:00:00.000Z",
-        "timeKnown": true,
-        "competition": "NBA",
-        "home": false,
-        "opponent": "New Orleans Pelicans",
-        "opponentShort": "NO",
-        "status": "final",
-        "teamScore": 114,
-        "opponentScore": 113,
-        "outcome": "W"
       }
     ]
   },
   "fixtures": {
     "status": "ok",
-    "updatedAt": "2026-12-27T23:42:15.304Z",
+    "updatedAt": "2026-12-29T08:08:41.184Z",
     "issues": [],
     "items": [
-      {
-        "id": "espn-401910198",
-        "date": "2026-12-27T23:00:00.000Z",
-        "timeKnown": true,
-        "competition": "NBA",
-        "home": true,
-        "opponent": "Brooklyn Nets",
-        "opponentShort": "BKN",
-        "status": "live",
-        "teamScore": null,
-        "opponentScore": null,
-        "outcome": null
-      },
       {
         "id": "espn-401910224",
         "date": "2026-12-31T02:00:00.000Z",
@@ -141,6 +128,19 @@
         "teamScore": null,
         "opponentScore": null,
         "outcome": null
+      },
+      {
+        "id": "espn-401910264",
+        "date": "2027-01-05T03:00:00.000Z",
+        "timeKnown": true,
+        "competition": "NBA",
+        "home": false,
+        "opponent": "Portland Trail Blazers",
+        "opponentShort": "POR",
+        "status": "scheduled",
+        "teamScore": null,
+        "opponentScore": null,
+        "outcome": null
       }
     ]
   },
@@ -148,7 +148,7 @@
     {
       "label": "Stand",
       "status": "ok",
-      "updatedAt": "2026-12-27T07:01:38.146Z",
+      "updatedAt": "2026-12-29T08:08:41.184Z",
       "table": {
         "name": "Atlantic",
         "columns": [
@@ -165,11 +165,11 @@
             "short": "BOS",
             "highlight": false,
             "values": [
-              "23",
+              "24",
               "8",
-              ".742",
+              ".750",
               "-",
-              "W11"
+              "W12"
             ]
           },
           {
@@ -178,11 +178,11 @@
             "short": "PHI",
             "highlight": false,
             "values": [
-              "20",
+              "21",
               "11",
-              ".645",
+              ".656",
               "3",
-              "W1"
+              "W2"
             ]
           },
           {
@@ -191,11 +191,11 @@
             "short": "NY",
             "highlight": true,
             "values": [
-              "15",
               "16",
-              ".484",
+              "16",
+              ".500",
               "8",
-              "L4"
+              "W1"
             ]
           },
           {
@@ -204,11 +204,11 @@
             "short": "TOR",
             "highlight": false,
             "values": [
-              "12",
+              "13",
               "19",
-              ".387",
+              ".406",
               "11",
-              "L3"
+              "W1"
             ]
           },
           {
@@ -218,10 +218,10 @@
             "highlight": false,
             "values": [
               "12",
-              "19",
-              ".387",
-              "11",
-              "W1"
+              "20",
+              ".375",
+              "12",
+              "L1"
             ]
           }
         ]
@@ -230,60 +230,60 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-27T23:42:15.304Z",
+    "updatedAt": "2026-12-29T08:08:41.184Z",
     "failedSources": [],
     "items": [
       {
-        "title": "Knicks' Josh Hart reflects on his own contract hopes after KAT extension",
-        "url": "https://www.espn.com/nba/story/_/id/50895707/knicks-josh-hart-reflects-own-contract-hopes-karl-anthony-towns-extension",
-        "date": "2026-12-27T23:40:54.000Z",
+        "title": "Utah faces New York on 3-game home slide",
+        "url": "http://www.espn.com/nba/preview?gameId=401910224",
+        "date": "2026-12-29T07:04:32.000Z",
         "source": "ESPN"
       },
       {
-        "title": "Game Discussion Thread: Knicks vs. Nets, December 27, 2026",
-        "url": "https://www.postingandtoasting.com/knicks-game-threads/92820/game-discussion-thread-knicks-vs-nets-december-27-2026",
-        "date": "2026-12-27T22:30:00.000Z",
+        "title": "Knicks Book Review: Sweat Equity—From Ball Boy to Builder",
+        "url": "https://www.postingandtoasting.com/boo-reviews/92886/book-review-sweat-equity-from-ball-boy-to-builder",
+        "date": "2026-12-28T20:29:37.000Z",
         "source": "Posting and Toasting"
       },
       {
-        "title": "Knicks Bulletin: ‘I don’t care what the score is at the end of the game’",
-        "url": "https://www.postingandtoasting.com/knicks-news/92833/knicks-bulletin-i-dont-care-what-the-score-is-at-the-end-of-the-game",
-        "date": "2026-12-27T17:45:00.000Z",
+        "title": "Knicks Bulletin: ‘I’ll keep my money, man’",
+        "url": "https://www.postingandtoasting.com/knicks-news/92857/knicks-bulletin-ill-keep-my-money-man",
+        "date": "2026-12-28T16:15:00.000Z",
         "source": "Posting and Toasting"
       },
       {
-        "title": "Game Preview: Knicks vs. Nets, December 27, 2026",
-        "url": "https://www.postingandtoasting.com/knicks-game-previews/92827/game-preview-knicks-vs-nets-december-27-2026",
-        "date": "2026-12-27T13:30:03.000Z",
+        "title": "Knicks Week Preview: December 28–January 2",
+        "url": "https://www.postingandtoasting.com/knicks-game-previews/92865/knicks-week-preview-december-28-january-2",
+        "date": "2026-12-28T15:51:21.000Z",
         "source": "Posting and Toasting"
       },
       {
-        "title": "Brooklyn takes road win streak into matchup with New York",
-        "url": "http://www.espn.com/nba/preview?gameId=401910198",
-        "date": "2026-12-27T07:04:38.000Z",
-        "source": "ESPN"
+        "title": "Knicks 115, Nets 106: “Got to start a win streak somehow”",
+        "url": "https://www.postingandtoasting.com/knicks-analysis/92851/knicks-115-nets-106-got-to-start-a-win-streak-somehow",
+        "date": "2026-12-28T13:44:46.000Z",
+        "source": "Posting and Toasting"
       },
       {
-        "title": "Five takeaways from the Knicks’ Christmas Day loss to the Spurs",
-        "url": "https://www.postingandtoasting.com/knicks-analysis/92793/five-takeaways-from-the-knicks-christmas-day-loss-to-the-spurs",
-        "date": "2026-12-26T18:00:00.000Z",
+        "title": "Knicks 115, Nets 106: Scenes from a much-needed win, with unnecessary gray hairs at the end.",
+        "url": "https://www.postingandtoasting.com/knicks-scores-results/92841/knicks-115-nets-106-scenes-from-a-much-need-win-with-unnecessary-gray-hairs-at-the-end",
+        "date": "2026-12-28T01:57:30.000Z",
         "source": "Posting and Toasting"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Knicks zitten in een slechte reeks: vier nederlagen op rij, de laatste op 25 december thuis tegen San Antonio Spurs (91-93). Met 15 zeges en 16 nederlagen staan ze derde van vijf in de Atlantic Division, 8 duels achter de koploper. In het nieuws: Josh Hart over zijn eigen contractwensen na de verlenging van KAT.",
-    "hash": "db9237673b2ada8ff1b51517e0a9b64857ebdb3f499746e93f9f5916a4c04525",
-    "generatedAt": "2026-12-27T23:42:15.304Z",
+    "text": "De Knicks braken op 28 december tegen de Nets een reeks van vier nederlagen op rij met een 115-106 thuiszege. Met 16 overwinningen en 16 nederlagen staan ze derde van vijf in de Atlantic, 8 duels achter de koploper. In het nieuws: \"Got to start a win streak somehow\".",
+    "hash": "e571c9e9d85c1695debef34a6b90816e931f62fbd728fb47859dbfe1ec844b90",
+    "generatedAt": "2026-12-29T08:08:41.184Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-27T23:42:15.304Z",
+  "updatedAt": "2026-12-29T08:08:41.184Z",
   "sections": {
     "games:espn-basketball/nba-18": {
       "status": "ok",
-      "updatedAt": "2026-12-27T23:42:15.304Z",
+      "updatedAt": "2026-12-29T08:08:41.184Z",
       "data": [
         {
           "id": "espn-401909089",
@@ -696,10 +696,10 @@
           "home": true,
           "opponent": "Brooklyn Nets",
           "opponentShort": "BKN",
-          "status": "live",
-          "teamScore": null,
-          "opponentScore": null,
-          "outcome": null
+          "status": "final",
+          "teamScore": 115,
+          "opponentScore": 106,
+          "outcome": "W"
         },
         {
           "id": "espn-401910224",
@@ -1356,7 +1356,7 @@
     },
     "standings:espn-basketball/nba-18": {
       "status": "ok",
-      "updatedAt": "2026-12-27T07:01:38.146Z",
+      "updatedAt": "2026-12-29T08:08:41.184Z",
       "data": {
         "name": "Atlantic",
         "columns": [
@@ -1373,11 +1373,11 @@
             "short": "BOS",
             "highlight": false,
             "values": [
-              "23",
+              "24",
               "8",
-              ".742",
+              ".750",
               "-",
-              "W11"
+              "W12"
             ]
           },
           {
@@ -1386,11 +1386,11 @@
             "short": "PHI",
             "highlight": false,
             "values": [
-              "20",
+              "21",
               "11",
-              ".645",
+              ".656",
               "3",
-              "W1"
+              "W2"
             ]
           },
           {
@@ -1399,11 +1399,11 @@
             "short": "NY",
             "highlight": true,
             "values": [
-              "15",
               "16",
-              ".484",
+              "16",
+              ".500",
               "8",
-              "L4"
+              "W1"
             ]
           },
           {
@@ -1412,11 +1412,11 @@
             "short": "TOR",
             "highlight": false,
             "values": [
-              "12",
+              "13",
               "19",
-              ".387",
+              ".406",
               "11",
-              "L3"
+              "W1"
             ]
           },
           {
@@ -1426,10 +1426,10 @@
             "highlight": false,
             "values": [
               "12",
-              "19",
-              ".387",
-              "11",
-              "W1"
+              "20",
+              ".375",
+              "12",
+              "L1"
             ]
           }
         ]
@@ -1438,43 +1438,43 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-27T23:42:15.304Z",
+      "updatedAt": "2026-12-29T08:08:41.184Z",
       "data": {
         "items": [
           {
-            "title": "Knicks' Josh Hart reflects on his own contract hopes after KAT extension",
-            "url": "https://www.espn.com/nba/story/_/id/50895707/knicks-josh-hart-reflects-own-contract-hopes-karl-anthony-towns-extension",
-            "date": "2026-12-27T23:40:54.000Z",
+            "title": "Utah faces New York on 3-game home slide",
+            "url": "http://www.espn.com/nba/preview?gameId=401910224",
+            "date": "2026-12-29T07:04:32.000Z",
             "source": "ESPN"
           },
           {
-            "title": "Game Discussion Thread: Knicks vs. Nets, December 27, 2026",
-            "url": "https://www.postingandtoasting.com/knicks-game-threads/92820/game-discussion-thread-knicks-vs-nets-december-27-2026",
-            "date": "2026-12-27T22:30:00.000Z",
+            "title": "Knicks Book Review: Sweat Equity—From Ball Boy to Builder",
+            "url": "https://www.postingandtoasting.com/boo-reviews/92886/book-review-sweat-equity-from-ball-boy-to-builder",
+            "date": "2026-12-28T20:29:37.000Z",
             "source": "Posting and Toasting"
           },
           {
-            "title": "Knicks Bulletin: ‘I don’t care what the score is at the end of the game’",
-            "url": "https://www.postingandtoasting.com/knicks-news/92833/knicks-bulletin-i-dont-care-what-the-score-is-at-the-end-of-the-game",
-            "date": "2026-12-27T17:45:00.000Z",
+            "title": "Knicks Bulletin: ‘I’ll keep my money, man’",
+            "url": "https://www.postingandtoasting.com/knicks-news/92857/knicks-bulletin-ill-keep-my-money-man",
+            "date": "2026-12-28T16:15:00.000Z",
             "source": "Posting and Toasting"
           },
           {
-            "title": "Game Preview: Knicks vs. Nets, December 27, 2026",
-            "url": "https://www.postingandtoasting.com/knicks-game-previews/92827/game-preview-knicks-vs-nets-december-27-2026",
-            "date": "2026-12-27T13:30:03.000Z",
+            "title": "Knicks Week Preview: December 28–January 2",
+            "url": "https://www.postingandtoasting.com/knicks-game-previews/92865/knicks-week-preview-december-28-january-2",
+            "date": "2026-12-28T15:51:21.000Z",
             "source": "Posting and Toasting"
           },
           {
-            "title": "Brooklyn takes road win streak into matchup with New York",
-            "url": "http://www.espn.com/nba/preview?gameId=401910198",
-            "date": "2026-12-27T07:04:38.000Z",
-            "source": "ESPN"
+            "title": "Knicks 115, Nets 106: “Got to start a win streak somehow”",
+            "url": "https://www.postingandtoasting.com/knicks-analysis/92851/knicks-115-nets-106-got-to-start-a-win-streak-somehow",
+            "date": "2026-12-28T13:44:46.000Z",
+            "source": "Posting and Toasting"
           },
           {
-            "title": "Five takeaways from the Knicks’ Christmas Day loss to the Spurs",
-            "url": "https://www.postingandtoasting.com/knicks-analysis/92793/five-takeaways-from-the-knicks-christmas-day-loss-to-the-spurs",
-            "date": "2026-12-26T18:00:00.000Z",
+            "title": "Knicks 115, Nets 106: Scenes from a much-needed win, with unnecessary gray hairs at the end.",
+            "url": "https://www.postingandtoasting.com/knicks-scores-results/92841/knicks-115-nets-106-scenes-from-a-much-need-win-with-unnecessary-gray-hairs-at-the-end",
+            "date": "2026-12-28T01:57:30.000Z",
             "source": "Posting and Toasting"
           }
         ],

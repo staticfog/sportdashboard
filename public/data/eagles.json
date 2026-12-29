@@ -122,7 +122,7 @@
     {
       "label": "Stand",
       "status": "ok",
-      "updatedAt": "2026-12-27T07:01:38.146Z",
+      "updatedAt": "2026-12-29T08:08:41.184Z",
       "table": {
         "name": "NFC East",
         "columns": [
@@ -140,10 +140,10 @@
             "highlight": false,
             "values": [
               "8",
-              "5",
+              "6",
               "1",
-              ".607",
-              "-14"
+              ".567",
+              "-21"
             ]
           },
           {
@@ -166,10 +166,10 @@
             "highlight": false,
             "values": [
               "5",
-              "9",
+              "10",
               "0",
-              ".357",
-              "-9"
+              ".333",
+              "-15"
             ]
           },
           {
@@ -191,9 +191,33 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2026-12-26T09:43:47.657Z",
+    "updatedAt": "2026-12-29T08:08:41.184Z",
     "failedSources": [],
     "items": [
+      {
+        "title": "Sources: Trotter bros -- Bucs' Josiah, Eagles' Jeremiah -- both have torn ACLs",
+        "url": "https://www.espn.com/nfl/story/_/id/50905521/trotter-brothers-suffer-torn-acls",
+        "date": "2026-12-29T03:45:08.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Nick Sirianni: Eagles could play both Tanner McKee, Cole Payton at 49ers",
+        "url": "https://www.philadelphiaeagles.com/news/nick-sirianni-eagles-could-play-both-tanner-mckee-cole-payton-at-49ers",
+        "date": "2026-12-28T23:00:00.000Z",
+        "source": "philadelphiaeagles.com"
+      },
+      {
+        "title": "Sirianni regrets not giving Ertz chance to set Eagles' receptions mark Thursday",
+        "url": "https://www.espn.com/nfl/story/_/id/50903446/sirianni-regrets-not-giving-ertz-chance-set-receptions-mark",
+        "date": "2026-12-28T21:59:13.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Sources: Eagles LB Jeremiah Trotter Jr. has torn ACL",
+        "url": "https://www.espn.com/nfl/story/_/id/50901583/eagles-lb-jeremiah-trotter-jr-torn-acl-sources-say",
+        "date": "2026-12-28T19:40:12.000Z",
+        "source": "ESPN"
+      },
       {
         "title": "Game Recap: Texans 17, Eagles 13",
         "url": "https://www.philadelphiaeagles.com/news/game-recap-texans-vs-eagles-nfl-week-16-2026-thursday-night-football-christmas-eve",
@@ -205,42 +229,18 @@
         "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-inactives-nfl-week-16-thursday-night-football-christmas-eve-saquon-barkley-nolan-smith-joe-milton",
         "date": "2026-12-24T23:44:00.000Z",
         "source": "philadelphiaeagles.com"
-      },
-      {
-        "title": "Eagles elevate Erik Ezukanma and Carson Steele for Texans game",
-        "url": "https://www.philadelphiaeagles.com/news/eagles-elevate-erik-ezukanma-carson-steele-for-texans-game-2026-nfl-week-16-kelly-green",
-        "date": "2026-12-24T21:00:00.000Z",
-        "source": "philadelphiaeagles.com"
-      },
-      {
-        "title": "Game Preview vs. Texans: Six storylines to follow",
-        "url": "https://www.philadelphiaeagles.com/news/game-preview-vs-texans-six-storylines-to-follow-tanner-mckee-cj-stroud-devonta-smith-nico-collins-cooper-dejean-reed-blankenship",
-        "date": "2026-12-24T12:00:00.000Z",
-        "source": "philadelphiaeagles.com"
-      },
-      {
-        "title": "Harold Carmichael on Zach Ertz and the Eagles' all-time receptions record: 'He deserves it'",
-        "url": "https://www.philadelphiaeagles.com/news/harold-carmichael-on-zach-ertz-and-the-eagles-all-time-receptions-record-he-deserves-it",
-        "date": "2026-12-24T10:00:16.000Z",
-        "source": "philadelphiaeagles.com"
-      },
-      {
-        "title": "How to watch, stream, and listen | Texans vs. Eagles",
-        "url": "https://www.philadelphiaeagles.com/news/how-to-watch-stream-and-listen-texans-vs-eagles-nfl-week-16-tanner-mckee-cj-stroud-devonta-smith-nico-collins",
-        "date": "2026-12-24T05:00:00.000Z",
-        "source": "philadelphiaeagles.com"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Eagles zitten in een slechte reeks van vier nederlagen op rij, met als laatste 13-17 tegen de Houston Texans op 25 december. Met 4 zeges en 11 nederlagen staan ze laatste in de NFC East, met een puntensaldo van -109. In het nieuws: Harold Carmichael over Zach Ertz en het clubrecord voor receptions.",
-    "hash": "2f74eba8184921f5c36b95ddd56bbf1b6655b84f78ac367dfebc70d6d8fef1f6",
-    "generatedAt": "2026-12-26T09:43:47.657Z",
+    "text": "De Eagles verloren vier wedstrijden op rij, de laatste op 25 december thuis van Houston (13-17). Met 4 zeges en 11 nederlagen staan ze laatste in de NFC East. In het nieuws: volgens bronnen zou linebacker Jeremiah Trotter Jr. een gescheurde kruisband hebben.",
+    "hash": "dfa664f90845be6b546dfc9de0f49242de365432a7a127e3b1cedae4b066d722",
+    "generatedAt": "2026-12-29T08:08:41.184Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2026-12-27T07:01:38.146Z",
+  "updatedAt": "2026-12-29T08:08:41.184Z",
   "sections": {
     "games:espn-football/nfl-21": {
       "status": "ok",
@@ -472,7 +472,7 @@
     },
     "standings:espn-football/nfl-21": {
       "status": "ok",
-      "updatedAt": "2026-12-27T07:01:38.146Z",
+      "updatedAt": "2026-12-29T08:08:41.184Z",
       "data": {
         "name": "NFC East",
         "columns": [
@@ -490,10 +490,10 @@
             "highlight": false,
             "values": [
               "8",
-              "5",
+              "6",
               "1",
-              ".607",
-              "-14"
+              ".567",
+              "-21"
             ]
           },
           {
@@ -516,10 +516,10 @@
             "highlight": false,
             "values": [
               "5",
-              "9",
+              "10",
               "0",
-              ".357",
-              "-9"
+              ".333",
+              "-15"
             ]
           },
           {
@@ -541,9 +541,33 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-26T09:43:47.657Z",
+      "updatedAt": "2026-12-29T08:08:41.184Z",
       "data": {
         "items": [
+          {
+            "title": "Sources: Trotter bros -- Bucs' Josiah, Eagles' Jeremiah -- both have torn ACLs",
+            "url": "https://www.espn.com/nfl/story/_/id/50905521/trotter-brothers-suffer-torn-acls",
+            "date": "2026-12-29T03:45:08.000Z",
+            "source": "ESPN"
+          },
+          {
+            "title": "Nick Sirianni: Eagles could play both Tanner McKee, Cole Payton at 49ers",
+            "url": "https://www.philadelphiaeagles.com/news/nick-sirianni-eagles-could-play-both-tanner-mckee-cole-payton-at-49ers",
+            "date": "2026-12-28T23:00:00.000Z",
+            "source": "philadelphiaeagles.com"
+          },
+          {
+            "title": "Sirianni regrets not giving Ertz chance to set Eagles' receptions mark Thursday",
+            "url": "https://www.espn.com/nfl/story/_/id/50903446/sirianni-regrets-not-giving-ertz-chance-set-receptions-mark",
+            "date": "2026-12-28T21:59:13.000Z",
+            "source": "ESPN"
+          },
+          {
+            "title": "Sources: Eagles LB Jeremiah Trotter Jr. has torn ACL",
+            "url": "https://www.espn.com/nfl/story/_/id/50901583/eagles-lb-jeremiah-trotter-jr-torn-acl-sources-say",
+            "date": "2026-12-28T19:40:12.000Z",
+            "source": "ESPN"
+          },
           {
             "title": "Game Recap: Texans 17, Eagles 13",
             "url": "https://www.philadelphiaeagles.com/news/game-recap-texans-vs-eagles-nfl-week-16-2026-thursday-night-football-christmas-eve",
@@ -554,30 +578,6 @@
             "title": "Texans vs. Eagles Inactives",
             "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-inactives-nfl-week-16-thursday-night-football-christmas-eve-saquon-barkley-nolan-smith-joe-milton",
             "date": "2026-12-24T23:44:00.000Z",
-            "source": "philadelphiaeagles.com"
-          },
-          {
-            "title": "Eagles elevate Erik Ezukanma and Carson Steele for Texans game",
-            "url": "https://www.philadelphiaeagles.com/news/eagles-elevate-erik-ezukanma-carson-steele-for-texans-game-2026-nfl-week-16-kelly-green",
-            "date": "2026-12-24T21:00:00.000Z",
-            "source": "philadelphiaeagles.com"
-          },
-          {
-            "title": "Game Preview vs. Texans: Six storylines to follow",
-            "url": "https://www.philadelphiaeagles.com/news/game-preview-vs-texans-six-storylines-to-follow-tanner-mckee-cj-stroud-devonta-smith-nico-collins-cooper-dejean-reed-blankenship",
-            "date": "2026-12-24T12:00:00.000Z",
-            "source": "philadelphiaeagles.com"
-          },
-          {
-            "title": "Harold Carmichael on Zach Ertz and the Eagles' all-time receptions record: 'He deserves it'",
-            "url": "https://www.philadelphiaeagles.com/news/harold-carmichael-on-zach-ertz-and-the-eagles-all-time-receptions-record-he-deserves-it",
-            "date": "2026-12-24T10:00:16.000Z",
-            "source": "philadelphiaeagles.com"
-          },
-          {
-            "title": "How to watch, stream, and listen | Texans vs. Eagles",
-            "url": "https://www.philadelphiaeagles.com/news/how-to-watch-stream-and-listen-texans-vs-eagles-nfl-week-16-tanner-mckee-cj-stroud-devonta-smith-nico-collins",
-            "date": "2026-12-24T05:00:00.000Z",
             "source": "philadelphiaeagles.com"
           }
         ],
