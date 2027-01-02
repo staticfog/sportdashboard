@@ -191,32 +191,26 @@
   ],
   "news": {
     "status": "ok",
-    "updatedAt": "2027-01-01T06:34:54.877Z",
+    "updatedAt": "2027-01-02T11:18:25.344Z",
     "failedSources": [],
     "items": [
       {
-        "title": "Sources: 49ers expected to be without Christian McCaffrey (kidney) vs. Eagles",
-        "url": "https://www.espn.com/nfl/story/_/id/50933338/sources-49ers-christian-mccaffrey-likely-vs-eagles",
-        "date": "2027-01-01T03:01:28.000Z",
+        "title": "49ers to take on Eagles without Christian McCaffrey, Mike Evans, Deebo Samuel",
+        "url": "https://www.espn.com/nfl/story/_/id/50941309/49ers-meet-eagles-mccaffrey-evans-samuel",
+        "date": "2027-01-02T01:20:42.000Z",
         "source": "ESPN"
+      },
+      {
+        "title": "Eagles at 49ers Injury Report",
+        "url": "https://www.philadelphiaeagles.com/news/eagles-at-49ers-injury-report-2026-nfl-week-17",
+        "date": "2027-01-01T21:00:00.000Z",
+        "source": "philadelphiaeagles.com"
       },
       {
         "title": "Rocco Underwood: 'If no one's talking about you, that's great.'",
         "url": "https://www.philadelphiaeagles.com/news/rocco-underwood-if-no-one-s-talking-about-you-that-s-great-eagles-long-snapper",
         "date": "2026-12-31T22:46:38.000Z",
         "source": "philadelphiaeagles.com"
-      },
-      {
-        "title": "Eagles at 49ers Injury Report",
-        "url": "https://www.philadelphiaeagles.com/news/eagles-at-49ers-injury-report-2026-nfl-week-17",
-        "date": "2026-12-31T22:30:00.000Z",
-        "source": "philadelphiaeagles.com"
-      },
-      {
-        "title": "The 49ers pursue the NFC's No. 1 seed, while the Eagles play out the string of a losing season",
-        "url": "http://www.espn.com/nfl/preview?gameId=401873170",
-        "date": "2026-12-31T20:09:33.000Z",
-        "source": "ESPN"
       },
       {
         "title": "Eagles sign WR Emmanuel Henderson to the active roster, place S Marcus Epps on Injured Reserve",
@@ -229,18 +223,24 @@
         "url": "https://www.philadelphiaeagles.com/news/markel-bell-i-know-there-is-a-lot-more-in-me-eagles-at-49ers-2026-nfl-week-17",
         "date": "2026-12-31T15:00:00.000Z",
         "source": "philadelphiaeagles.com"
+      },
+      {
+        "title": "Jalen Carter and Quinyon Mitchell named to the 2027 Pro Bowl",
+        "url": "https://www.philadelphiaeagles.com/news/eagles-jalen-carter-quinyon-mitchell-2027-pro-bowl",
+        "date": "2026-12-31T03:00:00.000Z",
+        "source": "philadelphiaeagles.com"
       }
     ]
   },
   "summary": {
     "status": "ok",
-    "text": "De Philadelphia Eagles verloren hun laatste vier wedstrijden, onder meer met 0-27 thuis tegen de Indianapolis Colts op 13 december. Met 4 zeges en 11 nederlagen staan ze laatste (4e van 4) in de NFC East. In het nieuws: de Eagles halen WR Emmanuel Henderson naar de actieve selectie en plaatsen S Marcus Epps op Injured Reserve.",
-    "hash": "c868fb47d13c901ad8a1fa33581a73c1a691ac17963d6b32125d52ec5f16cdea",
-    "generatedAt": "2027-01-01T06:34:54.877Z",
+    "text": "De Eagles verloren hun laatste vier wedstrijden, voor het laatst 13-17 thuis tegen Houston op 25 december. Met 4 zeges en 11 nederlagen staan ze laatste in de NFC East, met een puntensaldo van -109. In het nieuws: WR Emmanuel Henderson naar de actieve selectie, S Marcus Epps op Injured Reserve.",
+    "hash": "66cd23cbfe79b2bce65be35f62b4a874bb6a0ad513ff5611268f85507455e0ea",
+    "generatedAt": "2027-01-02T11:18:25.344Z",
     "model": "claude-opus-5-5",
     "error": null
   },
-  "updatedAt": "2027-01-01T06:34:54.877Z",
+  "updatedAt": "2027-01-02T11:18:25.344Z",
   "sections": {
     "games:espn-football/nfl-21": {
       "status": "ok",
@@ -541,32 +541,26 @@
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2027-01-01T06:34:54.877Z",
+      "updatedAt": "2027-01-02T11:18:25.344Z",
       "data": {
         "items": [
           {
-            "title": "Sources: 49ers expected to be without Christian McCaffrey (kidney) vs. Eagles",
-            "url": "https://www.espn.com/nfl/story/_/id/50933338/sources-49ers-christian-mccaffrey-likely-vs-eagles",
-            "date": "2027-01-01T03:01:28.000Z",
+            "title": "49ers to take on Eagles without Christian McCaffrey, Mike Evans, Deebo Samuel",
+            "url": "https://www.espn.com/nfl/story/_/id/50941309/49ers-meet-eagles-mccaffrey-evans-samuel",
+            "date": "2027-01-02T01:20:42.000Z",
             "source": "ESPN"
+          },
+          {
+            "title": "Eagles at 49ers Injury Report",
+            "url": "https://www.philadelphiaeagles.com/news/eagles-at-49ers-injury-report-2026-nfl-week-17",
+            "date": "2027-01-01T21:00:00.000Z",
+            "source": "philadelphiaeagles.com"
           },
           {
             "title": "Rocco Underwood: 'If no one's talking about you, that's great.'",
             "url": "https://www.philadelphiaeagles.com/news/rocco-underwood-if-no-one-s-talking-about-you-that-s-great-eagles-long-snapper",
             "date": "2026-12-31T22:46:38.000Z",
             "source": "philadelphiaeagles.com"
-          },
-          {
-            "title": "Eagles at 49ers Injury Report",
-            "url": "https://www.philadelphiaeagles.com/news/eagles-at-49ers-injury-report-2026-nfl-week-17",
-            "date": "2026-12-31T22:30:00.000Z",
-            "source": "philadelphiaeagles.com"
-          },
-          {
-            "title": "The 49ers pursue the NFC's No. 1 seed, while the Eagles play out the string of a losing season",
-            "url": "http://www.espn.com/nfl/preview?gameId=401873170",
-            "date": "2026-12-31T20:09:33.000Z",
-            "source": "ESPN"
           },
           {
             "title": "Eagles sign WR Emmanuel Henderson to the active roster, place S Marcus Epps on Injured Reserve",
@@ -578,6 +572,12 @@
             "title": "Markel Bell: 'I know there is a lot more in me'",
             "url": "https://www.philadelphiaeagles.com/news/markel-bell-i-know-there-is-a-lot-more-in-me-eagles-at-49ers-2026-nfl-week-17",
             "date": "2026-12-31T15:00:00.000Z",
+            "source": "philadelphiaeagles.com"
+          },
+          {
+            "title": "Jalen Carter and Quinyon Mitchell named to the 2027 Pro Bowl",
+            "url": "https://www.philadelphiaeagles.com/news/eagles-jalen-carter-quinyon-mitchell-2027-pro-bowl",
+            "date": "2026-12-31T03:00:00.000Z",
             "source": "philadelphiaeagles.com"
           }
         ],
